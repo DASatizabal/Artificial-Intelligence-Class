@@ -1,0 +1,6 @@
+# generated: rebuilt by src/integration/orchestrate.py
+outputs/models/
+data/derived/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

@@ -1,0 +1,18 @@
+{
+  "description": "Columns of outputs/run_log.csv. One row per metric per experiment, append-only.",
+  "columns": [
+    {"name": "run_id", "type": "string", "meaning": "UTC start time plus a short random id; one per orchestrate run"},
+    {"name": "timestamp", "type": "string", "meaning": "UTC time the row was written (ISO 8601)"},
+    {"name": "git_commit", "type": "string", "meaning": "short git commit of the code, or nogit"},
+    {"name": "data_hash", "type": "string", "meaning": "SHA-256 of the input file(s) the component read"},
+    {"name": "config_hash", "type": "string", "meaning": "SHA-256 of default.yaml plus the component's YAML"},
+    {"name": "seed", "type": "integer", "meaning": "random seed"},
+    {"name": "component", "type": "string", "meaning": "classic, neural, sequential, generative, graph, rl or drift"},
+    {"name": "metric_name", "type": "string", "meaning": "for example test_roc_auc, mae, hit_at_10"},
+    {"name": "metric_value", "type": "number", "meaning": "the metric"},
+    {"name": "latency_ms", "type": "number|empty", "meaning": "inference time per call, when measured"},
+    {"name": "params_json", "type": "string", "meaning": "key settings as JSON, under 256 characters"},
+    {"name": "notes", "type": "string", "meaning": "free text"}
+  ],
+  "components": ["classic", "neural", "sequential", "generative", "graph", "rl", "drift"]
+}

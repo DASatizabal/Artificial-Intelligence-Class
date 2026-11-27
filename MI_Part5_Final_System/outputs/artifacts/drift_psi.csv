@@ -1,0 +1,11 @@
+column,psi,status,train_mean,post_mean
+miles_to_pcp,0.0464,stable,2.699,3.105
+cost_next_3m,0.009,stable,1915.323,2109.084
+cost_month,0.0064,stable,650.987,648.086
+cost_prior_12m,0.0059,stable,7868.606,7731.302
+cost_prior_3m,0.0026,stable,1968.475,1942.116
+er_visits_6m,0.0019,stable,0.674,0.723
+saw_pcp_last_3m,0.0018,stable,0.614,0.593
+age,0.0,stable,56.467,56.467
+chronic_conditions,0.0,stable,1.188,1.188
+admits_12m,0.0,stable,0.204,0.203

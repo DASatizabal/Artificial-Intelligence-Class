@@ -15,7 +15,6 @@ Why L = 6: monthly history only starts in Jan 2025, so a 6-month window still le
 member before the test period. A 12-month window would leave only one.
 """
 import numpy as np
-import pandas as pd
 
 L, H = 6, 3
 DYN = ["log_cost", "saw_pcp_last_3m", "er_visits_6m", "admits_12m", "miles_to_pcp"]

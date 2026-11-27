@@ -1,0 +1,9 @@
+# VAE that writes synthetic high-cost members for augmentation
+latent_dim: 4
+hidden: 32
+epochs: 300
+lr: 0.001
+beta: 1.0
+mix_levels: [0.0, 0.10, 0.25]      # share of the high-cost training rows that are synthetic (plus the cap)
+cap_per_class: 1.0                 # never more synthetic rows than real minority rows
+kl_filter_quantile: 0.99           # drop samples whose latent draw is in the outer 1% of the prior

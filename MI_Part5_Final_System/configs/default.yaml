@@ -1,0 +1,14 @@
+# Global settings for the integrated system. Every stage reads this plus its own file.
+seed: 42
+paths:
+  data_base: data/base            # immutable inputs, checked into git
+  data_derived: data/derived      # generated data (synthetic rows), gitignored
+  models: outputs/models          # serialized models, gitignored
+  artifacts: outputs/artifacts    # plots and tables
+  run_log: outputs/run_log.csv    # append-only experiment log
+split:
+  train: ["2025-01", "2025-09"]   # same time split as MI Parts 1 to 4
+  test: ["2026-01", "2026-02"]
+  post_drift: ["2026-06", "2026-09"]
+high_cost_quantile: 0.90          # top 10% of training next-quarter cost
+stages: [classic, neural, generative, sequential, graph, rl, drift]

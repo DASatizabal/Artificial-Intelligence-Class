@@ -1,0 +1,3 @@
+# Projects 1-2: best classic baselines
+classifier: {model: logistic_regression, class_weight: balanced, max_iter: 2000}
+regressor: {model: linear_regression}

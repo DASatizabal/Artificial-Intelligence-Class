@@ -1,0 +1,7 @@
+# Project 4: member cost forecaster (Poisson LSTM) and text Transformer
+lookback_months: 6
+horizon_months: 3
+forecaster: {model: lstm, hidden: 64, loss: poisson, epochs: 60, patience: 8, lr: 0.001}
+mc_passes: 30
+interval: 0.80
+text: {d_model: 64, heads: 4, layers: 2, max_len: 32, epochs: 80, patience: 12}

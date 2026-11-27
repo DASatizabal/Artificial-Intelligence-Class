@@ -1,0 +1,13 @@
+# Tabular Q-learning on the county map (routing reward)
+goal_cell: [32, 12]                # Dr. Rios's office
+episodes: 6000
+gamma: 0.95
+alpha0: 0.8
+tau: 500
+eps0: 1.0
+eps_min: 0.05
+eps_decay: 0.998
+sensitivity:
+  eps_decay: [0.99, 0.998, 0.9995]
+  alpha0: [0.3, 0.8]
+  episodes: 4000

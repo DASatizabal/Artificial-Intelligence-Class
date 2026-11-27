@@ -1,0 +1,26 @@
+# Tiny CI for the MI Part 5 integrated system: lint + tests (the tests train the models once if needed).
+name: MI Part 5 CI
+on:
+  push:
+    paths: ["MI_Part5_Final_System/**", ".github/workflows/mi5-ci.yml"]
+  pull_request:
+    paths: ["MI_Part5_Final_System/**"]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: MI_Part5_Final_System
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install
+        run: |
+          pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Lint
+        run: ruff check src tests
+      - name: Tests
+        run: pytest -q

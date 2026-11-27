@@ -1,0 +1,5 @@
+# Member-doctor visit graph and link prediction
+mask_share: 0.20                   # hide 20% of each member's visits as the test
+min_degree_to_mask: 3
+k_values: [5, 10]
+scorers: [popularity, nearest_doctor, common_neighbors, jaccard, adamic_adar, adamic_adar_plus_distance]

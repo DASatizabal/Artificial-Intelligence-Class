@@ -1,0 +1,10 @@
+# Project 3: MLP with MC Dropout and temperature scaling
+hidden: [128, 64]
+dropout: 0.2
+lr: 0.001
+batch: 64
+epochs: 50
+patience: 8
+class_weight: balanced
+mc_passes: 20
+val_member_share: 0.2
