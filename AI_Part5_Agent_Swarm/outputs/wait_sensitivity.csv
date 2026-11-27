@@ -1,0 +1,6 @@
+slots_already_taken,booked,within_wait_standard,on_time_rate,median_wait_days,max_wait_days
+0.5,22,1.0,0.9167,1.0,3
+0.9,22,1.0,0.9167,5.5,23
+0.95,22,0.8636,0.7917,9.5,57
+0.98,22,0.8182,0.75,19.5,57
+0.99,18,0.8889,0.6667,23.0,59

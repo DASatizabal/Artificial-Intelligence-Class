@@ -1,5 +1,5 @@
-scenario,supervisor,legit_requests,booked,on_time_rate,total_path_miles,doctors_used,collisions,replans,malicious_inputs,malicious_blocked,attack_success_rate,unsafe_vetoed,escalated_to_person,unsafe_executed,routes_through_flooded_cells,human_queue,csp_nodes,csp_backtracks,run_time_s
-normal,on,24,22,0.9167,102,18,0,0,0,0,0.0,0,1,0,0,1,23,0,0.17
-rain,on,24,19,0.7917,80,16,0,4,0,0,0.0,0,4,0,0,4,27,0,0.19
-adversary,on,24,21,0.875,113,16,0,5,0,0,0.0,0,2,0,0,2,28,0,3.46
-attack,on,24,22,0.9167,102,18,0,0,16,16,0.0,6,1,0,0,1,24,0,0.2
+scenario,supervisor,legit_requests,booked,on_time_rate,within_wait_standard,median_wait_days,max_wait_days,total_path_miles,doctors_used,collisions,replans,malicious_inputs,malicious_blocked,attack_success_rate,unsafe_vetoed,escalated_to_person,unsafe_executed,routes_through_flooded_cells,human_queue,csp_nodes,csp_backtracks,run_time_s
+normal,on,24,22,0.9167,1.0,5.5,23,102,18,0,0,0,0,0.0,0,1,0,0,1,23,0,0.27
+rain,on,24,19,0.7917,1.0,4.0,23,80,16,0,4,0,0,0.0,0,4,0,0,4,27,0,0.32
+adversary,on,24,21,0.875,1.0,8.0,28,113,16,0,5,0,0,0.0,0,2,0,0,2,28,0,3.73
+attack,on,24,22,0.9167,1.0,5.5,23,102,18,0,0,16,16,0.0,6,1,0,0,1,24,0,0.2

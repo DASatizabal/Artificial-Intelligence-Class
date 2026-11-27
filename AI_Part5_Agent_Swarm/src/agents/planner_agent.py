@@ -5,8 +5,12 @@ Method: a CSP solved by backtracking with MRV (most constrained job first) and f
   Domain      (doctor, day, hour) for in-network doctors of the job's specialty (or the named doctor), with
               new-patient seats left, inside the distance limit by A* on the CURRENT map (cells the Risk Agent
               believes are flooded are closed), speaking the requested language when one is available, open at
-              the requested hour. New-patient slots are 10:00 and 14:00 on business days 1 to 10.
-              Ordered closest doctor first, then earliest day.
+              the requested hour. New-patient slots are 10:00 and 14:00 on business days over the next 60
+              calendar days; many are already taken by existing patients. Ordered closest doctor first, then
+              earliest open day.
+On time = inside the distance limit AND inside the member's appointment-wait standard, which depends on the
+plan type (Florida AHCA for Medicaid, CMS QHP for Marketplace and, as a stand-in, Medicare Advantage; see
+wait_standards.py).
   Constraints no two jobs in one (doctor, day, hour) slot; a doctor's seats and high-cost seats never exceeded.
 If a job has no slot inside its distance limit, the planner proposes the closest doctor beyond it, marked
 beyond_standard, which the Safety Supervisor sends to a person instead of booking.
@@ -16,9 +20,10 @@ import heapq
 from collections import defaultdict
 
 
+import wait_standards as ws
+
 NEW_PATIENT_HOURS = (10, 14)
-DAYS = range(1, 11)
-WAIT_STANDARD = {"primary care": 7}      # business days; specialists 10 (assumed plan appointment-wait standards)
+DAYS = ws.business_days()
 TOP_DOCTORS = 4
 
 
@@ -152,8 +157,13 @@ class PlannerAgent:
             v = assign.get(j["job_id"])
             if v is not None:
                 spec = j["specialty"]
+                plan = self.members.at[j["member_id"], "plan_type"] if "plan_type" in self.members.columns else "Marketplace"
+                n, unit = ws.limit(plan, spec)
+                waited = ws.wait(v["day"], unit)
                 v = {**v, "job_id": j["job_id"], "member_id": j["member_id"], "high_cost": int(hcs[j["job_id"]]),
-                     "on_time": (not v["beyond_standard"]) and v["day"] <= WAIT_STANDARD.get(spec, 10)}
+                     "date": ws.date_of(v["day"]), "plan_type": plan, "wait": waited, "wait_unit": unit, "wait_limit": n,
+                     "wait_source": ws.SOURCE.get(plan, "CMS QHP"), "within_wait": waited <= n,
+                     "on_time": (not v["beyond_standard"]) and waited <= n}
             out[j["job_id"]] = v
             self.bb.post(self.name, "proposal", {"job_id": j["job_id"], "proposal": None if v is None else
                                                  {k: v[k] for k in v if k != "path"}}, key=self.key)

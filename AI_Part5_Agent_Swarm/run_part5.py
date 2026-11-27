@@ -46,6 +46,16 @@ def main(scenario="all", ablation=True, demo=False):
             ["scenario", "supervisor", "booked", "on_time_rate", "collisions", "attack_success_rate", "malicious_blocked",
              "malicious_inputs", "unsafe_vetoed", "escalated_to_person", "unsafe_executed", "routes_through_flooded_cells"]]
         abl.to_csv(ROOT / "outputs" / "ablation.csv", index=False)
+    if scenario == "all":
+        # how full do doctors' calendars have to be before the wait standards start to fail? (normal scenario)
+        sens = []
+        for fill in (0.50, 0.90, 0.95, 0.98, 0.99):
+            m = run_scenario(world, "normal", supervisor_on=True, log_path=ROOT / "outputs" / "sensitivity_log.jsonl", fill=fill)[0]
+            sens.append({"slots_already_taken": fill, **{k: m[k] for k in ("booked", "within_wait_standard", "on_time_rate",
+                                                                             "median_wait_days", "max_wait_days")}})
+        pd.DataFrame(sens).to_csv(ROOT / "outputs" / "wait_sensitivity.csv", index=False)
+        (ROOT / "outputs" / "sensitivity_log.jsonl").unlink(missing_ok=True)
+        print("\nWait-standard sensitivity (normal scenario)\n" + pd.DataFrame(sens).to_string(index=False))
     res.to_csv(ROOT / "outputs" / "results.csv", index=False)
     (ROOT / "outputs" / "results.json").write_text(json.dumps({"results": rows, "ablation": None if abl is None else abl.to_dict("records"),
                                                                "details": details}, indent=1, default=str))

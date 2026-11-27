@@ -20,7 +20,7 @@ MI predicts cost           ->  AI (CSP) uses cost to assign doctors fairly
 
 **Parts 1 to 3 integrated:** Done. `Integrated_Pipeline/` runs AI 1 to 3 and MI 1 to 3 as one system (sync check, member scoring, planner with cost, front door, document routing).
 
-**Whole project, top to bottom:** `python run_all.py` regenerates every dataset from its seed and runs all 21 steps in dependency order, including both test suites (32 tests) and a final check that all 29 shared copies of data and code are identical. Last run: all steps passed in about 5 minutes 20 seconds on a 2-core CPU, and every number matched the committed outputs (only timing fields changed).
+**Whole project, top to bottom:** `python run_all.py` regenerates every dataset from its seed and runs all 21 steps in dependency order, including both test suites (33 tests) and a final check that all 29 shared copies of data and code are identical. Last run: all steps passed in about 5 minutes 20 seconds on a 2-core CPU, and every number matched the committed outputs (only timing fields changed).
 
 ## Folders
 | Folder | What's inside |
@@ -35,7 +35,7 @@ MI predicts cost           ->  AI (CSP) uses cost to assign doctors fairly
 | `AI_Part4_Probabilistic_RL_Adversarial/` | Bayesian network (Laplace tables, enumeration, likelihood weighting, cost-optimal threshold, drift), Q-learning routing vs A*, recruit-vs-walkout game with minimax, alpha-beta and expectimax, notebook |
 | `MI_Part4_Sequential/` | Windowed member cost sequences, naive baselines, LSTM and Transformer forecasters (log and Poisson losses), MC Dropout vs conformal intervals, drift test, latency, text Transformer vs bag-of-words, notebook |
 | `MI_Part5_Final_System/` | Integrated MI system: YAML configs, DAG orchestrator, classic + calibrated neural, VAE augmentation ablation with privacy check, graph recommender, Q-learning, run log, drift check, FastAPI, model cards, 15 tests, CI, notebook |
-| `AI_Part5_Agent_Swarm/` | Six agents on a signed blackboard (Request, Perception, Planner, Risk, Defense, Safety Supervisor), scenario_part5.json, four scenarios + supervisor-off ablation, decision_log.jsonl, 17 tests, CI, risk register, notebook |
+| `AI_Part5_Agent_Swarm/` | Six agents on a signed blackboard (Request, Perception, Planner, Risk, Defense, Safety Supervisor), scenario_part5.json, four scenarios + supervisor-off ablation, decision_log.jsonl, 18 tests, CI, risk register, notebook |
 | `run_all.py` | Runs the whole project top to bottom and writes run_all_summary.json |
 | `docs/` | Revised term project proposal (Word) and a plain-language explanation of every Part |
 

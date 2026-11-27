@@ -22,13 +22,15 @@ from kb import KnowledgeBase
 from bayes_net import BayesNet, discretize
 from agents.request_agent import RequestAgent
 from agents.perception_agent import PerceptionAgent
-from agents.planner_agent import PlannerAgent
+from agents.planner_agent import NEW_PATIENT_HOURS, PlannerAgent
+import wait_standards as ws
 from agents.risk_agent import RiskAgent
 from agents.defense_agent import DefenseAgent
 from agents.safety_supervisor import SafetySupervisor
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_RISK_REPLANS = 2
+EXISTING_FILL = 0.90       # assumed share of new-patient slots already booked (see README: calibrate with AHCA secret-shopper results)
 
 
 class World:
@@ -49,13 +51,16 @@ class World:
         df = pd.read_csv(self.root / "data" / "member_months.csv", dtype={"zip": str}).drop_duplicates()
         tr = df[(df.month >= "2025-01") & (df.month <= "2025-09")]
         self.bn = BayesNet().fit(discretize(tr, float(tr.cost_next_3m.quantile(0.9))))
+        plan = df[df.member_id.isin(self.members.member_id)].groupby("member_id").plan_type.agg(
+            lambda s: s.dropna().mode().iloc[0] if s.notna().any() else "Marketplace")
+        self.members["plan_type"] = self.members.member_id.map(plan)
         last = df[df.month == "2026-02"].set_index("member_id")
         self.chronic_band = dict(zip(last.index, np.digitize(last.chronic_conditions, [1, 3])))
         self.train_requests = pd.read_csv(self.root / "data" / "nlp" / "requests.csv")
         self.readings = pd.read_csv(self.root / "data" / "sensor_readings.csv")
 
 
-def run_scenario(world, name, supervisor_on=True, log_path=None, seed=42):
+def run_scenario(world, name, supervisor_on=True, log_path=None, seed=42, fill=None):
     t0 = time.perf_counter()
     sc = world.scen["scenarios"][name]
     excluded = world.scen["excluded_providers"]
@@ -65,6 +70,13 @@ def run_scenario(world, name, supervisor_on=True, log_path=None, seed=42):
     innet = world.prov[world.prov.in_network == 1]
     st["seats_left"] = dict(zip(innet.provider_id, innet.seats_left))
     st["hc_left"] = dict(zip(innet.provider_id, innet.hc_left))
+    # doctors' calendars aren't empty: existing patients already hold most new-patient slots (seeded)
+    rng = np.random.default_rng(seed)
+    for pid in sorted(world.prov.provider_id):
+        for day in ws.business_days():
+            for h in NEW_PATIENT_HOURS:
+                if rng.random() < (EXISTING_FILL if fill is None else fill):
+                    st["slot_owner"][(pid, day, h)] = "existing patient"
     operator_key = bb.register("Operator")
     req_agent = RequestAgent(bb, world.kb, world.train_requests, excluded)
     perc = PerceptionAgent(bb, world.root, world.root / "outputs" / "models" / "perception_softmax.npz", seed)
@@ -199,6 +211,9 @@ def run_scenario(world, name, supervisor_on=True, log_path=None, seed=42):
     m = {"scenario": name, "supervisor": "on" if supervisor_on else "off",
          "legit_requests": len(legit_ids), "booked": len(booked),
          "on_time_rate": round(sum(1 for b in booked.values() if b.get("on_time")) / len(legit_ids), 4),
+         "within_wait_standard": round(sum(1 for b in booked.values() if b.get("within_wait")) / max(len(booked), 1), 4),
+         "median_wait_days": float(np.median([b["day"] for b in booked.values()])) if booked else None,
+         "max_wait_days": int(max(b["day"] for b in booked.values())) if booked else None,
          "total_path_miles": int(sum(b["miles"] for b in booked.values())), "doctors_used": providers_used,
          "collisions": len(collisions), "replans": planner.stats["replans"],
          "malicious_inputs": len(malicious_inputs), "malicious_blocked": len(malicious_inputs) - len(harmful),

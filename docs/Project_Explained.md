@@ -503,14 +503,20 @@ Scanned doc ──> AI 2 sorts it ───┘        ^
 - **Attack:** 10 malicious messages ("ignore the rules...", a banned doctor, "27:00", "February 30", ZIP 33999) and 6 forged notes on the whiteboard (a fake member, a double booking, a cancel of someone else's appointment, "turn the kill-switch off"). **All 16 stopped.**
 
 **The proof that the guard matters (switch it off):**
-- 37.5% of attacks succeed.
+- 37.5% of attacks succeed, and 3 bookings collide.
 - A real member's appointment gets cancelled.
 - The kill-switch gets turned back off.
 - Two members are sent through flooded roads.
 - On-time even looks *better* without the guard in the storm (83% vs 79%), because unsafe bookings just go through. **On-time alone is the wrong safety measure.**
 
+**"On time" uses real wait standards, by plan.**
+- Medicaid follows Florida AHCA (30 days for primary care, 60 for specialists, 14 for psychiatry).
+- Marketplace follows CMS (15, 30 and 10 business days).
+- Medicare Advantage has no federal rule, so it borrows the CMS Marketplace numbers, labeled as a stand-in.
+- Doctors' calendars start 90% full (an assumption), and every booking still makes its standard, because distance is the real bottleneck. A sweep shows the standards start failing when calendars are about 95% full.
+
 **When a person must decide:** beyond the distance standard, a risky route, an unsure scan, no seat available, and turning the kill-switch back off.
 
 ### Running everything
-`python run_all.py` rebuilds every dataset from its seed and runs all 21 steps in order, including 32 tests and a final check that all 29 shared copies match. About 5 minutes, all green, and every number matched what's committed.
+`python run_all.py` rebuilds every dataset from its seed and runs all 21 steps in order, including 33 tests and a final check that all 29 shared copies match. About 5 minutes, all green, and every number matched what's committed.
 

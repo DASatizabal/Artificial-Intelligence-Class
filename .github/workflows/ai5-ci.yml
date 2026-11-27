@@ -1,4 +1,4 @@
-# Tiny CI for the AI Part 5 agent swarm: lint + the 17 tests (one per invariant, agents, one-command run).
+# Tiny CI for the AI Part 5 agent swarm: lint + the 18 tests (one per invariant, agents, one-command run).
 name: AI Part 5 CI
 on:
   push:

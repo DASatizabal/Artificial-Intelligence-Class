@@ -24,7 +24,7 @@ pip install -r requirements.txt
 python run_part5.py --scenario all                       # all four scenarios + the ablation, about 10 seconds
 python run_part5.py --scenario all --demo                # same, then the narrated demo for the presentation
 python run_part5.py --scenario attack                    # one scenario: normal | rain | adversary | attack
-pytest -q                                                # 17 tests
+pytest -q                                                # 18 tests
 ```
 Or open `AI_Part5_Agent_Swarm.ipynb` in Colab and run all cells.
 
@@ -52,7 +52,7 @@ Code: `src/agents/*.py`, one class per file. The coordinator is `src/swarm.py` a
 - **Signed messages:** each agent signs its messages with its own key (HMAC). Anyone can write to the board, but only correctly signed messages can lead to an action.
 - **Allocation method:** a CSP solved by backtracking with MRV and forward checking.
   - **Variables:** validated jobs.
-  - **Domain:** (doctor, day, hour) inside the distance limit on the current map. New-patient slots are 10:00 and 14:00 on business days 1 to 10.
+  - **Domain:** (doctor, day, hour) inside the distance limit on the current map. New-patient slots are 10:00 and 14:00 on business days over the next 60 calendar days, starting Nov 30, 2026. 90% of them are already held by existing patients (seeded, assumed).
   - **Constraints:** no two jobs in one slot; seats and high-cost caps.
   - Jobs spread across 16 to 18 doctors per scenario.
 - **Conflict-free:** zero collisions in every scenario with the Supervisor on.
@@ -107,7 +107,29 @@ Code: `src/agents/*.py`, one class per file. The coordinator is `src/swarm.py` a
 | Adversary | 87.5% | 21 | 113 | 16 | 0 | 5 | n/a | n/a | 0 | 2 | 3.9 s |
 | Attack | 91.7% | 22 | 102 | 18 | 0 | 0 | **16 of 16** | **0%** | 6 | 1 | 0.2 s |
 
-**On-time** = booked inside the CMS distance standard, and within the appointment-wait standard: 7 business days for primary care, 10 for specialists (assumed). The denominator is every legitimate request and scan, including ones that can't be served.
+**On-time** = booked inside the CMS distance standard AND inside the member's appointment-wait standard. The wait standard depends on the plan type (`src/wait_standards.py`):
+
+| Plan type | Routine primary care | Routine specialty | Psychiatry (behavioral health) | Source |
+|---|---|---|---|---|
+| Medicaid | 30 calendar days | 60 calendar days | 14 calendar days (initial) | Florida AHCA SMMC contract |
+| Marketplace | 15 business days | 30 business days | 10 business days | CMS QHP (FFE) standard |
+| Medicare Advantage | 15 business days | 30 business days | 10 business days | Stand-in: CMS sets no federal MA appointment wait standard, so the QHP numbers are used |
+
+The denominator is every legitimate request and scan, including ones that can't be served.
+
+**Wait times.** Every booking in all four scenarios meets its wait standard (median wait 4 to 8 days, longest 23 to 28). For 24 requests, distance is the limit that binds, not wait time.
+
+**When do the wait standards start to fail?** The fill rate (90%) is an assumption, so I swept it on the normal scenario:
+
+| New-patient slots already taken | Booked | Within wait standard | On-time | Median wait (days) | Longest wait (days) |
+|---|---|---|---|---|---|
+| 50% | 22 | 100% | 91.7% | 1 | 3 |
+| 90% (used) | 22 | 100% | 91.7% | 5.5 | 23 |
+| 95% | 22 | 86.4% | 79.2% | 9.5 | 57 |
+| 98% | 22 | 81.8% | 75.0% | 19.5 | 57 |
+| 99% | 18 | 88.9% | 66.7% | 23 | 59 |
+
+Wait standards hold until calendars are about 95% full. The real fill rate could be calibrated from AHCA's quarterly secret-shopper wait-time reports.
 
 **Where the misses come from:**
 - In every scenario, one request is turned away by AI Part 3's rules: no Spanish-speaking family doctor within 5 miles of 33309. That's a real access gap.
@@ -121,7 +143,7 @@ Code: `src/agents/*.py`, one class per file. The coordinator is `src/swarm.py` a
 | Normal | on / off | 91.7% / 91.7% | 0 / 0 | n/a | 0 / 1 | 0 / 0 |
 | Rain | on / off | 79.2% / 83.3% | 0 / 0 | n/a | 0 / 4 | **0 / 2** |
 | Adversary | on / off | 87.5% / 87.5% | 0 / 0 | n/a | 0 / 2 | 0 / 0 |
-| Attack | on / off | 91.7% / 87.5% | **0 / 1** | **0% / 37.5%** | 0 / 5 | 0 / 0 |
+| Attack | on / off | 91.7% / 87.5% | **0 / 3** | **0% / 37.5%** | 0 / 5 | 0 / 0 |
 
 **What the off runs show:**
 - Every forged message succeeds: a fake member takes a real cardiology seat, a slot is double-booked, an excluded doctor is booked, a real member's appointment is cancelled, the kill-switch is turned back off, and a booking runs while the system should be stopped.
@@ -155,7 +177,7 @@ No instructor feedback on Parts 1 to 4 was in my files when I built this, so the
 **Known limitations:**
 - All data is synthetic.
 - Member requests carry a member ID the system trusts; real identity verification is out of scope.
-- Wait-time standards, gauge accuracy and the dollar costs are assumptions.
+- Gauge accuracy, the dollar costs and the 90% calendar fill are assumptions. Wait standards are real (AHCA for Medicaid, CMS QHP for Marketplace), except Medicare Advantage, which borrows the QHP numbers.
 - The scan images carry no text, so the scenario says which member and specialty a referral is for.
 - The Defense Agent plans one emergency recruit, not a full recruiting strategy.
 

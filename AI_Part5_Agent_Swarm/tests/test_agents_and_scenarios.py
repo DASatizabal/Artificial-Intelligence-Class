@@ -60,3 +60,13 @@ def test_one_command_runs_all_scenarios():
     log = [json.loads(line) for line in open(ROOT / "decision_log.jsonl")]
     assert any(e["kind"] == "kill_switch" for e in log) and any(e.get("type") == "veto" for e in log)
     assert (res.doctors_used >= 3).all()                   # jobs spread across at least 3 doctors
+
+
+def test_wait_standards_by_plan_type():
+    import wait_standards as ws
+    assert ws.limit("Medicaid", "primary care") == (30, "calendar")
+    assert ws.limit("Medicaid", "cardiology") == (60, "calendar") and ws.limit("Medicaid", "psychiatry") == (14, "calendar")
+    assert ws.limit("Marketplace", "primary care") == (15, "business") and ws.limit("Medicare Advantage", "dermatology") == (30, "business")
+    # Nov 30, 2026 is a Monday: calendar day 7 (Dec 7) is the 5th business day
+    assert ws.wait(7, "business") == 5 and ws.wait(7, "calendar") == 7
+    assert ws.on_time(14, "Medicaid", "psychiatry") and not ws.on_time(15, "Medicaid", "psychiatry")
