@@ -1,0 +1,10 @@
+model,test_MAE,test_MASE,test_MAPE_total,test_total_bias_pct,drift_MAE,drift_MASE,drift_MAPE_total,drift_total_bias_pct,params,train_seconds,epochs,test_high_cost_roc_auc
+Naive (last month repeats),1003.42,1.0114,9.67,-9.77,1005.45,1.0134,2.6,0.62,,,,0.6507
+Seasonal naive (same months last year),996.76,1.0047,10.78,-10.96,1025.3,1.0334,5.63,4.77,,,,0.6944
+Mean of last 6 months,923.47,0.9308,7.79,-7.9,918.91,0.9262,3.34,2.7,,,,0.7123
+Linear (ridge) on the flattened window,639.09,0.6441,74.05,-74.08,594.73,0.5994,73.2,-73.22,117.0,0.01,,0.7293
+LSTM (hidden 64),620.97,0.6259,79.5,-79.54,581.13,0.5857,78.14,-78.17,23043.0,7.03,48.0,0.7279
+"Transformer (2 layers, 4 heads, d 32)",621.93,0.6269,81.89,-81.87,582.87,0.5875,80.84,-80.86,20291.0,8.67,19.0,0.7378
+Linear Poisson (mean forecast),860.98,0.8678,8.66,-8.82,806.67,0.8131,3.47,-1.99,39.0,0.03,,0.7501
+LSTM Poisson (mean forecast),865.92,0.8728,9.95,-10.14,810.57,0.817,4.48,-3.93,23043.0,2.43,15.0,0.7517
+Transformer Poisson (mean forecast),881.04,0.888,7.12,-7.27,818.15,0.8246,3.25,-2.26,20291.0,8.19,16.0,0.7458

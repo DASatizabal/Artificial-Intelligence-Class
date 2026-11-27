@@ -1,0 +1,360 @@
+{
+  "seed": 42,
+  "bayes_net": {
+    "cutoff_dollars": 3904.47,
+    "train_rows": 13500,
+    "test_rows": 3000,
+    "queries": {
+      "P(ER | distance)": {
+        "0-2": 0.3685,
+        "3-5": 0.4522,
+        "6+": 0.5247
+      },
+      "P(saw PCP | distance)": {
+        "0-2": 0.6956,
+        "3-5": 0.5646,
+        "6+": 0.2883
+      },
+      "P(high-cost | distance)": {
+        "0-2": 0.0908,
+        "3-5": 0.0939,
+        "6+": 0.0973
+      },
+      "P(high-cost | ER, chronic 3+)": {
+        "no ER": 0.1367,
+        "ER": 0.2235
+      },
+      "explaining away": {
+        "P(6+ mi)": 0.0647,
+        "P(6+ mi | ER)": 0.082,
+        "P(6+ mi | ER, chronic 3+)": 0.0823,
+        "P(6+ mi | ER, chronic 0)": 0.0923
+      },
+      "d-separation (age vs distance)": {
+        "P(6+ mi | age 65+)": 0.0647,
+        "P(6+ mi)": 0.0647,
+        "P(6+ mi | age 65+, high-cost)": 0.0681,
+        "P(6+ mi | high-cost)": 0.0681
+      }
+    },
+    "likelihood_weighting": {
+      "exact": 0.1264,
+      "runs": [
+        {
+          "samples": 100,
+          "estimate": 0.07,
+          "abs_error": 0.0564
+        },
+        {
+          "samples": 1000,
+          "estimate": 0.1177,
+          "abs_error": 0.0087
+        },
+        {
+          "samples": 10000,
+          "estimate": 0.1291,
+          "abs_error": 0.0027
+        },
+        {
+          "samples": 50000,
+          "estimate": 0.1269,
+          "abs_error": 0.0005
+        }
+      ]
+    },
+    "prediction": [
+      {
+        "model": "Bayesian network (6 nodes)",
+        "roc_auc": 0.7308,
+        "pr_auc": 0.2357,
+        "brier": 0.0842,
+        "calibration_gap": 0.015,
+        "mean_predicted": 0.1009,
+        "real_rate": 0.1017
+      },
+      {
+        "model": "Logistic regression, balanced (MI Part 2)",
+        "roc_auc": 0.7523,
+        "pr_auc": 0.3372,
+        "brier": 0.195,
+        "calibration_gap": 0.3133,
+        "mean_predicted": 0.4149,
+        "real_rate": 0.1017
+      }
+    ],
+    "p_star": 0.0909,
+    "threshold_policies": [
+      {
+        "policy": "BN at p* (cost-optimal)",
+        "flagged": 1008,
+        "recall": 0.6656,
+        "false_alarms": 805,
+        "missed": 102,
+        "cost_per_1000_members": 30417.0
+      },
+      {
+        "policy": "BN top 10%",
+        "flagged": 366,
+        "recall": 0.3279,
+        "false_alarms": 266,
+        "missed": 205,
+        "cost_per_1000_members": 38600.0
+      },
+      {
+        "policy": "Flag nobody",
+        "flagged": 0,
+        "recall": 0.0,
+        "false_alarms": 0,
+        "missed": 305,
+        "cost_per_1000_members": 50833.0
+      },
+      {
+        "policy": "Flag everybody",
+        "flagged": 3000,
+        "recall": 1.0,
+        "false_alarms": 2695,
+        "missed": 0,
+        "cost_per_1000_members": 44917.0
+      },
+      {
+        "policy": "LR balanced at 0.5",
+        "flagged": 989,
+        "recall": 0.6689,
+        "false_alarms": 785,
+        "missed": 101,
+        "cost_per_1000_members": 29917.0
+      }
+    ],
+    "drift": [
+      {
+        "chronic": "0",
+        "period": "before (2025)",
+        "P(ER | no checkup)": 0.2526,
+        "P(ER | checkup)": 0.2295,
+        "ratio": 1.101
+      },
+      {
+        "chronic": "0",
+        "period": "after Pinecrest leaves (Jun-Sep 2026)",
+        "P(ER | no checkup)": 0.2796,
+        "P(ER | checkup)": 0.2487,
+        "ratio": 1.124
+      },
+      {
+        "chronic": "1-2",
+        "period": "before (2025)",
+        "P(ER | no checkup)": 0.512,
+        "P(ER | checkup)": 0.4374,
+        "ratio": 1.17
+      },
+      {
+        "chronic": "1-2",
+        "period": "after Pinecrest leaves (Jun-Sep 2026)",
+        "P(ER | no checkup)": 0.4986,
+        "P(ER | checkup)": 0.4416,
+        "ratio": 1.129
+      },
+      {
+        "chronic": "3+",
+        "period": "before (2025)",
+        "P(ER | no checkup)": 0.6802,
+        "P(ER | checkup)": 0.6446,
+        "ratio": 1.055
+      },
+      {
+        "chronic": "3+",
+        "period": "after Pinecrest leaves (Jun-Sep 2026)",
+        "P(ER | no checkup)": 0.708,
+        "P(ER | checkup)": 0.7037,
+        "ratio": 1.006
+      }
+    ],
+    "distance_shift": {
+      "share 6+ mi, 2025 training": 0.0647,
+      "share 6+ mi, Jun-Sep 2026": 0.1407
+    },
+    "risk_table": [
+      {
+        "chronic": "0",
+        "0-2 mi": 0.2031,
+        "3-5 mi": 0.2701,
+        "6+ mi": 0.3431
+      },
+      {
+        "chronic": "1-2",
+        "0-2 mi": 0.4143,
+        "3-5 mi": 0.5103,
+        "6+ mi": 0.5621
+      },
+      {
+        "chronic": "3+",
+        "0-2 mi": 0.6038,
+        "3-5 mi": 0.6831,
+        "6+ mi": 0.8289
+      }
+    ]
+  },
+  "q_learning": {
+    "main": {
+      "episodes": 6000,
+      "gamma": 0.95,
+      "alpha0": 0.8,
+      "tau": 500,
+      "eps_decay": 0.998,
+      "train_seconds": 1.3,
+      "convergence_episode": 750,
+      "final_avg_return_last100": -1.75,
+      "start_cells": 881,
+      "reach_rate": 0.9069,
+      "optimal_rate": 0.8365,
+      "mean_extra_miles_when_reached": 0.18
+    },
+    "sensitivity": [
+      {
+        "eps_decay": 0.99,
+        "alpha0": 0.3,
+        "convergence_episode": 2264,
+        "avg_return_last100": -13.0,
+        "start_cells": 881,
+        "reach_rate": 0.6583,
+        "optimal_rate": 0.5891,
+        "mean_extra_miles_when_reached": 0.231
+      },
+      {
+        "eps_decay": 0.99,
+        "alpha0": 0.8,
+        "convergence_episode": 782,
+        "avg_return_last100": -3.54,
+        "start_cells": 881,
+        "reach_rate": 0.9092,
+        "optimal_rate": 0.7571,
+        "mean_extra_miles_when_reached": 0.355
+      },
+      {
+        "eps_decay": 0.998,
+        "alpha0": 0.3,
+        "convergence_episode": 2281,
+        "avg_return_last100": -15.28,
+        "start_cells": 881,
+        "reach_rate": 0.6459,
+        "optimal_rate": 0.6107,
+        "mean_extra_miles_when_reached": 0.137
+      },
+      {
+        "eps_decay": 0.998,
+        "alpha0": 0.8,
+        "convergence_episode": 740,
+        "avg_return_last100": -3.1,
+        "start_cells": 881,
+        "reach_rate": 0.8978,
+        "optimal_rate": 0.8173,
+        "mean_extra_miles_when_reached": 0.215
+      },
+      {
+        "eps_decay": 0.9995,
+        "alpha0": 0.3,
+        "convergence_episode": 2575,
+        "avg_return_last100": -16.11,
+        "start_cells": 881,
+        "reach_rate": 0.7435,
+        "optimal_rate": 0.681,
+        "mean_extra_miles_when_reached": 0.217
+      },
+      {
+        "eps_decay": 0.9995,
+        "alpha0": 0.8,
+        "convergence_episode": 1624,
+        "avg_return_last100": -7.53,
+        "start_cells": 881,
+        "reach_rate": 0.9274,
+        "optimal_rate": 0.9069,
+        "mean_extra_miles_when_reached": 0.054
+      }
+    ],
+    "storm": {
+      "flooded_cells": 26,
+      "old_policy_on_flooded_map": {
+        "start_cells": 855,
+        "reach_rate": 0.2433,
+        "optimal_rate": 0.2257,
+        "mean_extra_miles_when_reached": 0.144
+      },
+      "warm start (keep old Q)": {
+        "start_cells": 855,
+        "reach_rate": 0.7006,
+        "optimal_rate": 0.6398,
+        "mean_extra_miles_when_reached": 0.184
+      },
+      "from scratch": {
+        "start_cells": 855,
+        "reach_rate": 0.6211,
+        "optimal_rate": 0.1322,
+        "mean_extra_miles_when_reached": 2.177
+      },
+      "astar_replan_note": "A* replans instantly on the flooded map because it knows the map; Q-learning must re-learn by driving."
+    }
+  },
+  "stress_game": {
+    "setup_seconds": 3.34,
+    "placed_no_exit_no_recruit": 465,
+    "placed_if_group_leaves": {
+      "Pinecrest Medical Group": 402,
+      "Hollywood Medical Group": 423,
+      "Pembroke Pines Medical Group": 445,
+      "Hialeah Medical Group": 437,
+      "Hialeah Gardens Medical Group": 436,
+      "Miramar Medical Group": 459
+    },
+    "recruit_shortlist": [
+      "P0024",
+      "P0021",
+      "P0018",
+      "P0033",
+      "P0040",
+      "P0112",
+      "P0117",
+      "P0063"
+    ],
+    "exit_groups": [
+      "Pinecrest Medical Group",
+      "Hollywood Medical Group",
+      "Pembroke Pines Medical Group",
+      "Hialeah Medical Group",
+      "Hialeah Gardens Medical Group",
+      "Miramar Medical Group"
+    ],
+    "minimax_plain": {
+      "first_recruit": "P0024",
+      "worst_exit": "Pinecrest Medical Group",
+      "guaranteed_placed": 442,
+      "nodes": 392
+    },
+    "minimax_alpha_beta": {
+      "first_recruit": "P0024",
+      "worst_exit": "Pinecrest Medical Group",
+      "guaranteed_placed": 442,
+      "nodes": 82
+    },
+    "emergency_recruit_after_worst_exit": "P0021",
+    "expectimax_pinecrest_40pct": {
+      "first_recruit": "P0024",
+      "expected_placed": 462.4,
+      "worst_case_placed": 442
+    },
+    "expectimax_uniform": {
+      "first_recruit": "P0024",
+      "expected_placed": 470.33,
+      "worst_case_placed": 442
+    },
+    "exit_probabilities_assumed": {
+      "Pinecrest Medical Group": 0.4,
+      "Hollywood Medical Group": 0.12,
+      "Pembroke Pines Medical Group": 0.12,
+      "Hialeah Medical Group": 0.12,
+      "Hialeah Gardens Medical Group": 0.12,
+      "Miramar Medical Group": 0.12
+    },
+    "leaf_evaluations_cached": 150
+  },
+  "runtime_seconds": 23.5
+}

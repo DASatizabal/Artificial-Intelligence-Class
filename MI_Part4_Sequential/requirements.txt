@@ -1,0 +1,7 @@
+# exact versions this project was run and checked with (CPU)
+torch==2.15.0
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==12.3.0
