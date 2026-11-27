@@ -1,7 +1,7 @@
 {
   "seed": 42,
   "sync_check": {
-    "files_checked": 15,
+    "files_checked": 29,
     "all_identical": true
   },
   "reproduced_from_parts": {
@@ -245,5 +245,5 @@
     }
   },
   "all_answers_pass_schema": true,
-  "runtime_seconds": 43.9
+  "runtime_seconds": 61.5
 }

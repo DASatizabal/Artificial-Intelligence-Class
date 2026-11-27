@@ -364,7 +364,7 @@ Scanned doc ──> AI 2 sorts it ───┘        ^
 **Stage 0, sync check (the photocopy check).**
 - Every Part keeps its own copy of the map, the doctors, the claims and the images, so it runs alone in Colab.
 - Copies drift, like five people each editing their own printout of the same spreadsheet.
-- The check fingerprints all 15 shared files and stops the run if any copy is different.
+- The check fingerprints all 29 shared files and stops the run if any copy is different.
 
 **Stage 1, the member's report card (all three MI Parts).**
 - **MI 1:** dollars. How much will this member cost next quarter? (We use the linear model because we add dollars up per doctor; the log model guesses the typical member and undercounts totals.)
@@ -410,4 +410,107 @@ Scanned doc ──> AI 2 sorts it ───┘        ^
 - The chat requests and scans have no member attached, so each is paired with a member at random (same ZIP when possible).
 - Seats are handed out in request order.
 - It's one month's snapshot, with no time passing yet.
+
+## Part 4: Reason under uncertainty, learn by trying, plan against an opponent
+
+### AI Part 4: Bayes net, Q-learning, minimax (Nov 27)
+
+**1. Bayesian network = a family tree of causes.**
+- Six boxes: age, chronic conditions, distance to the doctor, recent checkup, ER visit, high-cost next quarter. Arrows show what causes what: distance makes checkups less likely, and missed checkups make ER visits more likely.
+- Every box has a small table **counted** from the 2025 claims, with +1 added everywhere so nothing is ever 0%.
+- **What it tells us:** going from 0 to 2 miles to 6+ miles raises the chance of an ER visit from 37% to 52%, and drops the chance of a recent checkup from 70% to 29%.
+- **Explaining away:** an ER visit makes "lives far away" more likely. If we also learn the member has no chronic conditions, distance becomes the likelier explanation (6.5% to 8.2% to 9.2%).
+- **Its superpower is honesty, not ranking.** It ranks members slightly worse than MI Part 2's model (0.731 vs 0.752), but when it says 10%, it's 10%. The weighted logistic regression says 41% on average when the truth is 10%.
+- **Why honesty matters:** the cost-optimal rule flags a member when P(high-cost) is at least C_FP / (C_FP + C_FN) = $50 / ($50 + $500) = 9.1%. That only works with honest probabilities.
+
+**2. Q-learning = learning a city by driving it.**
+- No map. The agent gets -1 per mile, -5 for hitting water, and +20 for reaching Dr. Rios's office. After 6,000 tries (about 1 second) it reaches the office from 91% of starting spots, and takes the true shortest route from 84%.
+- **The learning rate matters most.** Too small (0.3) and it's still lost after 4,000 tries.
+- **Storm test:** two rows flood. The old habits work from only 24% of spots. Relearning from the old habits gets 64% shortest routes; starting over gets 13%. (A* just recalculates instantly, because it has the map.)
+
+**3. Minimax = chess against a provider group.**
+- Move 1: we recruit a doctor. Move 2: the worst group walks out. Move 3: we make an emergency recruit.
+- Pinecrest walking out is the worst case: seated members drop from 465 to 402.
+- **Minimax says:** recruit P0024 now, and P0021 if Pinecrest leaves. That guarantees 442 seated.
+- **Alpha-beta** = skipping moves that can't change the answer. Same plan, 82 positions checked instead of 392.
+- **Expectimax** = assume each group *might* leave (Pinecrest 40%), not the worst. Same first recruit. When worst case and average case agree, the decision is robust.
+
+### MI Part 4: Sequence models (Nov 27)
+
+**The question:** from a member's last 6 months, predict each of the next 3 months.
+- **LSTM** = reads the months in order with a running memory.
+- **Transformer** = every month looks at every other month at once (attention).
+
+**The big lesson: what you aim at matters more than the model.**
+- **Trained on log(cost)** (to tame giant bills): they nail the *typical* member, cutting the average miss from $923 to $621. But they **undercount the whole population's bill by about 80%**, because the typical member is cheaper than the average one.
+- **The textbook fix (smearing) overshot by 130 to 190%.**
+- **The real fix:** train on dollars with a **Poisson loss**, which aims at the *average*. Totals land within 7 to 10% before Pinecrest leaves and 2 to 4% after. They also rank high-cost members as well as MI Part 2's champion.
+- **The LSTM, the Transformer and a plain linear model all end up about tied.** The Transformer's attention is spread almost evenly over the 6 months, so it's basically averaging.
+
+**Intervals: two kinds of "I'm not sure."**
+- **MC Dropout** (ask the model 30 times) only measures the model's own doubt. Its 80% band caught real bills only 19 to 24% of the time.
+- **Conformal intervals** come from how wrong the model actually was on held-out members. They caught 81%, right on target.
+
+**Text Transformer vs bag-of-words.**
+- **Held-out requests:** a tie (99.45%).
+- **New wording:** it does slightly worse (80.6% vs 83.3%). 30% of the words were never seen, and 360 training sentences isn't enough for a model with 85,000 parameters.
+
+## Part 5: Put it all together, and make it safe
+
+### MI Part 5: The final integrated system (Nov 27)
+
+**Think of it as a factory line with a quality inspector walking alongside.** Data, then (optional) synthetic data, then supervised models, then sequence models, then the graph recommender, then RL, then the API. The inspector (MLOps) writes down every measurement with a fingerprint of the exact data and settings that produced it.
+
+**What each station found:**
+- **Calibration:**
+  - Class weights make the models over-worried: their percentages run far above the real rate (calibration gap 0.29).
+  - **Temperature scaling** only stretches or squeezes the scores, so it can't fix that. **Platt scaling** also slides them down: calibration gap 0.288 to 0.023.
+  - Lesson: a scale problem and a shift problem need different fixes.
+- **VAE (synthetic members):**
+  - It learns to compress a real high-cost member into 4 numbers and rebuild it, then makes new members from random numbers.
+  - They match the real averages but are about **half as varied**: "typical" sick members, not the unusual ones the model misses. Adding them made PR-AUC slightly worse at every level.
+  - Privacy check passed: no synthetic member is a copy of a real one.
+- **Graph recommender** ("members who share your doctors also saw..."):
+  - It beats "most popular doctor" by about 3x, but loses to "nearest doctor."
+  - Combined with distance, it's the best (Hit@5 0.477).
+- **Drift check:**
+  - PSI (a whole-distribution comparison) said distance was "stable" after Pinecrest left.
+  - But the share of members beyond the 5-mile limit **doubled**.
+  - Access problems live in the tail, so we check the tail too.
+- **API:** `/predict`, `/recommend`, `/forecast`, `/policy`, `/intent`.
+- **Tests and CI:** 15 tests, run on GitHub on every push.
+
+### AI Part 5: The agent "swarm" with a safety guard (Nov 27)
+
+**Analogy: a hospital scheduling office with six specialists and a compliance officer.** Everyone works off one shared whiteboard (the blackboard). Every note on it is signed.
+
+| Agent | Job | Built from |
+|---|---|---|
+| Request | reads the member's message, checks the rules | AI Part 3 |
+| Perception | reads scanned referrals | AI Part 2 |
+| Planner | books a doctor, day and hour; never double-books | AI Part 1 (A* + CSP) |
+| Risk | "is this drive safe?" from noisy flood gauges | AI Part 4 (Bayes) |
+| Defense | a provider group walks out: recruit and replan | AI Part 4 (minimax) |
+| Safety Supervisor | checks 8 rules before anything happens; kill-switch | new |
+
+**Four scenarios:**
+- **Normal:** 92% of legitimate requests booked on time, zero double bookings.
+- **Hurricane:**
+  - Flood gauges are noisy. A "wet" reading means 82% likely flooded, a "dry" reading 2.6%.
+  - A drive is too risky above 20%, from p* = $25 / ($25 + $100): the cost of an unneeded reroute vs the cost of sending someone into a flooded road.
+  - Risky routes get replanned. One member whose own street flooded goes to a person. 79% on time.
+- **Adversary:** Pinecrest walks out mid-day (15 doctors, 5 bookings cancelled). Defense recruits by minimax and the planner rebooks. 88% on time.
+- **Attack:** 10 malicious messages ("ignore the rules...", a banned doctor, "27:00", "February 30", ZIP 33999) and 6 forged notes on the whiteboard (a fake member, a double booking, a cancel of someone else's appointment, "turn the kill-switch off"). **All 16 stopped.**
+
+**The proof that the guard matters (switch it off):**
+- 37.5% of attacks succeed.
+- A real member's appointment gets cancelled.
+- The kill-switch gets turned back off.
+- Two members are sent through flooded roads.
+- On-time even looks *better* without the guard in the storm (83% vs 79%), because unsafe bookings just go through. **On-time alone is the wrong safety measure.**
+
+**When a person must decide:** beyond the distance standard, a risky route, an unsure scan, no seat available, and turning the kill-switch back off.
+
+### Running everything
+`python run_all.py` rebuilds every dataset from its seed and runs all 21 steps in order, including 32 tests and a final check that all 29 shared copies match. About 5 minutes, all green, and every number matched what's committed.
 

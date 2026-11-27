@@ -158,5 +158,5 @@
     "node_expansions": 7047,
     "providers_considered_without_pruning_note": "Manhattan lower bound stops the search once the top 3 are certain"
   },
-  "runtime_seconds": 1.03
+  "runtime_seconds": 1.02
 }

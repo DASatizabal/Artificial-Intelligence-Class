@@ -14,7 +14,7 @@ Or open `Integrated_Pipeline.ipynb` in Colab and run all cells. It clones the re
 ## Stages
 | Stage | File | Parts used | What it hands on |
 |---|---|---|---|
-| 0 Sync check | `sync_check.py` | all | Fails if any of the 15 shared files (data, code, images, hand-offs) differs between Parts |
+| 0 Sync check | `sync_check.py` | all | Fails if any of the 29 shared files (data, code, images, hand-offs) differs between Parts |
 | 1 Member scoring | `member_scores.py` | MI 1, MI 2, MI 3 | Predicted dollars, high-cost flag, MC Dropout "unsure" flag, HMM watch list for the 600 planner members |
 | 2 Planner + cost | `panel_cost.py` | AI 1, MI 1, MI 2 | Seats members (MI 2 flag), puts MI 1 dollars on every panel, tests the high-cost cap, reports the seats left |
 | 3 Front door | `front_door.py` | AI 3, AI 1, MI 3 | AI 3 reads the request; integration rules I1 to I7 match it to a doctor who still has a seat |
