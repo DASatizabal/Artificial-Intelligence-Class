@@ -1,6 +1,8 @@
 # MI Part 2: Classification Pipeline (the high-cost flag)
 Provider Network Access and Cost Planner · David Satizabal · CAI4510C Machine Intelligence
 
+> **Update, Nov 29, 2026: real provider network.** Every Part now runs on our plan's network built from the real Humana and Sunshine Medicaid directories (made-up names) on a real 1-mile Census map of Broward and Miami-Dade (see `../Provider_Network/`). The submitted report and the text below this box describe the earlier synthetic version, kept at commit 8eefe26. Current results: the "always no" baseline is 90% accurate and catches nobody; balanced logistic regression catches 68.5% of next quarter's high-cost members (ROC-AUC 0.763, PR-AUC 0.320) and hands the riskiest 10% to the AI planner.
+
 Predict whether a member will be high-cost next quarter (top 10% of next-quarter cost; line set from training months = $3,904). The flag feeds the AI Part 1 planner. Same synthetic, seeded data as MI Part 1.
 
 ## Run it

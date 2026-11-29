@@ -1,11 +1,11 @@
 {
- "total_seconds": 513.6,
+ "total_seconds": 499.2,
  "all_ok": true,
  "steps": [
   {
    "step": "Our plan's network from Humana + Sunshine",
    "folder": "Provider_Network",
-   "seconds": 0.4,
+   "seconds": 0.5,
    "ok": true
   },
   {
@@ -53,7 +53,7 @@
   {
    "step": "MI1 EDA + regression",
    "folder": "MI_Part1_EDA_Regression",
-   "seconds": 2.7,
+   "seconds": 2.6,
    "ok": true
   },
   {
@@ -71,25 +71,25 @@
   {
    "step": "AI1 search + CSP planner",
    "folder": "AI_Part1_Search_CSP",
-   "seconds": 86.6,
+   "seconds": 80.7,
    "ok": true
   },
   {
    "step": "AI2 generate documents",
    "folder": "AI_Part2_Perception",
-   "seconds": 4.3,
+   "seconds": 4.7,
    "ok": true
   },
   {
    "step": "Share documents",
    "folder": "Provider_Network",
-   "seconds": 0.4,
+   "seconds": 0.5,
    "ok": true
   },
   {
    "step": "AI2 perception",
    "folder": "AI_Part2_Perception",
-   "seconds": 12.0,
+   "seconds": 11.7,
    "ok": true
   },
   {
@@ -107,55 +107,55 @@
   {
    "step": "AI3 NLP + rules",
    "folder": "AI_Part3_NLP_KR",
-   "seconds": 2.7,
+   "seconds": 2.6,
    "ok": true
   },
   {
    "step": "MI3 generate documents",
    "folder": "MI_Part3_Neural",
-   "seconds": 4.3,
+   "seconds": 4.8,
    "ok": true
   },
   {
    "step": "MI3 neural models",
    "folder": "MI_Part3_Neural",
-   "seconds": 36.3,
+   "seconds": 37.9,
    "ok": true
   },
   {
    "step": "Integrated pipeline (Parts 1-3)",
    "folder": "Integrated_Pipeline",
-   "seconds": 111.1,
+   "seconds": 111.5,
    "ok": true
   },
   {
    "step": "AI4 Bayes net, Q-learning, minimax",
    "folder": "AI_Part4_Probabilistic_RL_Adversarial",
-   "seconds": 46.6,
+   "seconds": 46.7,
    "ok": true
   },
   {
    "step": "MI4 sequence models",
    "folder": "MI_Part4_Sequential",
-   "seconds": 54.3,
+   "seconds": 50.8,
    "ok": true
   },
   {
    "step": "MI5 generate visit graph",
    "folder": "MI_Part5_Final_System",
-   "seconds": 3.4,
+   "seconds": 3.1,
    "ok": true
   },
   {
    "step": "MI5 integrated system DAG",
    "folder": "MI_Part5_Final_System",
-   "seconds": 66.6,
+   "seconds": 62.7,
    "ok": true
   },
   {
    "step": "MI5 tests",
    "folder": "MI_Part5_Final_System",
-   "seconds": 4.3,
+   "seconds": 4.0,
    "ok": true
   },
   {
@@ -167,13 +167,13 @@
   {
    "step": "AI5 agent swarm, all scenarios",
    "folder": "AI_Part5_Agent_Swarm",
-   "seconds": 34.5,
+   "seconds": 32.9,
    "ok": true
   },
   {
    "step": "AI5 tests",
    "folder": "AI_Part5_Agent_Swarm",
-   "seconds": 35.2,
+   "seconds": 33.7,
    "ok": true
   },
   {

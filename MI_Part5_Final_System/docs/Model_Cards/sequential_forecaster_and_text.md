@@ -16,14 +16,14 @@
 
 | Set | MAE ($/member-month) | MASE | MAPE on monthly totals | 80% conformal coverage | 80% MC Dropout coverage |
 |---|---|---|---|---|---|
-| Test | 866 | 0.873 | 10.0% | 82.8% | 3.4% |
-| Drift | 811 | 0.817 | 4.5% | 80.4% | 3.4% |
+| Test | 807 | 0.866 | 15.6% | 78.6% | 8.1% |
+| Drift | 757 | 0.812 | 9.8% | 77.6% | 8.2% |
 
-- **Baseline:** "mean of last 6 months" scores MAE $923 and MAPE on totals 7.8%. The LSTM wins per member and is about even on totals.
+- **Baseline:** "mean of last 6 months" scores MAE $904 and MAPE on totals 9.2%. The LSTM wins per member but undercounts totals more (15.6%); in MI Part 4 the plain linear Poisson model is best on totals (11.9%).
 - **Horizon:** monthly data and a next-quarter question, so H = 3, not 14 or 30.
 - **Latency:** 0.18 ms per member (batch 1).
 
-**Limits.** MC Dropout intervals measure only the model's own uncertainty and cover just 3% of real bills. Use the conformal interval (validation-member misses). Big surprise bills (an ER visit or admission) can't be forecast.
+**Limits.** MC Dropout intervals measure only the model's own uncertainty and cover just 8% of real bills. Use the conformal interval (validation-member misses). Big surprise bills (an ER visit or admission) can't be forecast.
 
 ## Request-intent Transformer
 **Intended use.** Route a member's typed request to find_provider, check_network, change_pcp or report_access_issue.
@@ -31,8 +31,8 @@
 **Model.** 2 encoder layers, 4 heads, d = 64, 85,316 parameters, trained on 360 synthetic requests.
 
 **Metrics.**
-- Held-out test accuracy: 0.9945, the same as bag-of-words.
-- Challenge set (hand-written): 0.806, against 0.833 for bag-of-words. 30% of challenge words were never seen in training.
-- Latency: 0.7 ms per request.
+- Held-out test accuracy: 1.000 (bag-of-words: 0.9945).
+- Challenge set (hand-written): 0.722, against 0.861 for bag-of-words. 27% of challenge words were never seen in training.
+- Latency: about 1.2 ms per request.
 
 **Limits.** Small vocabulary. Bag-of-words stays the production intent model; the Transformer is a second opinion. An injection guard (AI Part 3 rules) must run before any model output is acted on.

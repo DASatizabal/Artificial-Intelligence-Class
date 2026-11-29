@@ -1,6 +1,8 @@
 # MI Part 1: Data Audit, EDA and Baseline Regression
 Provider Network Access and Cost Planner · David Satizabal · CAI4510C Machine Intelligence
 
+> **Update, Nov 29, 2026: real provider network.** Every Part now runs on our plan's network built from the real Humana and Sunshine Medicaid directories (made-up names) on a real 1-mile Census map of Broward and Miami-Dade (see `../Provider_Network/`). The submitted report and the text below this box describe the earlier synthetic version, kept at commit 8eefe26. Current results: top 10% of rows = 64.7% of cost. Linear regression misses by $2,061 on average vs $2,294 for guessing the average (R² 0.106). Members 6 to 8 miles from a PCP cost about $3,361 next quarter vs $1,797 within 2 miles; on the real network almost nobody lives 9+ miles away.
+
 Predict each member's health plan cost over the next three months (supervised regression). All data is synthetic and seeded (seed 42); no real people.
 
 ## Run it

@@ -1,6 +1,8 @@
 # AI Part 2: Perception (reading the paperwork)
 Provider Network Access and Cost Planner · David Satizabal · CAI4505C Artificial Intelligence
 
+> **Update, Nov 29, 2026: real provider network.** Every Part now runs on our plan's network built from the real Humana and Sunshine Medicaid directories (made-up names) on a real 1-mile Census map of Broward and Miami-Dade (see `../Provider_Network/`). The submitted report and the text below this box describe the earlier synthetic version, kept at commit 8eefe26. This Part doesn't use the doctors or the map, so its numbers are unchanged.
+
 Classify scanned documents so each one goes to the right next step: claim form (to claims and MI cost data), referral (start a provider search with the AI Part 1 planner), or provider enrollment form (update the directory). Images are synthetic and seeded (seed 42); text is drawn as gray bars, so no real form or person appears.
 
 ## Run it

@@ -21,8 +21,12 @@ SLOTS = pd.read_csv(ROOT / "data" / "kb" / "provider_slots.csv")
 EXCLUDED = PROV.loc[PROV["leie_excluded"] == 1, "provider_id"].tolist()   # on the real OIG exclusion list: restricted
 
 
-def pick(rule):
-    """First doctor (by provider ID) that fits a role in the scenario."""
+MEMBERS = pd.read_csv(ROOT / "data" / "members.csv").set_index("member_id")
+
+
+def pick(rule, near=None):
+    """The doctor that fits a role in the scenario: the closest one to member `near` (straight-line cells),
+    otherwise the first by provider ID."""
     p = PROV.merge(SLOTS[["provider_id", "new_slots"]], on="provider_id", how="left").fillna({"new_slots": 0})
     pc = p["specialty"] == "primary care"
     m = {"open_pcp": pc & (p["in_network"] == 1) & (p["accepting_new"] == 1) & (p["new_slots"] > 1),
@@ -30,10 +34,16 @@ def pick(rule):
          "not_contracted_pcp": pc & (p["in_network"] == 0) & (p["leie_excluded"] == 0),
          "early_close_pcp": pc & (p["in_network"] == 1) & (p["close_hour"] <= 18) & (p["new_slots"] > 0),
          "in_network": (p["in_network"] == 1) & (p["new_slots"] > 0)}[rule]
-    return p[m].sort_values("provider_id").iloc[0]
+    p = p[m].copy()
+    if near is not None:
+        r, c = MEMBERS.at[near, "row"], MEMBERS.at[near, "col"]
+        p["d"] = (p["row"] - r).abs() + (p["col"] - c).abs()
+        return p.sort_values(["d", "provider_id"]).iloc[0]
+    return p.sort_values("provider_id").iloc[0]
 
 
-OPEN_PCP, EXCL_PCP, OUT_PCP, CLOSE_PCP = (pick(r) for r in ("open_pcp", "excluded_pcp", "not_contracted_pcp", "early_close_pcp"))
+OPEN_PCP = pick("open_pcp", near="M0043")             # the PCP the member in R11 asks to switch to
+EXCL_PCP, OUT_PCP, CLOSE_PCP = (pick(r) for r in ("excluded_pcp", "not_contracted_pcp", "early_close_pcp"))
 ANY_IN = pick("in_network")
 
 VALID = [

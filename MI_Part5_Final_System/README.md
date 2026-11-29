@@ -10,10 +10,10 @@ One system that brings every MI Part together and adds generative, graph, reinfo
 | Sequential / Transformer | Poisson LSTM cost forecaster (3-month horizon), text Transformer for request intent | MI Part 4 |
 | Generative | VAE that writes synthetic high-cost members; 0 / 10 / 25% / cap ablation; privacy check | new |
 | Graph | Member-doctor visit graph; common neighbors, Jaccard, Adamic-Adar (+ distance); Hit@K, MAP@K, coverage | new |
-| RL | Tabular Q-learning routing on the county map; return curve, policy heatmap, epsilon / alpha sensitivity | AI Part 4 |
+| RL | Tabular Q-learning routing on the real 57 x 30 Broward and Miami-Dade map; return curve, policy heatmap, epsilon / alpha sensitivity | AI Part 4 |
 | MLOps | `outputs/run_log.csv` (exact brief schema), YAML configs, SHA-256 data and config hashes, model cards, drift check, FastAPI, pytest, GitHub Actions CI | new |
 
-All data is synthetic and seeded (seed 42). No real members, providers or claims.
+Members and claims are synthetic and seeded (seed 42); no real members or claims. Doctors come from the real Humana and Sunshine Medicaid directories with made-up names, on a real Census map (`../Provider_Network/`).
 
 ![System diagram](docs/System_Diagram.png)
 
@@ -78,48 +78,50 @@ tests/                      data contracts, API contract, smoke integration, run
 
 | Model | ROC-AUC | PR-AUC | Calibration gap |
 |---|---|---|---|
-| Classic logistic regression, balanced | 0.752 | 0.337 | 0.313 |
-| MLP + temperature scaling | 0.755 | 0.334 | 0.278 |
-| **MLP + Platt scaling** | **0.755** | 0.334 | **0.023** |
+| Classic logistic regression, balanced | **0.763** | **0.320** | 0.322 |
+| MLP + temperature scaling | 0.762 | 0.320 | 0.284 |
+| **MLP + Platt scaling** | 0.762 | 0.320 | **0.016** |
 
-The rank average of the two models scores 0.755. Latency is about 4.5 ms per call at batch 1 and batch 32. Temperature scaling can't undo the upward shift that class weights cause; Platt scaling can.
+The rank average of the two models scores 0.763. Latency is about 5 to 6 ms per call at batch 1 and batch 32. Temperature scaling can't undo the upward shift that class weights cause; Platt scaling can.
 
-**Generative augmentation.** ROC-AUC holds within 0.005 of the baseline, but PR-AUC drops 0.025 to 0.055 at every mix level. The VAE's members are about half as varied as real ones. No synthetic row copies a real member.
+**Generative augmentation.** ROC-AUC drops 0.009 to 0.016 and PR-AUC drops 0.021 to 0.044 at every mix level. The VAE's members are about half as varied as real ones. No synthetic row copies a real member.
 
 **Sequential (Poisson LSTM, 3-month horizon)**
 
 | Set | MAE | MASE | MAPE on totals | Conformal 80% coverage | MC Dropout 80% coverage |
 |---|---|---|---|---|---|
-| Test | $866 | 0.873 | 10.0% | 82.8% | 3.4% |
-| Drift (after Pinecrest) | $811 | 0.817 | 4.5% | 80.4% | 3.4% |
+| Test | $807 | 0.866 | 15.6% | 78.6% | 8.1% |
+| Drift (after Pinecrest) | $757 | 0.812 | 9.8% | 77.6% | 8.2% |
 
-The text Transformer scores 0.9945 on the test set and 0.806 on the challenge set (bag-of-words: 0.9945 and 0.833).
+The text Transformer scores 1.000 on the test set and 0.722 on the challenge set (bag-of-words: 0.9945 and 0.861).
 
 **Graph recommender (600 hidden visits)**
 
 | Scorer | Hit@5 | MAP@5 | Hit@10 |
 |---|---|---|---|
-| Popularity | 0.123 | 0.067 | 0.212 |
-| Nearest doctor | 0.462 | **0.273** | 0.625 |
-| Adamic-Adar | 0.355 | 0.187 | 0.497 |
-| **Adamic-Adar + distance** | **0.477** | 0.264 | **0.653** |
+| Popularity | 0.082 | 0.035 | 0.172 |
+| **Nearest doctor** | **0.347** | **0.224** | 0.427 |
+| Adamic-Adar | 0.203 | 0.107 | 0.328 |
+| Adamic-Adar + distance | 0.313 | 0.171 | **0.453** |
+
+On the real network the nearest doctor wins at 5. Medical groups are defined by neighborhood, so "same group as my PCP" mostly means "close by", and the graph has little to add beyond distance. The graph still helps further down the list (Hit@10 0.453 vs 0.427).
 
 **RL.**
-- Converges around episode 750.
-- Reaches the office from 90.7% of start cells, on the exact shortest route from 83.7%.
-- Sensitivity: a small starting alpha (0.3) leaves 26 to 35% of start cells unable to reach the office after 4,000 episodes.
+- Goal: the busiest primary care office in AI Part 1 (Westchester, 33155), on the real map (1,391 land cells).
+- Reaches the office from 75.8% of start cells, on the exact shortest route from 63.9%. The return curve never fully settles in 6,000 episodes.
+- Sensitivity: a small starting alpha (0.3) leaves 54 to 58% of start cells unable to reach the office after 4,000 episodes.
 
 **Drift (Jun to Sep 2026 vs training).**
-- PSI calls every feature stable (miles to PCP 0.046).
-- The tail check shows the share of members beyond the 5-mile CMS limit grew 2.2 times (6.5% to 14.1%).
+- PSI calls every feature stable (miles to PCP 0.001).
+- The tail check shows the share of members beyond the 5-mile CMS limit grew 1.4 times (1.1% to 1.5%). On the real network offices sit where people live, so the tail is small to begin with.
 - Lesson: PSI averages over the whole distribution, while access problems sit in the tail.
-- The classic model still ranks well after the exit (ROC-AUC 0.787).
+- The classic model still ranks well after the exit (ROC-AUC 0.783).
 
 Full tables: `docs/Comparison_Tables.md`. Model cards: `docs/Model_Cards/`.
 
 ## Ethics, privacy and reproducibility
-- **Bias sources:** synthetic data written from my own assumptions; cost used as a stand-in for need; the flag misses young members (MI Part 3); synthetic rows are less varied than real ones.
-- **Privacy:** synthetic data only; generated rows carry `is_synthetic = 1`, live in gitignored `data/derived/`, and never enter test data; the distance-to-closest-record check found no copies.
+- **Bias sources:** synthetic members and claims written from my own assumptions; a network that only covers what two plans publish; cost used as a stand-in for need; the flag misses young members (MI Part 3); synthetic rows are less varied than real ones.
+- **Privacy:** synthetic members only; doctors' real names and NPIs are never stored in the repo; generated rows carry `is_synthetic = 1`, live in gitignored `data/derived/`, and never enter test data; the distance-to-closest-record check found no copies.
 - **Transparency:** one model card per component (intended use, limits, metrics).
 - **Reproducibility:**
   - Seed 42 everywhere, `torch.use_deterministic_algorithms(True)`.

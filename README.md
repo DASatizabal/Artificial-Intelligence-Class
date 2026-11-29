@@ -1,7 +1,9 @@
 # Provider Network Access and Cost Planner
 David Satizabal · Miami Dade College · CAI4505C Artificial Intelligence and CAI4510C Machine Intelligence · Fall 2026
 
-One agent that matches health plan members to doctors they can reach, who have room for them, and who offer the care they need, while predicting which members will cost the most. Each course Part builds one piece of it. All data is synthetic and seeded (seed 42). No real members, providers, or claims.
+One agent that matches health plan members to doctors they can reach, who have room for them, and who offer the care they need, while predicting which members will cost the most. Each course Part builds one piece of it.
+
+**Data.** The doctors are real: our plan's network is built from the public Humana Healthy Horizons and Sunshine Health (Centene) Florida Medicaid provider directories (FHIR APIs), deduped by NPI, with made-up names and IDs, on a real 1-mile Census map of Broward and Miami-Dade. Doctors excluded from Medicaid come only from the real OIG exclusion list (LEIE). Members, claims and requests are synthetic and seeded (seed 42). No real members, claims or PHI. Details: `Provider_Network/README.md`. The earlier fully synthetic version (used in the submitted Part 1 to 3 reports) is commit 8eefe26.
 
 **Why AI and MI need each other**
 ```
@@ -15,12 +17,13 @@ MI predicts cost           ->  AI (CSP) uses cost to assign doctors fairly
 | 1 | Search + CSP: A* travel miles, assign members to doctors | Done (healthcare version) | Audit + EDA + regression: predict next-quarter cost | Done |
 | 2 | Perception: sort paperwork images | Done | Classification: high-cost flag | Done |
 | 3 | NLP + rules: understand requests, check policy, block injections | Done | Neural models: MLP, CNN, HMM, calibration | Done |
-| 4 | Bayesian network, Q-learning, minimax / alpha-beta / expectimax | Done | LSTM + Transformer forecasters, text Transformer | Done |
-| 5 | Six-agent network defense swarm with a safety supervisor | Done | Final integrated system: DAG, VAE, graph, RL, MLOps, API | Done |
+| 4 | Bayesian network, Q-learning, minimax / alpha-beta / expectimax | Done (real network) | LSTM + Transformer forecasters, text Transformer | Done (real network) |
+| 5 | Six-agent network defense swarm with a safety supervisor | Done (real network) | Final integrated system: DAG, VAE, graph, RL, MLOps, API | Done (real network) |
+| All | Real provider network: Humana + Sunshine Medicaid directories, OIG LEIE, Census map | Done, every Part rerun | (same network feeds every MI Part) | Done |
 
 **Parts 1 to 3 integrated:** Done. `Integrated_Pipeline/` runs AI 1 to 3 and MI 1 to 3 as one system (sync check, member scoring, planner with cost, front door, document routing).
 
-**Whole project, top to bottom:** `python run_all.py` regenerates every dataset from its seed and runs all 21 steps in dependency order, including both test suites (33 tests) and a final check that all 29 shared copies of data and code are identical. Last run: all steps passed in about 5 minutes 20 seconds on a 2-core CPU, and every number matched the committed outputs (only timing fields changed).
+**Whole project, top to bottom:** `python run_all.py` builds our network from the committed market table, copies it to every Part, regenerates every dataset from its seed, and runs all 29 steps in dependency order, including both test suites (33 tests) and a final check that all 30 shared copies of data and code are identical. Last run (Nov 29, 2026): all steps passed in about 8 minutes 20 seconds on a 2-core CPU.
 
 ## Folders
 | Folder | What's inside |
@@ -36,11 +39,12 @@ MI predicts cost           ->  AI (CSP) uses cost to assign doctors fairly
 | `MI_Part4_Sequential/` | Windowed member cost sequences, naive baselines, LSTM and Transformer forecasters (log and Poisson losses), MC Dropout vs conformal intervals, drift test, latency, text Transformer vs bag-of-words, notebook |
 | `MI_Part5_Final_System/` | Integrated MI system: YAML configs, DAG orchestrator, classic + calibrated neural, VAE augmentation ablation with privacy check, graph recommender, Q-learning, run log, drift check, FastAPI, model cards, 15 tests, CI, notebook |
 | `AI_Part5_Agent_Swarm/` | Six agents on a signed blackboard (Request, Perception, Planner, Risk, Defense, Safety Supervisor), scenario_part5.json, four scenarios + supervisor-off ablation, decision_log.jsonl, 18 tests, CI, risk register, notebook |
+| `Provider_Network/` | Fetchers for the Humana and Centene FHIR directories, Census geocoding, the real map (TIGER water, causeways, canals, ZCTA centers), OIG LEIE check, our plan's network, the step that copies shared data into every Part |
 | `run_all.py` | Runs the whole project top to bottom and writes run_all_summary.json |
 | `docs/` | Revised term project proposal (Word) and a plain-language explanation of every Part |
 
 ## How to run
-Everything at once: `python run_all.py` (from the repo root).
+Everything at once: `python run_all.py` (from the repo root). To pull the doctor directories again from the internet, see `Provider_Network/README.md`.
 
 Each Part folder also runs on its own.
 
@@ -65,31 +69,27 @@ For MI Part 5, use `MI_Part5_Final_System`, `pip install -r requirements.txt`, `
 For AI Part 5, use `AI_Part5_Agent_Swarm`, `pip install -r requirements.txt`, `python run_part5.py --scenario all --demo`, then `pytest -q`.
 For the integrated pipeline, use `Integrated_Pipeline`, `pip install -r ../MI_Part3_Neural/requirements.txt networkx jsonschema`, then `python src/run_pipeline.py` (needs every Part folder).
 
-## Headline results
-- **AI Part 1:** uses MI Part 2's predicted high-cost flag. MRV + forward checking + a max-flow look-ahead solved all 7 specialty puzzles in 479 steps with zero backtracks. Plain backtracking solved 5 of 7 in 552,382 steps. 465 of 600 members (77.5%) placed inside the CMS distance standard, 4.85 miles on average, no rule broken.
-- **AI Part 2:** from-scratch softmax classifier reads claim forms, referrals and enrollment forms at 100% on clean scans; augmentation lifts messy-scan accuracy from 78% to 99.7%; a 70% confidence threshold routes 99.3% automatically with zero wrong routes.
-- **MI Part 1:** 31,563 member-months, top 10% of rows = 64.8% of cost. Linear regression average miss $2,168 vs $2,446 for guessing the average (R² 0.084). Members 9+ miles from a PCP cost about $2,700 next quarter vs $1,840 within 2 miles.
-- **MI Part 2:** the "always no" baseline is 90% accurate and catches nobody; balanced logistic regression catches 66.9% of next quarter's high-cost members (ROC-AUC 0.752, PR-AUC 0.337) and hands the riskiest 10% to the AI planner.
-- **MI Part 3:** the MLP ties balanced logistic regression (ROC-AUC 0.755 both), so the simpler model stays champion; a CNN reads messy scans at 90.3% vs 78.0% for the softmax (clean training); a 2-state HMM explains high-cost spells with readable tables; removing class weights drops recall from 0.65 to 0.04; the flag misses high-cost members aged 18 to 44.
-- **AI Part 3:** intent accuracy .9945 on held-out requests and .8333 on new wording; slots exact when the intent is right; all 10 injection attempts detected with no false alarms.
-- **Integrated (Parts 1 to 3):** in 66 of 92 searches, AI Part 3's top pick had no seat left after the AI Part 1 plan; the front door now reroutes those members (22) or escalates them as capacity gaps (36). The 135 unplaced members carry $306,859 of predicted cost. The high-cost cap doesn't bind at 10% flagged; it starts to matter around 30%. Referral scans show the open specialist seats can't absorb a month of referrals (120 of 160 escalate). All 378 answers pass the JSON schema.
+## Headline results (real network, Nov 29, 2026)
+- **Network:** 330 Medicaid doctors in our 16 ZIPs and 7 specialties (245 Humana, 103 Sunshine, 18 in both), plus 34 doctors on the OIG exclusion list at addresses in those ZIPs. Our plan contracts with a seeded 80%: 265 in network, 65 not contracted, 34 excluded. No plan doctor was on the LEIE by NPI.
+- **AI Part 1:** 537 of 600 members (89.5%) placed inside the CMS distance standard, 4.01 miles on average (synthetic version: 77.5%, 4.85). MRV + forward checking + a max-flow look-ahead solves all 7 specialty puzzles in 575 steps with zero backtracks; plain backtracking solves 2 of 7 in 1,000,213 steps.
+- **AI Part 2:** unchanged (no map involved): 100% on clean scans, augmentation lifts messy scans from 78% to 99.7%, a 70% confidence line routes 99.3% automatically with zero wrong routes.
+- **MI Part 1:** top 10% of rows = 64.7% of cost. Linear regression misses by $2,061 vs $2,294 for guessing the average (R² 0.106). Members 6 to 8 miles from a PCP cost about $3,361 next quarter vs $1,797 within 2 miles.
+- **MI Part 2:** balanced logistic regression catches 68.5% of next quarter's high-cost members (ROC-AUC 0.763, PR-AUC 0.320) and hands the riskiest 10% to the AI planner.
+- **MI Part 3:** the MLP ties balanced logistic regression (ROC-AUC 0.762 vs 0.761), so the simpler model stays champion; the CNN reads messy scans at 90.3%; the flag still misses young members.
+- **AI Part 3:** TF-IDF intent model 1.000 on held-out requests, 0.833 on new wording; all 10 injections caught; new rule R17 explains when a named doctor is on the OIG exclusion list.
+- **Integrated (Parts 1 to 3):** in 89 of 96 searches, AI Part 3's top pick had no seat left after the plan, because the plan fills the nearest offices first; the front door reroutes 32 and escalates 45 as capacity gaps. The 63 unplaced members carry $148,184 of predicted cost. All 378 answers pass the JSON schema.
 - **AI Part 4:**
-  - The 6-node Bayesian network ranks members a little worse than MI Part 2's model (ROC-AUC 0.731 vs 0.752), but its probabilities are honest (calibration gap 0.015 vs 0.313). That makes the cost-optimal threshold p* = 0.091 usable.
-  - Q-learning learns routes to a doctor without a map: it reaches the office from 91% of start cells and takes the exact A* route from 84%.
-  - Minimax with alpha-beta (82 nodes instead of 392) and expectimax both say recruit P0024 before contract season. That guarantees 442 seated members even if Pinecrest walks out.
-- **MI Part 4:**
-  - LSTM and Transformer forecasters trained on log(cost) cut the per-member miss by a third, but undercount the population's bill by about 80%.
-  - Poisson-trained versions keep totals within 7 to 10% before Pinecrest leaves and 2 to 4% after, and rank high-cost members as well as MI Part 2's champion.
-  - MC Dropout intervals cover only 19 to 24% of real bills; conformal intervals hit the 80% target.
-  - The text Transformer ties bag-of-words on held-out requests (0.9945) and trails it on new wording (0.806 vs 0.833).
+  - The Bayesian network ranks members a little worse than MI Part 2's model (ROC-AUC 0.753 vs 0.763) but its probabilities are honest (calibration gap 0.018 vs 0.322), so p* = 0.091 is usable: 67.1% recall at $29,033 per 1,000 members.
+  - Q-learning on the real 50-mile-long map reaches the office from 76% of cells and takes the A* route from 64%; more episodes barely help (tabular learning doesn't scale). After the Tamiami Canal floods, a warm start beats relearning from scratch (59% vs 21% shortest routes).
+  - The worst walkout is now Westchester, not Pinecrest. Minimax with alpha-beta (270 nodes instead of 456) recruits a Hollywood primary care doctor from Humana's network and guarantees 503 seated; expectimax agrees on the value (526 expected). Doctors on the exclusion list are never recruit candidates.
+- **MI Part 4:** log-trained LSTM and Transformer cut the per-member miss by a third but undercount the bill by about 80%; Poisson-trained versions keep totals within 12 to 16% before Pinecrest leaves and 5 to 10% after. Conformal intervals hit 78 to 79% (target 80%); MC Dropout covers only 20 to 22%. The text Transformer is perfect on held-out requests but trails bag-of-words on new wording (0.722 vs 0.861).
 - **MI Part 5:**
-  - One DAG writes 160+ run-log rows per run in the brief's exact schema.
-  - Platt scaling fixes the class-weighted MLP's calibration (gap 0.288 to 0.023); temperature scaling can't.
-  - VAE augmentation lowers PR-AUC at every mix (its members are half as varied as real ones) and copies no real member.
-  - The graph recommender plus distance gives the best Hit@5 (0.477).
-  - The drift check shows PSI calling distance "stable" while the share beyond 5 miles doubled.
+  - One DAG writes the run log in the brief's exact schema; Platt scaling fixes the MLP's calibration (gap 0.295 to 0.016), temperature scaling can't.
+  - VAE augmentation lowers ROC-AUC and PR-AUC at every mix and copies no real member.
+  - On the real network the nearest doctor beats the graph recommender at Hit@5 (0.347 vs 0.313); the graph helps further down the list.
+  - PSI calls distance "stable" while the share beyond 5 miles grows 1.4 times.
 - **AI Part 5:**
-  - Six agents book 92% of legitimate requests on time in normal conditions, 79% in a hurricane and 88% after Pinecrest walks out, with zero collisions.
-  - All 16 attack inputs (10 malicious texts, 6 forged agent messages) are stopped.
-  - With the Safety Supervisor switched off, 37.5% of attacks succeed and two members are routed through flooded roads.
-
+  - Six agents book 79% of legitimate requests on time (inside both the distance and the wait standard) in clear weather, 83% in a hurricane and 79% after Pinecrest walks out, with zero collisions. Wait standards now bind: 4 of 23 bookings miss theirs at a 90% calendar fill.
+  - One request is a real access gap: no in-network endocrinologist within 15 miles of Plantation.
+  - All 16 attack inputs (10 malicious texts, 6 forged agent messages) are stopped. With the Safety Supervisor off, 37.5% of attacks succeed.
+  - In the hurricane, two routes cross a flooded cell whose gauge missed the flood, with the Supervisor on or off: better sensors, not a looser threshold, is the fix.

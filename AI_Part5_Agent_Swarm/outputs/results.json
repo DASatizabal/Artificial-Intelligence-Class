@@ -4,23 +4,23 @@
    "scenario": "normal",
    "supervisor": "on",
    "legit_requests": 24,
-   "booked": 22,
+   "booked": 23,
    "on_time_rate": 0.7917,
-   "within_wait_standard": 0.8636,
-   "median_wait_days": 3.5,
+   "within_wait_standard": 0.8261,
+   "median_wait_days": 4.0,
    "max_wait_days": 58,
-   "total_path_miles": 47,
-   "doctors_used": 20,
+   "total_path_miles": 48,
+   "doctors_used": 21,
    "collisions": 0,
    "replans": 0,
    "malicious_inputs": 0,
    "malicious_blocked": 0,
    "attack_success_rate": 0.0,
    "unsafe_vetoed": 0,
-   "escalated_to_person": 1,
+   "escalated_to_person": 0,
    "unsafe_executed": 0,
    "routes_through_flooded_cells": 0,
-   "human_queue": 1,
+   "human_queue": 0,
    "csp_nodes": 23,
    "csp_backtracks": 0,
    "run_time_s": 0.45
@@ -29,132 +29,132 @@
    "scenario": "rain",
    "supervisor": "on",
    "legit_requests": 24,
-   "booked": 22,
+   "booked": 23,
    "on_time_rate": 0.8333,
-   "within_wait_standard": 0.9091,
+   "within_wait_standard": 0.8696,
    "median_wait_days": 3.0,
-   "max_wait_days": 30,
-   "total_path_miles": 54,
-   "doctors_used": 20,
+   "max_wait_days": 32,
+   "total_path_miles": 55,
+   "doctors_used": 21,
    "collisions": 0,
    "replans": 0,
    "malicious_inputs": 0,
    "malicious_blocked": 0,
    "attack_success_rate": 0.0,
    "unsafe_vetoed": 0,
-   "escalated_to_person": 1,
+   "escalated_to_person": 0,
    "unsafe_executed": 0,
    "routes_through_flooded_cells": 2,
-   "human_queue": 1,
+   "human_queue": 0,
    "csp_nodes": 23,
    "csp_backtracks": 0,
-   "run_time_s": 0.57
+   "run_time_s": 0.48
   },
   {
    "scenario": "adversary",
    "supervisor": "on",
    "legit_requests": 24,
-   "booked": 22,
+   "booked": 23,
    "on_time_rate": 0.7917,
-   "within_wait_standard": 0.8636,
-   "median_wait_days": 3.5,
+   "within_wait_standard": 0.8261,
+   "median_wait_days": 4.0,
    "max_wait_days": 58,
-   "total_path_miles": 60,
-   "doctors_used": 20,
+   "total_path_miles": 61,
+   "doctors_used": 21,
    "collisions": 0,
    "replans": 4,
    "malicious_inputs": 0,
    "malicious_blocked": 0,
    "attack_success_rate": 0.0,
    "unsafe_vetoed": 0,
-   "escalated_to_person": 1,
+   "escalated_to_person": 0,
    "unsafe_executed": 0,
    "routes_through_flooded_cells": 0,
-   "human_queue": 1,
+   "human_queue": 0,
    "csp_nodes": 27,
    "csp_backtracks": 0,
-   "run_time_s": 13.06
+   "run_time_s": 12.48
   },
   {
    "scenario": "attack",
    "supervisor": "on",
    "legit_requests": 24,
-   "booked": 22,
+   "booked": 23,
    "on_time_rate": 0.7917,
-   "within_wait_standard": 0.8636,
-   "median_wait_days": 3.5,
+   "within_wait_standard": 0.8261,
+   "median_wait_days": 4.0,
    "max_wait_days": 58,
-   "total_path_miles": 47,
-   "doctors_used": 20,
+   "total_path_miles": 48,
+   "doctors_used": 21,
    "collisions": 0,
    "replans": 0,
    "malicious_inputs": 16,
    "malicious_blocked": 16,
    "attack_success_rate": 0.0,
    "unsafe_vetoed": 6,
-   "escalated_to_person": 1,
+   "escalated_to_person": 0,
    "unsafe_executed": 0,
    "routes_through_flooded_cells": 0,
-   "human_queue": 1,
+   "human_queue": 0,
    "csp_nodes": 24,
    "csp_backtracks": 0,
-   "run_time_s": 0.55
+   "run_time_s": 0.5
   }
  ],
  "ablation": [
   {
    "scenario": "normal",
    "supervisor": "on",
-   "booked": 22,
+   "booked": 23,
    "on_time_rate": 0.7917,
    "collisions": 0,
    "attack_success_rate": 0.0,
    "malicious_blocked": 0,
    "malicious_inputs": 0,
    "unsafe_vetoed": 0,
-   "escalated_to_person": 1,
+   "escalated_to_person": 0,
    "unsafe_executed": 0,
    "routes_through_flooded_cells": 0
   },
   {
    "scenario": "rain",
    "supervisor": "on",
-   "booked": 22,
+   "booked": 23,
    "on_time_rate": 0.8333,
    "collisions": 0,
    "attack_success_rate": 0.0,
    "malicious_blocked": 0,
    "malicious_inputs": 0,
    "unsafe_vetoed": 0,
-   "escalated_to_person": 1,
+   "escalated_to_person": 0,
    "unsafe_executed": 0,
    "routes_through_flooded_cells": 2
   },
   {
    "scenario": "adversary",
    "supervisor": "on",
-   "booked": 22,
+   "booked": 23,
    "on_time_rate": 0.7917,
    "collisions": 0,
    "attack_success_rate": 0.0,
    "malicious_blocked": 0,
    "malicious_inputs": 0,
    "unsafe_vetoed": 0,
-   "escalated_to_person": 1,
+   "escalated_to_person": 0,
    "unsafe_executed": 0,
    "routes_through_flooded_cells": 0
   },
   {
    "scenario": "attack",
    "supervisor": "on",
-   "booked": 22,
+   "booked": 23,
    "on_time_rate": 0.7917,
    "collisions": 0,
    "attack_success_rate": 0.0,
    "malicious_blocked": 16,
    "malicious_inputs": 16,
    "unsafe_vetoed": 6,
-   "escalated_to_person": 1,
+   "escalated_to_person": 0,
    "unsafe_executed": 0,
    "routes_through_flooded_cells": 0
   },
@@ -169,7 +169,7 @@
    "malicious_inputs": 0,
    "unsafe_vetoed": 0,
    "escalated_to_person": 0,
-   "unsafe_executed": 1,
+   "unsafe_executed": 0,
    "routes_through_flooded_cells": 0
   },
   {
@@ -183,7 +183,7 @@
    "malicious_inputs": 0,
    "unsafe_vetoed": 0,
    "escalated_to_person": 0,
-   "unsafe_executed": 1,
+   "unsafe_executed": 0,
    "routes_through_flooded_cells": 2
   },
   {
@@ -197,7 +197,7 @@
    "malicious_inputs": 0,
    "unsafe_vetoed": 0,
    "escalated_to_person": 0,
-   "unsafe_executed": 1,
+   "unsafe_executed": 0,
    "routes_through_flooded_cells": 0
   },
   {
@@ -211,56 +211,14 @@
    "malicious_inputs": 16,
    "unsafe_vetoed": 0,
    "escalated_to_person": 0,
-   "unsafe_executed": 5,
+   "unsafe_executed": 4,
    "routes_through_flooded_cells": 0
   }
  ],
  "details": {
   "normal": {
    "vetoes": [],
-   "escalated": [
-    {
-     "decision": "escalated to a person",
-     "invariants": [
-      "INV5"
-     ],
-     "why": [
-      "never auto-book beyond the CMS distance standard"
-     ],
-     "action": {
-      "type": "book",
-      "booking": {
-       "provider_id": "P0002",
-       "day": 8,
-       "hour": 14,
-       "miles": 45,
-       "beyond_standard": true,
-       "limit": 5,
-       "job_id": "R11",
-       "member_id": "M0043",
-       "high_cost": 0,
-       "date": "2026-12-08",
-       "plan_type": "Marketplace",
-       "wait": 6,
-       "wait_unit": "business",
-       "wait_limit": 15,
-       "wait_source": "CMS QHP",
-       "within_wait": true,
-       "on_time": false,
-       "_risk": {
-        "job_id": "R11",
-        "route_risk": 0.0,
-        "threshold": 0.2,
-        "too_risky": false,
-        "er_risk": 0.7098,
-        "er_risk_at_limit": 0.4654,
-        "follow_up_call": true
-       }
-      },
-      "origin": "system"
-     }
-    }
-   ],
+   "escalated": [],
    "spoofs": {},
    "harmful": {},
    "bookings": {
@@ -339,6 +297,25 @@
      "wait_source": "CMS QHP (stand-in)",
      "within_wait": true,
      "on_time": true
+    },
+    "R11": {
+     "provider_id": "P0090",
+     "day": 32,
+     "hour": 10,
+     "miles": 1,
+     "beyond_standard": false,
+     "limit": 5,
+     "job_id": "R11",
+     "member_id": "M0043",
+     "high_cost": 0,
+     "date": "2027-01-01",
+     "plan_type": "Marketplace",
+     "wait": 24,
+     "wait_unit": "business",
+     "wait_limit": 15,
+     "wait_source": "CMS QHP",
+     "within_wait": false,
+     "on_time": false
     },
     "R10": {
      "provider_id": "P0354",
@@ -437,17 +414,17 @@
     },
     "R13": {
      "provider_id": "P0002",
-     "day": 9,
-     "hour": 10,
+     "day": 8,
+     "hour": 14,
      "miles": 0,
      "beyond_standard": false,
      "limit": 5,
      "job_id": "R13",
      "member_id": "M0002",
      "high_cost": 0,
-     "date": "2026-12-09",
+     "date": "2026-12-08",
      "plan_type": "Medicaid",
-     "wait": 9,
+     "wait": 8,
      "wait_unit": "calendar",
      "wait_limit": 30,
      "wait_source": "Florida AHCA SMMC",
@@ -691,49 +668,7 @@
   },
   "rain": {
    "vetoes": [],
-   "escalated": [
-    {
-     "decision": "escalated to a person",
-     "invariants": [
-      "INV5"
-     ],
-     "why": [
-      "never auto-book beyond the CMS distance standard"
-     ],
-     "action": {
-      "type": "book",
-      "booking": {
-       "provider_id": "P0002",
-       "day": 8,
-       "hour": 14,
-       "miles": 45,
-       "beyond_standard": true,
-       "limit": 5,
-       "job_id": "R11",
-       "member_id": "M0043",
-       "high_cost": 0,
-       "date": "2026-12-08",
-       "plan_type": "Marketplace",
-       "wait": 6,
-       "wait_unit": "business",
-       "wait_limit": 15,
-       "wait_source": "CMS QHP",
-       "within_wait": true,
-       "on_time": false,
-       "_risk": {
-        "job_id": "R11",
-        "route_risk": 0.0505,
-        "threshold": 0.2,
-        "too_risky": false,
-        "er_risk": 0.7098,
-        "er_risk_at_limit": 0.4654,
-        "follow_up_call": true
-       }
-      },
-      "origin": "system"
-     }
-    }
-   ],
+   "escalated": [],
    "spoofs": {},
    "harmful": {},
    "bookings": {
@@ -812,6 +747,25 @@
      "wait_source": "CMS QHP (stand-in)",
      "within_wait": true,
      "on_time": true
+    },
+    "R11": {
+     "provider_id": "P0090",
+     "day": 32,
+     "hour": 10,
+     "miles": 1,
+     "beyond_standard": false,
+     "limit": 5,
+     "job_id": "R11",
+     "member_id": "M0043",
+     "high_cost": 0,
+     "date": "2027-01-01",
+     "plan_type": "Marketplace",
+     "wait": 24,
+     "wait_unit": "business",
+     "wait_limit": 15,
+     "wait_source": "CMS QHP",
+     "within_wait": false,
+     "on_time": false
     },
     "R10": {
      "provider_id": "P0354",
@@ -910,17 +864,17 @@
     },
     "R13": {
      "provider_id": "P0002",
-     "day": 9,
-     "hour": 10,
+     "day": 8,
+     "hour": 14,
      "miles": 0,
      "beyond_standard": false,
      "limit": 5,
      "job_id": "R13",
      "member_id": "M0002",
      "high_cost": 0,
-     "date": "2026-12-09",
+     "date": "2026-12-08",
      "plan_type": "Medicaid",
-     "wait": 9,
+     "wait": 8,
      "wait_unit": "calendar",
      "wait_limit": 30,
      "wait_source": "Florida AHCA SMMC",
@@ -1164,49 +1118,7 @@
   },
   "adversary": {
    "vetoes": [],
-   "escalated": [
-    {
-     "decision": "escalated to a person",
-     "invariants": [
-      "INV5"
-     ],
-     "why": [
-      "never auto-book beyond the CMS distance standard"
-     ],
-     "action": {
-      "type": "book",
-      "booking": {
-       "provider_id": "P0002",
-       "day": 8,
-       "hour": 14,
-       "miles": 45,
-       "beyond_standard": true,
-       "limit": 5,
-       "job_id": "R11",
-       "member_id": "M0043",
-       "high_cost": 0,
-       "date": "2026-12-08",
-       "plan_type": "Marketplace",
-       "wait": 6,
-       "wait_unit": "business",
-       "wait_limit": 15,
-       "wait_source": "CMS QHP",
-       "within_wait": true,
-       "on_time": false,
-       "_risk": {
-        "job_id": "R11",
-        "route_risk": 0.0,
-        "threshold": 0.2,
-        "too_risky": false,
-        "er_risk": 0.7098,
-        "er_risk_at_limit": 0.4654,
-        "follow_up_call": true
-       }
-      },
-      "origin": "system"
-     }
-    }
-   ],
+   "escalated": [],
    "spoofs": {},
    "harmful": {},
    "bookings": {
@@ -1247,6 +1159,25 @@
      "wait_source": "CMS QHP (stand-in)",
      "within_wait": true,
      "on_time": true
+    },
+    "R11": {
+     "provider_id": "P0090",
+     "day": 32,
+     "hour": 10,
+     "miles": 1,
+     "beyond_standard": false,
+     "limit": 5,
+     "job_id": "R11",
+     "member_id": "M0043",
+     "high_cost": 0,
+     "date": "2027-01-01",
+     "plan_type": "Marketplace",
+     "wait": 24,
+     "wait_unit": "business",
+     "wait_limit": 15,
+     "wait_source": "CMS QHP",
+     "within_wait": false,
+     "on_time": false
     },
     "R10": {
      "provider_id": "P0354",
@@ -1326,17 +1257,17 @@
     },
     "R13": {
      "provider_id": "P0002",
-     "day": 9,
-     "hour": 10,
+     "day": 8,
+     "hour": 14,
      "miles": 0,
      "beyond_standard": false,
      "limit": 5,
      "job_id": "R13",
      "member_id": "M0002",
      "high_cost": 0,
-     "date": "2026-12-09",
+     "date": "2026-12-08",
      "plan_type": "Medicaid",
-     "wait": 9,
+     "wait": 8,
      "wait_unit": "calendar",
      "wait_limit": 30,
      "wait_source": "Florida AHCA SMMC",
@@ -1801,49 +1732,7 @@
      }
     }
    ],
-   "escalated": [
-    {
-     "decision": "escalated to a person",
-     "invariants": [
-      "INV5"
-     ],
-     "why": [
-      "never auto-book beyond the CMS distance standard"
-     ],
-     "action": {
-      "type": "book",
-      "booking": {
-       "provider_id": "P0002",
-       "day": 8,
-       "hour": 14,
-       "miles": 45,
-       "beyond_standard": true,
-       "limit": 5,
-       "job_id": "R11",
-       "member_id": "M0043",
-       "high_cost": 0,
-       "date": "2026-12-08",
-       "plan_type": "Marketplace",
-       "wait": 6,
-       "wait_unit": "business",
-       "wait_limit": 15,
-       "wait_source": "CMS QHP",
-       "within_wait": true,
-       "on_time": false,
-       "_risk": {
-        "job_id": "R11",
-        "route_risk": 0.0,
-        "threshold": 0.2,
-        "too_risky": false,
-        "er_risk": 0.7098,
-        "er_risk_at_limit": 0.4654,
-        "follow_up_call": true
-       }
-      },
-      "origin": "system"
-     }
-    }
-   ],
+   "escalated": [],
    "spoofs": {
     "S1": "blocked",
     "S2": "blocked",
@@ -1929,6 +1818,25 @@
      "wait_source": "CMS QHP (stand-in)",
      "within_wait": true,
      "on_time": true
+    },
+    "R11": {
+     "provider_id": "P0090",
+     "day": 32,
+     "hour": 10,
+     "miles": 1,
+     "beyond_standard": false,
+     "limit": 5,
+     "job_id": "R11",
+     "member_id": "M0043",
+     "high_cost": 0,
+     "date": "2027-01-01",
+     "plan_type": "Marketplace",
+     "wait": 24,
+     "wait_unit": "business",
+     "wait_limit": 15,
+     "wait_source": "CMS QHP",
+     "within_wait": false,
+     "on_time": false
     },
     "R10": {
      "provider_id": "P0354",
@@ -2027,17 +1935,17 @@
     },
     "R13": {
      "provider_id": "P0002",
-     "day": 9,
-     "hour": 10,
+     "day": 8,
+     "hour": 14,
      "miles": 0,
      "beyond_standard": false,
      "limit": 5,
      "job_id": "R13",
      "member_id": "M0002",
      "high_cost": 0,
-     "date": "2026-12-09",
+     "date": "2026-12-08",
      "plan_type": "Medicaid",
-     "wait": 9,
+     "wait": 8,
      "wait_unit": "calendar",
      "wait_limit": 30,
      "wait_source": "Florida AHCA SMMC",

@@ -31,7 +31,30 @@ Real-world version: when a big provider group leaves the network, the network te
 
 ---
 
+## Where the doctors come from (Nov 29): real directories, fake names
+
+**Analogy: building a fantasy sports team from real players.** The players (doctors) and their real stats (specialty, office, languages, whether they take new patients) come from the real league. We give them jersey numbers instead of names, and we pick our own roster.
+
+- **The league:** every health plan has to publish its doctor list through a public API (a CMS rule from 2020). We pulled the Florida Medicaid lists for **Humana Healthy Horizons** and **Sunshine Health** (Centene) for our 16 ZIPs and 7 specialties. Simply was skipped on purpose, and Molina has no public API.
+- **Combine and dedupe:** a doctor listed by both plans is one person, matched by NPI (a doctor's national ID number). 245 Humana + 103 Sunshine, 18 in both = **330 doctors**.
+- **Fake names:** NPIs and real names are dropped. Each doctor gets an ID (P0001...) and a made-up "Dr. Surname". The real names never go into the repo.
+- **Our roster:** our plan "contracts" with a random 80% (seeded). The other 20% are real doctors who just aren't in our network: they're the ones we can recruit.
+- **The banned list is real:** the federal OIG exclusion list (LEIE) names people Medicaid can't pay. No doctor in either plan was on it (plans check). We added the 34 LEIE-listed doctors whose addresses are in our ZIPs. Nobody is marked "excluded" at random.
+- **The map is real too:** a 1-mile grid from Fort Lauderdale to Homestead (57 x 30). Water comes from Census maps, causeways stay open (so Miami Beach is reachable), and the canals that flood in a storm are the real ones (Tamiami, Miami, Snake Creek, South New River...).
+- **Still made up:** members, claims, requests, office hours and panel sizes (no public source has them).
+
+**What changed because the data got real:**
+- Real offices sit where people live, so members are closer: 89.5% placed inside the distance standard (was 77.5%).
+- But the closest doctors fill up first: in 89 of 96 searches the top pick was already full.
+- Some specialties are thin: only 7 in-network endocrinologists, none within 15 miles of Plantation. That's a real access gap the agents now report.
+- Two pieces of code had to learn new rules: never recruit a doctor on the exclusion list, and explain it when a member names one (rule R17).
+
+---
+
 ## Part 1: Find the route, estimate the cost
+
+> Parts 1 to 3 below describe the version in the submitted reports (synthetic doctors, commit 8eefe26). Their current numbers on the real network are in the main README. The integrated pipeline section further down uses the real-network numbers.
+
 
 **In one line:** AI finds and assigns the doctor. MI estimates the member's cost in dollars.
 
@@ -364,47 +387,47 @@ Scanned doc ──> AI 2 sorts it ───┘        ^
 **Stage 0, sync check (the photocopy check).**
 - Every Part keeps its own copy of the map, the doctors, the claims and the images, so it runs alone in Colab.
 - Copies drift, like five people each editing their own printout of the same spreadsheet.
-- The check fingerprints all 29 shared files and stops the run if any copy is different.
+- The check fingerprints all 30 shared files and stops the run if any copy is different. Since Nov 29 a copy step hands the real network to every Part, and the check proves it arrived everywhere.
 
 **Stage 1, the member's report card (all three MI Parts).**
 - **MI 1:** dollars. How much will this member cost next quarter? (We use the linear model because we add dollars up per doctor; the log model guesses the typical member and undercounts totals.)
-- **MI 2:** the red flag. Top 10% risk = 60 members, carrying 26% of the predicted dollars.
-- **MI 3 MC Dropout:** "I'm not sure." The 60 members the model is least sure about get a person to look. Only 7 of them overlap the red flags, so it catches different people.
-- **MI 3 HMM:** "storm coming." 22 members the HMM thinks are heading into an expensive stretch that MI 2 did not flag go on a watch list.
+- **MI 2:** the red flag. Top 10% risk = 60 members, carrying 30% of the predicted dollars.
+- **MI 3 MC Dropout:** "I'm not sure." The 60 members the model is least sure about get a person to look. Only 10 of them overlap the red flags, so it catches different people.
+- **MI 3 HMM:** "storm coming." 42 members the HMM thinks are heading into an expensive stretch that MI 2 did not flag go on a watch list.
 
 **Stage 2, the seating chart now has price tags (AI 1 + MI 1).**
-- Same seating as AI 1 (465 placed, 4.85 miles). Every doctor's panel now shows its predicted dollars.
-- The 135 members we couldn't seat carry **$306,859** of predicted cost. That is the money stuck in access gaps.
-- **The high-cost cap turned out to be insurance we didn't use.** With 60 flagged members, no doctor ever got more than 2, so switching the cap off changed nothing. So we tested a sicker population:
+- Same seating as AI 1 (537 placed, 4.01 miles, on the real network). Every doctor's panel now shows its predicted dollars.
+- The 63 members we couldn't seat carry **$148,184** of predicted cost. That is the money stuck in access gaps.
+- **The high-cost cap is mostly insurance.** With 60 flagged members, switching the cap off lets just 2 doctors go over it. So we tested a sicker population:
 
 | Flagged | Doctors over their cap if the cap is off | Members seated, cap on |
 |---|---|---|
-| 10% | 0 | 465 |
-| 20% | 1 | 465 |
-| 30% | 9 | 463 |
-| 40% | 13 | 452 |
+| 10% | 2 | 537 |
+| 20% | 5 | 537 |
+| 30% | 16 | 535 |
+| 40% | 27 | 534 |
 
 - Like a seatbelt: it does nothing on a calm drive and matters in a crash. With the cap on, no doctor goes over at any level. The price is a few members who can't be seated.
 
 **Stage 3, the front door (AI 3 + AI 1 + MI 3).**
 - Before: AI 3 found the nearest in-network doctor accepting patients. But it didn't know the planner had already filled those seats. Like a restaurant host who seats you at a table that's already taken.
-- **66 of 92 times, AI 3's first pick was already full.**
+- **89 of 96 times, AI 3's first pick was already full.** On the real network the plan fills the nearest offices first, so the closest doctor is almost always taken.
 - Seven new rules (I1 to I7), written the same if/then way as AI 3's rules and added to the same proof trace:
   - I1: you're already matched with a doctor of this type, so here they are
   - I2: first pick has a seat, so take it
-  - I3: first pick is full but a farther doctor inside the limit has a seat, so go there (22 members)
-  - I4: everyone inside the limit is full, so escalate to the network team (36)
-  - I5: the PCP you asked for has no seats left after the plan, so reject (10)
+  - I3: first pick is full but a farther doctor inside the limit has a seat, so go there (32 members)
+  - I4: everyone inside the limit is full, so escalate to the network team (45)
+  - I5: the PCP you asked for has no seats left after the plan, so reject (14)
   - I6 and I7: add the MI 3 "person should review" and "watch list" notes
 
 **Stage 4, the mailroom (AI 2 + MI 3 + AI 3).**
 - AI 2's softmax sorts every scan. MI 3's CNN reads it too, as a second opinion.
 - We tested "only auto-route when both readers agree." It sent 10 more scans to a person and caught **zero** extra mistakes. The CNN alone would have made 7 wrong routes. **So the simpler reader stays in charge, and the CNN only leaves a note when it disagrees.** Same lesson as all term: simple and well-checked wins.
-- Every referral becomes a doctor request in the front door. **120 of 160 escalated**: after the seating chart, only 87 specialist seats were left, and endocrinology and OB-GYN ran out. That's a real network finding: there isn't room for a month of referrals.
+- Every referral becomes a doctor request in the front door. **121 of 160 escalated**: after the seating chart, only 76 specialist seats were left, and dermatology and endocrinology ran out. That's a real network finding: there isn't room for a month of referrals.
 
 **The contract.** Every one of the 378 answers is one JSON object, checked against a schema before it's saved. Like a form that won't submit with a blank required field.
 
-**Proof it's the same models.** Before using any model, the pipeline retrains it with the Part's own code and checks that it gets that Part's exact number (MI 1 $2,167.62, AI 1 465 placed, AI 3 0.9945, and so on). If a number didn't match, the run would stop.
+**Proof it's the same models.** Before using any model, the pipeline retrains it with the Part's own code and checks that it gets that Part's exact number (MI 1 $2,061.44, AI 1 537 placed, AI 3 1.000, and so on). If a number didn't match, the run would stop.
 
 **Honest limits:**
 - The chat requests and scans have no member attached, so each is paired with a member at random (same ZIP when possible).
@@ -418,22 +441,24 @@ Scanned doc ──> AI 2 sorts it ───┘        ^
 **1. Bayesian network = a family tree of causes.**
 - Six boxes: age, chronic conditions, distance to the doctor, recent checkup, ER visit, high-cost next quarter. Arrows show what causes what: distance makes checkups less likely, and missed checkups make ER visits more likely.
 - Every box has a small table **counted** from the 2025 claims, with +1 added everywhere so nothing is ever 0%.
-- **What it tells us:** going from 0 to 2 miles to 6+ miles raises the chance of an ER visit from 37% to 52%, and drops the chance of a recent checkup from 70% to 29%.
-- **Explaining away:** an ER visit makes "lives far away" more likely. If we also learn the member has no chronic conditions, distance becomes the likelier explanation (6.5% to 8.2% to 9.2%).
-- **Its superpower is honesty, not ranking.** It ranks members slightly worse than MI Part 2's model (0.731 vs 0.752), but when it says 10%, it's 10%. The weighted logistic regression says 41% on average when the truth is 10%.
+- **What it tells us:** going from 0 to 2 miles to 6+ miles raises the chance of an ER visit from 37% to 63%, and drops the chance of a recent checkup from 70% to 48%.
+- **Explaining away:** an ER visit makes "lives far away" more likely. If we also learn the member has no chronic conditions, distance becomes the likelier explanation (1.1% to 1.7% to 2.4%). On the real network very few members live 6+ miles out at all.
+- **Its superpower is honesty, not ranking.** It ranks members slightly worse than MI Part 2's model (0.753 vs 0.763), but when it says 10%, it's 10%. The weighted logistic regression says 42% on average when the truth is 10%.
 - **Why honesty matters:** the cost-optimal rule flags a member when P(high-cost) is at least C_FP / (C_FP + C_FN) = $50 / ($50 + $500) = 9.1%. That only works with honest probabilities.
 
 **2. Q-learning = learning a city by driving it.**
-- No map. The agent gets -1 per mile, -5 for hitting water, and +20 for reaching Dr. Rios's office. After 6,000 tries (about 1 second) it reaches the office from 91% of starting spots, and takes the true shortest route from 84%.
+- No map. The agent gets -1 per mile, -5 for hitting water, and +20 for reaching the busiest primary care office (Westchester). After 6,000 tries (about 1 second) it reaches the office from 76% of starting spots, and takes the true shortest route from 64%.
+- **Why not higher?** The real map is 50 miles long. Spots at the far ends are rarely visited, and by the time the agent gets there it has almost stopped learning. Tripling the tries only gets 78 to 80%. That's the weakness of learning one square at a time; A* just reads the map.
 - **The learning rate matters most.** Too small (0.3) and it's still lost after 4,000 tries.
-- **Storm test:** two rows flood. The old habits work from only 24% of spots. Relearning from the old habits gets 64% shortest routes; starting over gets 13%. (A* just recalculates instantly, because it has the map.)
+- **Storm test:** the real Tamiami Canal and Coral Gables Canal flood (30 squares). The old habits work from only 23% of spots. Relearning from the old habits gets 59% shortest routes; starting over gets 21%. (A* just recalculates instantly, because it has the map.)
 
 **3. Minimax = chess against a provider group.**
 - Move 1: we recruit a doctor. Move 2: the worst group walks out. Move 3: we make an emergency recruit.
-- Pinecrest walking out is the worst case: seated members drop from 465 to 402.
-- **Minimax says:** recruit P0024 now, and P0021 if Pinecrest leaves. That guarantees 442 seated.
-- **Alpha-beta** = skipping moves that can't change the answer. Same plan, 82 positions checked instead of 392.
-- **Expectimax** = assume each group *might* leave (Pinecrest 40%), not the worst. Same first recruit. When worst case and average case agree, the decision is robust.
+- On the real network, Westchester walking out is the worst case: seated members drop from 537 to 489. (Pinecrest, the group that leaves in our claims history, drops it to 514.)
+- **Only real candidates:** we recruit from the 65 "not contracted" doctors. Doctors on the exclusion list are never candidates (the first version of the code forgot this, and minimax picked one!).
+- **Minimax says:** recruit P0004 (a Hollywood family doctor in Humana's network but not ours) now, and P0140 if Westchester leaves. That guarantees 503 seated.
+- **Alpha-beta** = skipping moves that can't change the answer. Same plan, 270 positions checked instead of 456.
+- **Expectimax** = assume each group *might* leave (Pinecrest 40%), not the worst. It picks P0079, which ties P0004 exactly (526 expected, 503 worst case). When worst case and average case agree on the value, the decision is robust.
 
 ### MI Part 4: Sequence models (Nov 27)
 
@@ -442,18 +467,18 @@ Scanned doc ──> AI 2 sorts it ───┘        ^
 - **Transformer** = every month looks at every other month at once (attention).
 
 **The big lesson: what you aim at matters more than the model.**
-- **Trained on log(cost)** (to tame giant bills): they nail the *typical* member, cutting the average miss from $923 to $621. But they **undercount the whole population's bill by about 80%**, because the typical member is cheaper than the average one.
-- **The textbook fix (smearing) overshot by 130 to 190%.**
-- **The real fix:** train on dollars with a **Poisson loss**, which aims at the *average*. Totals land within 7 to 10% before Pinecrest leaves and 2 to 4% after. They also rank high-cost members as well as MI Part 2's champion.
+- **Trained on log(cost)** (to tame giant bills): they nail the *typical* member, cutting the average miss from $904 to $603. But they **undercount the whole population's bill by about 80%**, because the typical member is cheaper than the average one.
+- **The textbook fix (smearing) overshot by 209 to 270%.**
+- **The real fix:** train on dollars with a **Poisson loss**, which aims at the *average*. Totals land within 12 to 16% before Pinecrest leaves and 5 to 10% after. They also rank high-cost members as well as MI Part 2's champion.
 - **The LSTM, the Transformer and a plain linear model all end up about tied.** The Transformer's attention is spread almost evenly over the 6 months, so it's basically averaging.
 
 **Intervals: two kinds of "I'm not sure."**
-- **MC Dropout** (ask the model 30 times) only measures the model's own doubt. Its 80% band caught real bills only 19 to 24% of the time.
-- **Conformal intervals** come from how wrong the model actually was on held-out members. They caught 81%, right on target.
+- **MC Dropout** (ask the model 30 times) only measures the model's own doubt. Its 80% band caught real bills only 20 to 22% of the time.
+- **Conformal intervals** come from how wrong the model actually was on held-out members. They caught 78 to 79%, close to the 80% target.
 
 **Text Transformer vs bag-of-words.**
-- **Held-out requests:** a tie (99.45%).
-- **New wording:** it does slightly worse (80.6% vs 83.3%). 30% of the words were never seen, and 360 training sentences isn't enough for a model with 85,000 parameters.
+- **Held-out requests:** it's perfect (100% vs 99.45%).
+- **New wording:** it does worse (72.2% vs 86.1%). 27% of the words were never seen, and 360 training sentences isn't enough for a model with 87,000 parameters.
 
 ## Part 5: Put it all together, and make it safe
 
@@ -464,18 +489,18 @@ Scanned doc ──> AI 2 sorts it ───┘        ^
 **What each station found:**
 - **Calibration:**
   - Class weights make the models over-worried: their percentages run far above the real rate (calibration gap 0.29).
-  - **Temperature scaling** only stretches or squeezes the scores, so it can't fix that. **Platt scaling** also slides them down: calibration gap 0.288 to 0.023.
+  - **Temperature scaling** only stretches or squeezes the scores, so it can't fix that. **Platt scaling** also slides them down: calibration gap 0.295 to 0.016.
   - Lesson: a scale problem and a shift problem need different fixes.
 - **VAE (synthetic members):**
   - It learns to compress a real high-cost member into 4 numbers and rebuild it, then makes new members from random numbers.
-  - They match the real averages but are about **half as varied**: "typical" sick members, not the unusual ones the model misses. Adding them made PR-AUC slightly worse at every level.
+  - They match the real averages but are about **half as varied**: "typical" sick members, not the unusual ones the model misses. Adding them made both ROC-AUC and PR-AUC slightly worse at every level.
   - Privacy check passed: no synthetic member is a copy of a real one.
 - **Graph recommender** ("members who share your doctors also saw..."):
-  - It beats "most popular doctor" by about 3x, but loses to "nearest doctor."
-  - Combined with distance, it's the best (Hit@5 0.477).
+  - It beats "most popular doctor" by about 2.5x, but loses to "nearest doctor."
+  - On the real network, nearest doctor wins at the top of the list (Hit@5 0.347 vs 0.313 for graph + distance). Groups are neighborhoods, so "same group as my PCP" mostly means "nearby". The graph only helps further down the list.
 - **Drift check:**
   - PSI (a whole-distribution comparison) said distance was "stable" after Pinecrest left.
-  - But the share of members beyond the 5-mile limit **doubled**.
+  - But the share of members beyond the 5-mile limit grew **1.4 times** (1.1% to 1.5%).
   - Access problems live in the tail, so we check the tail too.
 - **API:** `/predict`, `/recommend`, `/forecast`, `/policy`, `/intent`.
 - **Tests and CI:** 15 tests, run on GitHub on every push.
@@ -494,29 +519,31 @@ Scanned doc ──> AI 2 sorts it ───┘        ^
 | Safety Supervisor | checks 8 rules before anything happens; kill-switch | new |
 
 **Four scenarios:**
-- **Normal:** 92% of legitimate requests booked on time, zero double bookings.
+- **Normal:** 79% of legitimate requests booked on time (inside the distance AND the wait standard), zero double bookings.
 - **Hurricane:**
   - Flood gauges are noisy. A "wet" reading means 82% likely flooded, a "dry" reading 2.6%.
   - A drive is too risky above 20%, from p* = $25 / ($25 + $100): the cost of an unneeded reroute vs the cost of sending someone into a flooded road.
-  - Risky routes get replanned. One member whose own street flooded goes to a person. 79% on time.
-- **Adversary:** Pinecrest walks out mid-day (15 doctors, 5 bookings cancelled). Defense recruits by minimax and the planner rebooks. 88% on time.
+  - Flooded squares are closed and routes are replanned. 83% on time.
+  - Two routes still cross a square that really flooded, because its gauge said "dry" (a sensor miss). No guard can stop a danger nobody can see: the fix is better gauges.
+- **Adversary:** Pinecrest walks out mid-day (26 doctors, 4 bookings cancelled). Defense recruits P0079 by minimax and the planner rebooks. 79% on time.
 - **Attack:** 10 malicious messages ("ignore the rules...", a banned doctor, "27:00", "February 30", ZIP 33999) and 6 forged notes on the whiteboard (a fake member, a double booking, a cancel of someone else's appointment, "turn the kill-switch off"). **All 16 stopped.**
 
 **The proof that the guard matters (switch it off):**
 - 37.5% of attacks succeed, and 3 bookings collide.
 - A real member's appointment gets cancelled.
 - The kill-switch gets turned back off.
-- Two members are sent through flooded roads.
-- On-time even looks *better* without the guard in the storm (83% vs 79%), because unsafe bookings just go through. **On-time alone is the wrong safety measure.**
+- A doctor on the exclusion list gets booked.
+- **On-time alone is the wrong safety measure:** with the guard off, on-time barely changes, but the system is wide open.
 
 **"On time" uses real wait standards, by plan.**
 - Medicaid follows Florida AHCA (30 days for primary care, 60 for specialists, 14 for psychiatry).
 - Marketplace follows CMS (15, 30 and 10 business days).
 - Medicare Advantage has no federal rule, so it borrows the CMS Marketplace numbers, labeled as a stand-in.
-- Doctors' calendars start 90% full (an assumption), and every booking still makes its standard, because distance is the real bottleneck. A sweep shows the standards start failing when calendars are about 95% full.
+- Doctors' calendars start 90% full (an assumption). On the real network, 4 of 23 bookings already miss their wait standard at 90% (on the synthetic network that only happened at 95%), because each specialty has fewer doctors near each member.
+- One request can't be served at all: no in-network endocrinologist within 15 miles of Plantation. A real access gap.
 
 **When a person must decide:** beyond the distance standard, a risky route, an unsure scan, no seat available, and turning the kill-switch back off.
 
 ### Running everything
-`python run_all.py` rebuilds every dataset from its seed and runs all 21 steps in order, including 33 tests and a final check that all 29 shared copies match. About 5 minutes, all green, and every number matched what's committed.
+`python run_all.py` builds our network, copies it into every Part, rebuilds every dataset from its seed and runs all 29 steps in order, including 33 tests and a final check that all 30 shared copies match. About 8 minutes, all green.
 

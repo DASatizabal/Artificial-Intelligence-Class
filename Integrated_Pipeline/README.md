@@ -1,7 +1,7 @@
 # Integrated Pipeline: Parts 1 to 3 as one system
 Provider Network Access and Cost Planner · David Satizabal · CAI4505C and CAI4510C
 
-Every Part folder still runs and can be graded on its own. This folder imports their code in place (no copies) and passes work between them. Each stage retrains its model with the Part's own code and seed, and checks that the result matches the number that Part reported before the model gets used. All data is synthetic and seeded (seed 42).
+Every Part folder still runs and can be graded on its own. This folder imports their code in place (no copies) and passes work between them. Each stage retrains its model with the Part's own code and seed, and checks that the result matches the number that Part reported before the model gets used. Members, claims and requests are synthetic and seeded (seed 42); doctors and the map are real (`../Provider_Network/`).
 
 ## Run it
 ```
@@ -35,31 +35,31 @@ Or open `Integrated_Pipeline.ipynb` in Colab and run all cells. It clones the re
 | I7 | MI 3 HMM says a spell is likely, MI 2 did not flag | add a watch-list note |
 
 ## Results (seed 42)
-**Reproduced from the Parts:** MI 1 linear MAE $2,167.62 · MI 3 MLP ROC-AUC 0.7553 · AI 1 465 placed at 4.85 mi · AI 3 intent accuracy 0.9945 · AI 2 softmax 0.9967 and MI 3 CNN 0.970 on messy scans.
+**Reproduced from the Parts:** MI 1 linear MAE $2,061.44 · MI 3 MLP ROC-AUC 0.7621 · AI 1 537 placed at 4.01 mi · AI 3 intent accuracy 1.000 · AI 2 softmax 0.9967 and MI 3 CNN 0.970 on messy scans.
 
 **Stage 1, member scoring (600 members, Feb 2026):**
-- MI 2 flags 60 members, and they carry 26.3% of the $1.12M predicted next-quarter cost.
-- MI 3 marks 60 members as "unsure"; only 7 of them are also flagged.
-- The HMM puts 22 members, none of them flagged by MI 2, on a watch list.
-- 25 negative cost predictions were set to $0.
+- MI 2 flags 60 members, and they carry 29.8% of the $1.06M predicted next-quarter cost.
+- MI 3 marks 60 members as "unsure"; only 10 of them are also flagged.
+- The HMM puts 42 members, none of them flagged by MI 2, on a watch list.
+- 40 negative cost predictions were set to $0.
 
 **Stage 2, planner + cost:**
-- Placement matches AI 1: 465 placed, 4.85 mi.
-- The 135 unplaced members carry $306,859 of predicted cost.
-- At 10% flagged, the high-cost cap never binds (max 2 flagged per panel).
+- Placement matches AI 1: 537 placed, 4.01 mi.
+- The 63 unplaced members carry $148,184 of predicted cost.
+- At 10% flagged, the high-cost cap barely binds (2 panels would go over it without the cap).
 
 | Flagged | Panels over cap, cap off | Panels over cap, cap on | Placed, cap off | Placed, cap on |
 |---|---|---|---|---|
-| 10% | 0 | 0 | 465 | 465 |
-| 20% | 1 | 0 | 465 | 465 |
-| 30% | 9 | 0 | 465 | 463 |
-| 40% | 13 | 0 | 465 | 452 |
+| 10% | 2 | 0 | 537 | 537 |
+| 20% | 5 | 0 | 537 | 537 |
+| 30% | 16 | 0 | 537 | 535 |
+| 40% | 27 | 0 | 537 | 534 |
 
 **Stage 3, front door (218 AI 3 requests):**
-- In 66 of the 92 searches, AI 3's top pick had no seat left after the plan.
-- I3 rerouted 22 of those, and I4 escalated 36 as capacity gaps.
-- I5 caught 10 PCP changes to doctors with no seats left.
-- I6 and I7 added review or watch-list notes to 25 answers.
+- In 89 of the 96 searches, AI 3's top pick had no seat left after the plan. On the real network the plan fills the nearest offices first, so the closest doctor is almost always already full.
+- I3 rerouted 32 of those, and I4 escalated 45 as capacity gaps.
+- I5 caught 14 PCP changes to doctors with no seats left.
+- I6 and I7 added review or watch-list notes to 29 answers.
 
 **Stage 4, documents:**
 
@@ -72,8 +72,8 @@ Or open `Integrated_Pipeline.ipynb` in Colab and run all cells. It clones the re
 The stricter rule cost 10 extra human reviews and caught nothing, so the CNN only adds a note when it disagrees.
 
 **Stage 4, referrals:**
-- 160 referrals became requests; 21 got a seat and 120 escalated.
-- After the plan, only 87 specialist seats were left (endocrinology 7, OB-GYN 13), and both specialties ran out completely.
+- 160 referrals became requests; 26 got a seat and 121 escalated.
+- After the plan, only 76 specialist seats were left (dermatology 12, endocrinology 15), and both specialties ran out completely.
 
 **Contract:** all 378 answers pass `outputs/answer_schema.json`.
 

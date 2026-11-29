@@ -12,21 +12,21 @@
 
 | Model | ROC-AUC | PR-AUC | Recall | Calibration gap |
 |---|---|---|---|---|
-| Logistic regression | 0.752 | 0.337 | 0.354 | 0.313 |
-| MLP, raw | 0.755 | 0.334 | 0.364 | 0.288 |
-| MLP + temperature scaling | 0.755 | 0.334 | 0.364 | 0.278 |
-| MLP + Platt scaling | 0.755 | 0.334 | 0.364 | **0.023** |
+| Logistic regression | 0.763 | 0.320 | 0.336 | 0.322 |
+| MLP, raw | 0.762 | 0.320 | 0.336 | 0.295 |
+| MLP + temperature scaling | 0.762 | 0.320 | 0.336 | 0.284 |
+| MLP + Platt scaling | 0.762 | 0.320 | 0.336 | **0.016** |
 
-- A rank average of the two models scores ROC-AUC 0.755.
-- Latency is about 4.5 ms per call, at batch 1 and batch 32 (mostly preprocessing).
+- A rank average of the two models scores ROC-AUC 0.763.
+- Latency is about 5 to 6 ms per call, at batch 1 and batch 32 (mostly preprocessing).
 
-**Calibration.** Class weights push every probability up. Temperature scaling only stretches or squeezes the scores, so it can't fix an upward shift. Platt scaling also shifts them down and brings the calibration gap to 0.023. Only the Platt-calibrated probability should be shown to a person, or used with the cost-optimal threshold p* = 0.091 from AI Part 4.
+**Calibration.** Class weights push every probability up. Temperature scaling only stretches or squeezes the scores, so it can't fix an upward shift. Platt scaling also shifts them down and brings the calibration gap to 0.016. Only the Platt-calibrated probability should be shown to a person, or used with the cost-optimal threshold p* = 0.091 from AI Part 4.
 
 **Known limits.**
 - It catches almost no high-cost members aged 18 to 44 (MI Part 3 subgroup check).
 - Medicaid recall is about 25%.
 - Cost is a stand-in for health need, and it underestimates the need of members who face access barriers.
-- The data is synthetic, written from my own assumptions.
+- Members and claims are synthetic, written from my own assumptions (the doctors and map are real).
 
 **Safety.**
 - Members in the top 10% of MC Dropout spread go to a person.

@@ -1,6 +1,8 @@
 # MI Part 3: Neural Models Integration
 Provider Network Access and Cost Planner · David Satizabal · CAI4510C Machine Intelligence
 
+> **Update, Nov 29, 2026: real provider network.** Every Part now runs on our plan's network built from the real Humana and Sunshine Medicaid directories (made-up names) on a real 1-mile Census map of Broward and Miami-Dade (see `../Provider_Network/`). The submitted report and the text below this box describe the earlier synthetic version, kept at commit 8eefe26. Current results: the MLP ties balanced logistic regression again (ROC-AUC 0.762 vs 0.761), so the simpler model stays champion; the CNN reads messy scans at 90.3% (unchanged, no map involved); the flag still misses young members (recall 5.9% for ages 18 to 44).
+
 Extends the MI Part 2 pipeline with neural and probabilistic models, uncertainty, calibration, ablations and error analysis. All data is synthetic and seeded.
 
 ## Reproduce (exact commands, seed 42)

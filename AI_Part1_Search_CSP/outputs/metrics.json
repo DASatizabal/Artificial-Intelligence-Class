@@ -83,35 +83,35 @@
       "method": "Backtracking + forward checking",
       "nodes": 800156,
       "backtracks": 450831,
-      "seconds": 5.821,
+      "seconds": 5.532,
       "specialties_solved": 3
     },
     {
       "method": "MRV + FC + LCV",
       "nodes": 400209,
       "backtracks": 268464,
-      "seconds": 20.279,
+      "seconds": 20.444000000000003,
       "specialties_solved": 5
     },
     {
       "method": "MRV + FC + look-ahead",
       "nodes": 575,
       "backtracks": 0,
-      "seconds": 6.189,
+      "seconds": 5.746,
       "specialties_solved": 7
     },
     {
       "method": "MRV + forward checking",
       "nodes": 541993,
       "backtracks": 371215,
-      "seconds": 17.245,
+      "seconds": 17.279,
       "specialties_solved": 5
     },
     {
       "method": "Plain backtracking",
       "nodes": 1000213,
       "backtracks": 999927,
-      "seconds": 3.61,
+      "seconds": 3.747,
       "specialties_solved": 2
     }
   ],

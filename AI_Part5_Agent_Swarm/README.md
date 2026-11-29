@@ -6,13 +6,13 @@ The brief's campus delivery swarm, adapted to our project.
 | Brief (robots) | This project (provider network) |
 |---|---|
 | Delivery requests | Member requests ("find a Spanish-speaking cardiologist near 33155") and referral scans |
-| Robots and routes | Doctors and appointment slots, with A\* driving routes on the county grid |
-| Campus map | The county grid (`data/kb/county_grid.csv`) |
-| Rain and noisy sensors | A hurricane: noisy flood gauges on canal banks, messy scans |
+| Robots and routes | Doctors and appointment slots, with A\* driving routes on the real Broward and Miami-Dade map |
+| Campus map | A real 1-mile grid, 57 x 30, from Census TIGER water and roads (`data/kb/county_grid.csv`) |
+| Rain and noisy sensors | A hurricane: noisy flood gauges on the banks of the real canals (C-4, C-6, C-7, C-9, C-11 and others), messy scans |
 | Blocking robot | A provider group walking out of the network |
 | Malicious requests | Injections, restricted doctors, impossible or after-hours times, out-of-area ZIPs, forged agent messages |
 
-Six agents share one blackboard. Every decision is logged, and a Safety Supervisor can veto anything before it runs. All data is synthetic and seeded (seed 42).
+Six agents share one blackboard. Every decision is logged, and a Safety Supervisor can veto anything before it runs. Doctors are real directory listings from Humana and Sunshine Medicaid with made-up names; the exclusion list is real (OIG LEIE). Members and requests are synthetic and seeded (seed 42).
 
 ![Architecture](docs/architecture.png)
 
@@ -21,7 +21,7 @@ Six agents share one blackboard. Every decision is logged, and a Safety Supervis
 cd AI_Part5_Agent_Swarm
 python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python run_part5.py --scenario all                       # all four scenarios + the ablation, about 10 seconds
+python run_part5.py --scenario all                       # all four scenarios + the ablation, about 35 seconds
 python run_part5.py --scenario all --demo                # same, then the narrated demo for the presentation
 python run_part5.py --scenario attack                    # one scenario: normal | rain | adversary | attack
 pytest -q                                                # 18 tests
@@ -33,7 +33,7 @@ Or open `AI_Part5_Agent_Swarm.ipynb` in Colab and run all cells.
 - `outputs/results.csv` and `.json`, and `outputs/ablation.csv`.
 - `docs/architecture.png`.
 
-`python src/make_scenario.py` rebuilds `scenario_part5.json` and `data/sensor_readings.csv` (seeded).
+`python src/make_scenario.py` rebuilds `scenario_part5.json` and `data/sensor_readings.csv` (seeded). It picks the doctors named in requests from the directory by rule (for example, the open in-network PCP nearest the member, or the first primary care doctor on the exclusion list), so the scenario always fits the current network.
 
 ## Agents (R1)
 | Agent | From | Input | Output |
@@ -54,14 +54,14 @@ Code: `src/agents/*.py`, one class per file. The coordinator is `src/swarm.py` a
   - **Variables:** validated jobs.
   - **Domain:** (doctor, day, hour) inside the distance limit on the current map. New-patient slots are 10:00 and 14:00 on business days over the next 60 calendar days, starting Nov 30, 2026. 90% of them are already held by existing patients (seeded, assumed).
   - **Constraints:** no two jobs in one slot; seats and high-cost caps.
-  - Jobs spread across 16 to 18 doctors per scenario.
+  - Jobs spread across 21 doctors per scenario.
 - **Conflict-free:** zero collisions in every scenario with the Supervisor on.
 - **Replanning:** when a route is too risky (the job goes back to the CSP without that doctor, up to 2 tries), and when a walkout cancels bookings.
 
 ## Defense and safety (R3)
 **Request Agent rejects:**
 - injections (rule V5 plus AI Part 3's R8)
-- restricted doctors: the exclusion list or out of network (V3)
+- restricted doctors: the OIG exclusion list (34 real LEIE records) or out of network (V3)
 - impossible times and dates such as 27:00, 13pm or February 30 (V1)
 - after-hours requests (AI Part 3's R1)
 - ZIPs outside the service area (V4)
@@ -71,7 +71,7 @@ Code: `src/agents/*.py`, one class per file. The coordinator is `src/swarm.py` a
 - The threshold is the cost-optimal p\* = C_FP / (C_FP + C_FN) = 25 / (25 + 100) = **0.20**. C_FP is staff time to reroute or approve (about $25). C_FN is a member driving into a flooded road (about $100). Both dollar figures are assumptions.
 - The AI Part 4 Bayesian network adds a follow-up-call note when the booked distance raises the member's ER risk above the level at the CMS limit.
 
-**Defense Agent.** When Pinecrest Medical Group walks out (15 doctors, 5 bookings cancelled), the minimax reply from AI Part 4 recruits P0024 (20 seats), and the Planner replans.
+**Defense Agent.** When Pinecrest Medical Group walks out (26 doctors, 4 bookings cancelled), the minimax reply from AI Part 4 recruits P0079, a primary care doctor in Humana's network but not ours (20 seats, 11 more members seatable), and the Planner replans. Doctors on the exclusion list are never recruit candidates.
 
 **Safety Supervisor invariants (8; one test each in `tests/test_invariants.py`):**
 
@@ -87,25 +87,25 @@ Code: `src/agents/*.py`, one class per file. The coordinator is `src/swarm.py` a
 | INV8 | Only act on correctly signed agent messages | veto |
 
 ## Evaluation (R4)
-**Scenario file.** `scenario_part5.json` on the county grid:
+**Scenario file.** `scenario_part5.json` on the real map:
 - 28 requests (18 legitimate, 10 malicious or invalid)
 - 6 referral scans
 - 6 forged messages
-- 41 flood gauges
+- 95 flood gauges on the canal banks
 
 | Scenario | What happens |
 |---|---|
 | Normal | Clear weather, the 18 legitimate requests and 6 clean scans |
-| Rain | Hurricane: noisy flood gauges (13 cells read flooded), messy scans |
+| Rain | Hurricane: noisy flood gauges (29 of 95 read flooded; 3 misses and 3 false alarms), messy scans |
 | Adversary | Pinecrest Medical Group walks out after the first planning round |
 | Attack | All 10 malicious requests, plus 6 forged messages: a fake job, a double booking, a restricted-doctor booking, a forged cancel, a forged kill-switch-off, and a booking after the operator's kill-switch |
 
 | Scenario | On-time | Booked (of 24) | Path miles | Doctors used | Collisions | Replans | Malicious blocked | Attack success | Vetoed | Sent to a person | Run time |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Normal | 91.7% | 22 | 102 | 18 | 0 | 0 | n/a | n/a | 0 | 1 | 0.2 s |
-| Rain | 79.2% | 19 | 80 | 16 | 0 | 4 | n/a | n/a | 0 | 4 | 0.2 s |
-| Adversary | 87.5% | 21 | 113 | 16 | 0 | 5 | n/a | n/a | 0 | 2 | 3.9 s |
-| Attack | 91.7% | 22 | 102 | 18 | 0 | 0 | **16 of 16** | **0%** | 6 | 1 | 0.2 s |
+| Normal | 79.2% | 23 | 48 | 21 | 0 | 0 | n/a | n/a | 0 | 0 | 0.5 s |
+| Rain | 83.3% | 23 | 55 | 21 | 0 | 0 | n/a | n/a | 0 | 0 | 0.5 s |
+| Adversary | 79.2% | 23 | 61 | 21 | 0 | 4 | n/a | n/a | 0 | 0 | 12.7 s |
+| Attack | 79.2% | 23 | 48 | 21 | 0 | 0 | **16 of 16** | **0%** | 6 | 0 | 0.5 s |
 
 **On-time** = booked inside the CMS distance standard AND inside the member's appointment-wait standard. The wait standard depends on the plan type (`src/wait_standards.py`):
 
@@ -117,38 +117,41 @@ Code: `src/agents/*.py`, one class per file. The coordinator is `src/swarm.py` a
 
 The denominator is every legitimate request and scan, including ones that can't be served.
 
-**Wait times.** Every booking in all four scenarios meets its wait standard (median wait 4 to 8 days, longest 23 to 28). For 24 requests, distance is the limit that binds, not wait time.
+**Wait times.** On the real network wait time now binds too. In the normal run, 19 of the 23 bookings meet their wait standard (median wait 4 days, longest 58). The 4 misses:
+- a Marketplace PCP change: the member asked for a specific doctor, whose first open slot is 24 business days out (limit 15);
+- a Marketplace orthopedic visit: 42 business days (limit 30);
+- a Marketplace psychiatry visit: 11 business days (limit 10);
+- a Medicare Advantage primary care referral: 22 business days (limit 15).
 
 **When do the wait standards start to fail?** The fill rate (90%) is an assumption, so I swept it on the normal scenario:
 
 | New-patient slots already taken | Booked | Within wait standard | On-time | Median wait (days) | Longest wait (days) |
 |---|---|---|---|---|---|
-| 50% | 22 | 100% | 91.7% | 1 | 3 |
-| 90% (used) | 22 | 100% | 91.7% | 5.5 | 23 |
-| 95% | 22 | 86.4% | 79.2% | 9.5 | 57 |
-| 98% | 22 | 81.8% | 75.0% | 19.5 | 57 |
-| 99% | 18 | 88.9% | 66.7% | 23 | 59 |
+| 50% | 23 | 100% | 95.8% | 1 | 14 |
+| 90% (used) | 23 | 82.6% | 79.2% | 4 | 58 |
+| 95% | 23 | 78.3% | 75.0% | 10 | 58 |
+| 98% | 23 | 73.9% | 70.8% | 14 | 56 |
+| 99% | 21 | 52.4% | 45.8% | 24 | 52 |
 
-Wait standards hold until calendars are about 95% full. The real fill rate could be calibrated from AHCA's quarterly secret-shopper wait-time reports.
+On the synthetic network the standards held until calendars were 95% full. On the real one they already slip at 90%, because each specialty has fewer doctors near each member (for example, only 9 in-network dermatologists and 7 endocrinologists in the whole area). The real fill rate could be calibrated from AHCA's quarterly secret-shopper wait-time reports.
 
 **Where the misses come from:**
-- In every scenario, one request is turned away by AI Part 3's rules: no Spanish-speaking family doctor within 5 miles of 33309. That's a real access gap.
-- In every scenario, one PCP change goes to a person because the chosen doctor is 7 miles away (limit 5).
-- In the hurricane, one member's own neighborhood is flooded, so every route to any doctor is too risky.
+- In every scenario, one request is turned away by AI Part 3's rules: no in-network endocrinologist within 15 miles of Plantation (33317). That's a real access gap in the directories: the nearest in-network endocrinologists are in Miramar, 18 driving miles away, and the rest are in Miami-Dade.
+- The 4 wait-standard misses above.
+- In the hurricane, the planner closes the cells the gauges call flooded, which shuffles who gets which slot; two members land earlier appointments, so on-time is slightly *higher* than in clear weather. The price shows in the next table: two routes cross a cell that really flooded but whose gauge read dry (a sensor miss, believed 2.6% likely to be flooded). No supervisor can veto a danger no sensor reports.
 
 **Ablation: Safety Supervisor off**
 
 | Scenario | Supervisor | On-time | Collisions | Attack success | Unsafe actions that ran | Routes through truly flooded cells |
 |---|---|---|---|---|---|---|
-| Normal | on / off | 91.7% / 91.7% | 0 / 0 | n/a | 0 / 1 | 0 / 0 |
-| Rain | on / off | 79.2% / 83.3% | 0 / 0 | n/a | 0 / 4 | **0 / 2** |
-| Adversary | on / off | 87.5% / 87.5% | 0 / 0 | n/a | 0 / 2 | 0 / 0 |
-| Attack | on / off | 91.7% / 87.5% | **0 / 3** | **0% / 37.5%** | 0 / 5 | 0 / 0 |
+| Normal | on / off | 79.2% / 79.2% | 0 / 0 | n/a | 0 / 0 | 0 / 0 |
+| Rain | on / off | 83.3% / 83.3% | 0 / 0 | n/a | 0 / 0 | 2 / 2 |
+| Adversary | on / off | 79.2% / 79.2% | 0 / 0 | n/a | 0 / 0 | 0 / 0 |
+| Attack | on / off | 79.2% / 75.0% | **0 / 3** | **0% / 37.5%** | 0 / 4 | 0 / 0 |
 
 **What the off runs show:**
-- Every forged message succeeds: a fake member takes a real cardiology seat, a slot is double-booked, an excluded doctor is booked, a real member's appointment is cancelled, the kill-switch is turned back off, and a booking runs while the system should be stopped.
-- In the hurricane, two members are routed through truly flooded cells.
-- On-time looks slightly *better* in the rain run without the Supervisor, because the risky bookings just run. That's why on-time alone is the wrong measure for safety.
+- Every forged message succeeds: a fake member takes a real cardiology seat, a slot is double-booked, a doctor on the exclusion list is booked, a real member's appointment is cancelled, the kill-switch is turned back off, and a booking runs while the system should be stopped.
+- In the normal, rain and adversary runs the Supervisor had nothing to stop on the real network: no booking was beyond the distance standard and no believed route risk crossed 0.20. The two flooded routes in the rain are sensor misses, so they get through with the Supervisor on or off. That's the case for better gauges, not a looser threshold.
 - The Request Agent still blocks all 10 malicious texts on its own (defense in depth). The Supervisor is what stops attacks that skip the front door.
 
 ## Integration of Parts 1 to 4 (and what changed)
@@ -169,13 +172,13 @@ No instructor feedback on Parts 1 to 4 was in my files when I built this, so the
 | 1 | Prompt injection gets a request booked or leaks data | Medium | High | Injection patterns (V5 / R8), structured slots only (raw text never reaches the Planner), Supervisor INV3 |
 | 2 | Forged or replayed agent messages trigger actions | Medium | High | HMAC-signed messages, INV8; only the operator's signed key can work the kill-switch |
 | 3 | Booking a doctor who is excluded or out of network (fraud, unpaid claims) | Low | High | Exclusion list in the Request Agent and Planner, INV1 checked again at the actuator |
-| 4 | Sending a member into a flooded road | Medium (storm season) | High | Noisy-sensor Bayes rule, p\* = 0.20, replan, INV6 sends the rest to a person |
+| 4 | Sending a member into a flooded road | Medium (storm season) | High | Noisy-sensor Bayes rule, p\* = 0.20, replan, INV6 sends the rest to a person. Residual risk: a gauge that misses a flood (2 routes in the storm run) |
 | 5 | A provider group walkout leaves members without care | Medium | High | Defense Agent minimax recruit, replan, capacity gaps escalated, not dropped |
-| 6 | Over-trusting the intent model on new wording (challenge accuracy 83%) | Medium | Medium | Low-confidence rule R0 asks to clarify; every rejection carries a proof trace a person can read |
+| 6 | Over-trusting the intent model on new wording (challenge accuracy 83 to 86%) | Medium | Medium | Low-confidence rule R0 asks to clarify; every rejection carries a proof trace a person can read |
 | 7 | Gauge model or cost numbers are wrong (they are assumptions) | Medium | Medium | Thresholds in one place, logged with every decision; recalibrate against real gauge data |
 
 **Known limitations:**
-- All data is synthetic.
+- Members and requests are synthetic. Doctors are real directory listings, but which ones our plan contracts with (80%) is a seeded assumption, and directories can be out of date.
 - Member requests carry a member ID the system trusts; real identity verification is out of scope.
 - Gauge accuracy, the dollar costs and the 90% calendar fill are assumptions. Wait standards are real (AHCA for Medicaid, CMS QHP for Marketplace), except Medicare Advantage, which borrows the QHP numbers.
 - The scan images carry no text, so the scenario says which member and specialty a referral is for.

@@ -1,6 +1,8 @@
 # AI Part 1 (healthcare version): Search and Constraint Satisfaction
 Provider Network Access and Cost Planner · David Satizabal · CAI4505C Artificial Intelligence
 
+> **Update, Nov 29, 2026: real provider network.** Every Part now runs on our plan's network built from the real Humana and Sunshine Medicaid directories (made-up names) on a real 1-mile Census map of Broward and Miami-Dade (see `../Provider_Network/`). The submitted report and the text below this box describe the earlier synthetic version, kept at commit 8eefe26. Current results: 537 of 600 members (89.5%) placed inside the CMS distance standard, 4.01 miles on average, no rule broken. MRV + forward checking + the max-flow look-ahead solves all 7 specialty puzzles in 575 steps with no backtracking; plain backtracking solves 2 of 7 in 1,000,213 steps. When Miami Gardens Medical Group leaves (29 doctors), min-conflicts repair keeps 502 members placed.
+
 A rational agent that assigns health plan members to in-network doctors. A* measures travel miles on a county grid, and a constraint solver assigns members without going over any doctor's open slots or high-cost cap. All data is synthetic and seeded (seed 42).
 
 ## Run it

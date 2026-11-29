@@ -1,6 +1,8 @@
 # AI Part 3: NLP and Knowledge Representation
 Provider Network Access and Cost Planner · David Satizabal · CAI4505C Artificial Intelligence
 
+> **Update, Nov 29, 2026: real provider network.** Every Part now runs on our plan's network built from the real Humana and Sunshine Medicaid directories (made-up names) on a real 1-mile Census map of Broward and Miami-Dade (see `../Provider_Network/`). The submitted report and the text below this box describe the earlier synthetic version, kept at commit 8eefe26. Current results: 364 doctors in the directory. The TF-IDF intent model is the champion (cross-validation), at 1.000 on held-out requests and 0.833 on new wording (bag-of-words 0.9945 and 0.861). All 10 injections caught, no false alarms. New rule R17/R17b: a request naming a doctor on the OIG exclusion list is rejected or answered with that reason (fired 13 times).
+
 A natural-language front door for a health plan's provider network. A member types a request, the system finds the intent and the details (slots), checks them against a rule base and the provider directory, and returns structured JSON with a proof trace.
 
 All data is synthetic and seeded (seed 42). No real patients, providers or claims.
