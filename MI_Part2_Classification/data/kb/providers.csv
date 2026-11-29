@@ -1,121 +1,365 @@
-provider_id,name,specialty,row,col,in_network,accepting_new,languages,open_hour,close_hour,panel_capacity,panel_size
-P0001,Dr. Rios,primary care,32,12,1,1,English;Spanish,9,18,1200,751
-P0002,Dr. Costa,primary care,14,11,1,0,English;Spanish,8,17,2000,1183
-P0003,Dr. Rodriguez,primary care,7,27,1,0,English,9,20,800,614
-P0004,Dr. Bennett,primary care,19,18,1,1,English;Portuguese,8,19,1500,679
-P0005,Dr. Brown,primary care,31,7,1,1,English,7,16,1200,894
-P0006,Dr. Young,primary care,2,23,1,0,English,9,19,1500,1072
-P0007,Dr. Carvalho,primary care,9,6,1,0,English,9,17,800,485
-P0008,Dr. Dupont,primary care,7,12,1,1,English;Spanish,9,18,1500,1185
-P0009,Dr. Smith,primary care,11,20,1,0,English;Spanish,8,16,1200,807
-P0010,Dr. Price,primary care,12,18,1,1,English;Haitian Creole,9,18,2000,939
-P0011,Dr. Lima,primary care,11,9,1,0,English;Haitian Creole,8,19,1200,1092
-P0012,Dr. Harris,primary care,7,7,1,1,English,7,18,2000,969
-P0013,Dr. King,primary care,10,19,1,0,English;Spanish,7,16,1500,1480
-P0014,Dr. Soto,primary care,35,6,0,0,English,7,17,1500,1256
-P0015,Dr. Ramirez,primary care,16,14,1,1,English;Spanish,7,16,800,769
-P0016,Dr. Vargas,primary care,2,13,0,0,English;Spanish,9,17,800,463
-P0017,Dr. Mitchell,primary care,6,3,1,1,English;Spanish,8,17,2000,1780
-P0018,Dr. Alvarez,primary care,23,26,0,1,English,8,17,800,699
-P0019,Dr. Toussaint,primary care,13,18,1,1,English;Spanish,7,17,1200,1158
-P0020,Dr. Lewis,primary care,27,17,1,1,English;Spanish,9,20,1200,818
-P0021,Dr. Sanchez,primary care,26,12,0,1,English;Spanish;Portuguese,8,17,2000,966
-P0022,Dr. Santos,primary care,28,18,1,1,English,8,19,2000,1639
-P0023,Dr. Martins,primary care,24,14,1,1,English;Spanish,8,18,1500,1289
-P0024,Dr. Charles,primary care,14,15,0,1,English,9,16,1200,670
-P0025,Dr. Louis,primary care,8,7,1,1,English,9,17,800,480
-P0026,Dr. Lopez,primary care,12,19,1,0,English;Portuguese,8,18,1200,835
-P0027,Dr. Martinez,primary care,10,9,1,1,English;Spanish,7,17,1500,900
-P0028,Dr. Espinoza,primary care,8,10,1,1,English;Spanish,8,18,800,741
-P0029,Dr. Roberts,primary care,37,14,1,1,English,8,17,2000,1424
-P0030,Dr. Moise,primary care,16,12,1,0,English,9,17,800,797
-P0031,Dr. Adams,primary care,4,12,1,1,English;Spanish,9,18,1500,919
-P0032,Dr. Etienne,primary care,35,6,1,1,English;Spanish,7,19,800,717
-P0033,Dr. Herrera,primary care,23,27,0,1,English;Spanish,9,17,2000,1372
-P0034,Dr. Beaumont,primary care,11,7,1,1,English,7,19,2000,1993
-P0035,Dr. Ibarra,primary care,9,12,1,1,English;Spanish,7,17,1200,669
-P0036,Dr. Castro,primary care,24,17,1,0,English,8,20,800,468
-P0037,Dr. Morales,primary care,12,17,1,0,English;Spanish,9,16,1200,1139
-P0038,Dr. Jean-Baptiste,primary care,17,22,1,1,English;Spanish,7,20,800,732
-P0039,Dr. Diaz,primary care,7,6,0,0,English;Spanish,7,19,800,460
-P0040,Dr. Augustin,primary care,33,11,0,1,English;Spanish,8,18,800,554
-P0041,Dr. Sandoval,primary care,6,27,1,1,English,8,17,1200,873
-P0042,Dr. Gomes,primary care,8,12,1,1,English,8,18,1200,1064
-P0043,Dr. Jimenez,primary care,26,20,1,0,English,8,18,1200,601
-P0044,Dr. Castillo,primary care,25,19,1,0,English;Spanish,8,19,2000,1270
-P0045,Dr. Johnson,primary care,11,5,1,1,English;Haitian Creole,9,18,1500,962
-P0046,Dr. Evans,cardiology,30,5,0,1,English;Spanish;Portuguese,7,18,500,468
-P0047,Dr. Oliveira,cardiology,10,8,1,1,English,8,16,500,429
-P0048,Dr. Romero,cardiology,34,8,1,1,English;Spanish,8,19,700,369
-P0049,Dr. Cortes,cardiology,32,20,1,1,English,9,17,300,146
-P0050,Dr. Salazar,cardiology,3,9,0,1,English;Spanish,7,18,300,221
-P0051,Dr. Figueroa,cardiology,21,26,1,1,English;Spanish,8,18,700,639
-P0052,Dr. Molina,cardiology,12,11,1,0,English;Haitian Creole,9,17,700,428
-P0053,Dr. Hall,cardiology,9,13,1,1,English,7,18,700,577
-P0054,Dr. Taylor,cardiology,12,21,1,0,English;Spanish;Haitian Creole,8,17,700,525
-P0055,Dr. Miller,cardiology,28,17,1,1,English;Spanish,8,17,700,342
-P0056,Dr. Aguilar,cardiology,19,15,1,1,English,8,20,500,251
-P0057,Dr. Miranda,cardiology,17,15,0,1,English;Portuguese,8,18,700,556
-P0058,Dr. Wright,cardiology,10,19,1,0,English;Spanish,8,19,700,699
-P0059,Dr. Jackson,cardiology,19,18,1,1,English;Spanish,7,20,300,276
-P0060,Dr. Campbell,cardiology,39,19,0,0,English;Spanish,7,17,300,284
-P0061,Dr. Moore,cardiology,35,8,1,1,English;Spanish,7,18,500,316
-P0062,Dr. Navarro,dermatology,15,17,1,1,English;Spanish,7,18,300,187
-P0063,Dr. Scott,dermatology,11,5,0,1,English;Spanish;Haitian Creole;Portuguese,9,16,500,391
-P0064,Dr. White,dermatology,21,26,0,1,English;Spanish,7,16,300,159
-P0065,Dr. Suarez,dermatology,29,21,1,1,English,9,17,500,286
-P0066,Dr. Pacheco,dermatology,4,14,1,0,English;Haitian Creole,8,18,500,420
-P0067,Dr. Wilson,dermatology,30,13,1,1,English;Portuguese,9,17,300,271
-P0068,Dr. Phillips,dermatology,16,21,1,0,English;Haitian Creole,7,20,500,474
-P0069,Dr. Reyes,dermatology,0,13,1,1,English;Haitian Creole,7,18,500,267
-P0070,Dr. Turner,dermatology,22,15,0,1,English,9,17,500,326
-P0071,Dr. Fuentes,dermatology,14,16,1,0,English;Spanish,7,19,300,174
-P0072,Dr. Guerrero,dermatology,19,13,1,1,English;Spanish,8,16,300,146
-P0073,Dr. Moreno,dermatology,30,18,1,0,English;Spanish,9,19,500,403
-P0074,Dr. Vega,endocrinology,11,4,1,1,English;Spanish,7,16,700,484
-P0075,Dr. Joseph,endocrinology,18,16,1,1,English;Spanish;Haitian Creole,7,18,500,293
-P0076,Dr. Jones,endocrinology,7,8,1,1,English,7,16,500,340
-P0077,Dr. Perez,endocrinology,7,15,1,1,English;Haitian Creole,7,17,700,672
-P0078,Dr. Medina,endocrinology,29,14,1,1,English;Spanish,7,17,300,274
-P0079,Dr. Pierre,endocrinology,34,4,1,1,English,8,16,700,349
-P0080,Dr. Ramos,endocrinology,34,4,1,1,English;Spanish,9,17,700,644
-P0081,Dr. Mendoza,endocrinology,29,13,1,1,English,8,16,500,274
-P0082,Dr. Baptiste,ob-gyn,15,15,0,1,English;Spanish,7,17,500,283
-P0083,Dr. Ruiz,ob-gyn,14,3,1,1,English;Spanish;Haitian Creole,8,17,300,268
-P0084,Dr. Silva,ob-gyn,8,12,1,1,English,8,17,500,273
-P0085,Dr. Chavez,ob-gyn,10,17,1,1,English;Portuguese,7,16,700,422
-P0086,Dr. Pereira,ob-gyn,14,12,1,0,English;Spanish,8,16,500,497
-P0087,Dr. Thomas,ob-gyn,0,25,0,0,English;Spanish,7,18,700,482
-P0088,Dr. Rivera,ob-gyn,27,17,1,1,English;Spanish,9,18,700,328
-P0089,Dr. Gutierrez,ob-gyn,27,17,1,1,English,9,17,300,178
-P0090,Dr. Rocha,ob-gyn,29,17,1,1,English,9,17,500,295
-P0091,Dr. Cabrera,ob-gyn,0,25,0,0,English;Spanish,8,17,700,687
-P0092,Dr. Carter,ob-gyn,6,7,0,1,English;Spanish,7,18,300,228
-P0093,Dr. Rojas,ob-gyn,8,8,1,1,English;Portuguese,7,17,300,289
-P0094,Dr. Hill,ob-gyn,9,18,1,1,English;Spanish,8,17,700,699
-P0095,Dr. Ribeiro,ob-gyn,11,3,0,1,English;Spanish,9,20,300,193
-P0096,Dr. Williams,orthopedic surgery,24,16,1,1,English;Spanish,8,16,700,445
-P0097,Dr. Acosta,orthopedic surgery,14,12,1,1,English,8,17,300,183
-P0098,Dr. Luna,orthopedic surgery,16,11,1,1,English;Spanish,9,18,300,223
-P0099,Dr. Torres,orthopedic surgery,2,23,1,1,English,7,18,700,583
-P0100,Dr. Valdez,orthopedic surgery,32,10,1,0,English;Spanish,8,18,300,238
-P0101,Dr. Gonzalez,orthopedic surgery,17,18,0,1,English;Portuguese,9,18,700,476
-P0102,Dr. Allen,orthopedic surgery,14,11,1,1,English,8,19,700,689
-P0103,Dr. Walker,orthopedic surgery,29,17,1,1,English;Spanish;Portuguese,8,18,500,485
-P0104,Dr. Hernandez,orthopedic surgery,1,22,1,0,English;Spanish,8,17,500,498
-P0105,Dr. Ferreira,orthopedic surgery,15,16,1,0,English;Spanish,8,16,300,140
-P0106,Dr. Laurent,orthopedic surgery,25,18,1,1,English;Spanish,8,17,300,230
-P0107,Dr. Hughes,orthopedic surgery,10,10,1,1,English;Spanish,9,19,700,380
-P0108,Dr. Green,psychiatry,8,7,1,1,English;Spanish;Portuguese,9,19,700,336
-P0109,Dr. Delgado,psychiatry,33,22,1,0,English;Spanish,7,17,700,372
-P0110,Dr. Davis,psychiatry,37,27,1,1,English;Spanish,7,18,700,515
-P0111,Dr. Clark,psychiatry,9,8,1,1,English;Spanish,7,16,700,582
-P0112,Dr. Baker,psychiatry,35,11,0,1,English;Spanish;Portuguese,7,18,300,258
-P0113,Dr. Coleman,psychiatry,31,11,1,1,English;Portuguese,7,20,500,259
-P0114,Dr. Cruz,psychiatry,23,18,1,1,English,8,17,700,441
-P0115,Dr. Foster,psychiatry,20,21,1,1,English,9,17,500,243
-P0116,Dr. Almeida,psychiatry,3,26,1,1,English;Spanish,9,19,300,249
-P0117,Dr. Ortiz,psychiatry,11,9,0,1,English,8,18,300,244
-P0118,Dr. Garcia,psychiatry,23,25,1,1,English,9,17,500,336
-P0119,Dr. Desir,psychiatry,29,17,1,1,English,7,18,700,353
-P0120,Dr. Fernandez,psychiatry,30,15,1,0,English,8,17,500,388
+provider_id,name,specialty,row,col,in_network,accepting_new,languages,open_hour,close_hour,panel_capacity,panel_size,zip,city,lat,lon,plans,network_status,leie_excluded
+P0001,Dr. Martinez,primary care,38,12,0,0,English,9,19,1200,931,33186,Miami,25.67986,-80.38723,,excluded (OIG LEIE),1
+P0002,Dr. Mitchell,primary care,52,4,1,1,English;Spanish,7,19,800,495,33030,Homestead,25.48576,-80.50819,Sunshine,in network,0
+P0003,Dr. King,primary care,8,23,1,1,English;Spanish,7,17,2000,951,33317,Fort Lauderdale,26.12082,-80.20521,Humana;Sunshine,in network,0
+P0004,Dr. Navarro,primary care,15,20,0,1,English;Spanish,9,18,800,382,33024,Pembroke Pines,26.01206,-80.24902,Humana,not contracted,0
+P0005,Dr. Taylor,primary care,42,14,1,1,English,8,17,2000,1398,33176,Miami,25.62936,-80.34918,Humana,in network,0
+P0006,Dr. Cabrera,primary care,38,14,1,1,English,7,19,2000,1661,33176,Miami,25.68773,-80.34082,Sunshine,in network,0
+P0007,Dr. Ruiz,primary care,18,13,1,1,English;Spanish,8,19,2000,1670,33027,Miramar,25.97574,-80.35824,Humana,in network,0
+P0008,Dr. Hernandez,primary care,31,27,1,1,English;Spanish,7,16,1200,659,33139,Miami Beach,25.77722,-80.1412,Humana,in network,0
+P0009,Dr. Garcia,primary care,13,20,1,1,English;French;Portuguese;Spanish,8,19,1500,1382,33024,Hollywood,26.03803,-80.24729,Humana,in network,0
+P0010,Dr. Campbell,primary care,31,27,1,1,English;Spanish,9,20,2000,1314,33139,Miami Beach,25.77722,-80.1412,Humana,in network,0
+P0011,Dr. Vega,primary care,38,15,1,1,English,7,18,800,784,33176,Miami,25.68787,-80.33658,Sunshine,in network,0
+P0012,Dr. Salazar,primary care,26,16,1,1,English;Spanish,9,16,1200,617,33012,Hialeah,25.8629,-80.31483,Sunshine,in network,0
+P0013,Dr. Suarez,primary care,31,27,0,0,English,7,19,1200,1092,33139,Miami Beach,25.77732,-80.13735,,excluded (OIG LEIE),1
+P0014,Dr. Jones,primary care,8,21,1,1,English;French,7,18,1500,1424,33317,Fort Lauderdale,26.1126,-80.22787,Sunshine,in network,0
+P0015,Dr. Ortiz,primary care,17,14,1,1,English;Spanish,9,17,1500,1353,33027,Pembroke Pines,25.98811,-80.34044,Sunshine,in network,0
+P0016,Dr. Sandoval,primary care,25,17,1,1,English;Spanish,8,19,2000,1789,33012,Hialeah,25.86622,-80.30084,Humana,in network,0
+P0017,Dr. Miranda,primary care,31,27,1,1,English;Spanish,9,18,1200,778,33139,Miami Beach,25.7829,-80.14138,Humana,in network,0
+P0018,Dr. Moore,primary care,15,18,0,1,English;Spanish,9,19,800,673,33024,Pembroke Pines,26.00923,-80.27851,Humana,not contracted,0
+P0019,Dr. Pacheco,primary care,18,13,1,1,English,9,18,800,614,33027,Hollywood,25.97478,-80.35837,Sunshine,in network,0
+P0020,Dr. Rocha,primary care,41,10,1,1,English,7,17,2000,1366,33186,Miami,25.64309,-80.41277,Sunshine,in network,0
+P0021,Dr. Lima,primary care,31,27,1,1,English;Spanish,7,20,1200,1195,33139,Miami Beach,25.77722,-80.1412,Humana,in network,0
+P0022,Dr. Morales,primary care,41,10,1,1,English;Haitian Creole;Spanish,7,18,1500,914,33186,Miami,25.64309,-80.41277,Sunshine,in network,0
+P0023,Dr. Williams,primary care,31,27,1,1,English,8,17,1500,1015,33139,Miami Beach,25.77722,-80.1412,Humana,in network,0
+P0024,Dr. Louis,primary care,34,17,1,1,English;Spanish,8,17,2000,1893,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0025,Dr. Jackson,primary care,31,27,1,1,English,9,16,800,487,33139,Miami Beach,25.77722,-80.1412,Humana,in network,0
+P0026,Dr. Walker,primary care,26,18,0,1,English;Spanish,7,18,800,427,33012,Hialeah,25.86182,-80.28284,Humana,not contracted,0
+P0027,Dr. Moise,primary care,34,17,1,1,English;Spanish,7,17,1500,930,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0028,Dr. Price,primary care,38,10,1,1,English;Spanish,8,20,1200,1041,33186,Miami,25.68478,-80.41392,Humana,in network,0
+P0029,Dr. Castro,primary care,20,16,1,1,English;Spanish,8,20,2000,1845,33015,Hialeah,25.9419,-80.3075,Humana,in network,0
+P0030,Dr. Rios,primary care,18,13,1,1,English,9,18,800,410,33027,Hollywood,25.97478,-80.35837,Sunshine,in network,0
+P0031,Dr. Thomas,primary care,38,13,1,1,English;Spanish,7,17,1200,950,33176,Miami,25.6871,-80.3648,Humana,in network,0
+P0032,Dr. Lopez,primary care,34,17,0,1,English;Spanish,8,18,2000,1524,33155,Miami,25.7414,-80.2951,Humana,not contracted,0
+P0033,Dr. Fuentes,primary care,18,17,0,1,English,9,16,2000,1635,33025,Hollywood,25.97896,-80.29448,Humana;Sunshine,not contracted,0
+P0034,Dr. Ramos,primary care,38,10,1,1,English;Spanish,8,19,800,655,33186,Miami,25.68349,-80.41656,Sunshine,in network,0
+P0035,Dr. Miller,primary care,34,17,1,1,English;Spanish,9,17,2000,1955,33155,Miami,25.73402,-80.29253,Humana,in network,0
+P0036,Dr. Wright,primary care,34,17,1,1,English,8,20,800,512,33155,Miami,25.7414,-80.2951,Humana,in network,0
+P0037,Dr. Laurent,primary care,42,14,1,1,English;Spanish,7,17,800,491,33176,Miami,25.6299,-80.33953,Humana,in network,0
+P0038,Dr. Evans,primary care,16,11,1,1,English;Spanish,9,17,2000,1539,33029,Pembroke Pines,26.00779,-80.39351,Humana,in network,0
+P0039,Dr. Diaz,primary care,25,17,1,1,English;Spanish,8,20,800,548,33012,Hialeah,25.86716,-80.30586,Humana,in network,0
+P0040,Dr. Turner,primary care,40,11,1,1,English;French;Spanish,7,17,1200,852,33186,Miami,25.65621,-80.40202,Humana,in network,0
+P0041,Dr. Ibarra,primary care,7,23,0,1,English;Spanish,7,19,800,390,33317,Plantation,26.12943,-80.20178,Humana,not contracted,0
+P0042,Dr. Sanchez,primary care,18,13,1,1,English;Spanish,7,19,1500,797,33027,Miramar,25.97574,-80.35824,Humana,in network,0
+P0043,Dr. Soto,primary care,38,17,0,0,English,7,17,800,771,33156,Miami,25.67811,-80.30223,,excluded (OIG LEIE),1
+P0044,Dr. Rivera,primary care,3,26,0,0,English,9,17,1200,585,33309,Fort Lauderdale,26.18861,-80.15732,,excluded (OIG LEIE),1
+P0045,Dr. Anderson,primary care,17,12,0,1,English,8,18,1200,929,33029,Miramar,25.99064,-80.37279,Humana,not contracted,0
+P0046,Dr. Jimenez,primary care,17,14,1,1,English;Spanish,7,19,1500,1297,33027,Pembroke Pines,25.98811,-80.34044,Sunshine,in network,0
+P0047,Dr. Baptiste,primary care,52,6,0,1,English;Amharic;French;Haitian Creole,7,20,1200,547,33030,Homestead,25.48332,-80.47849,Humana,not contracted,0
+P0048,Dr. Valdez,primary care,9,21,0,0,English,7,17,800,458,33317,Plantation,26.10748,-80.23951,,excluded (OIG LEIE),1
+P0049,Dr. Pierre,primary care,34,17,1,1,English;Spanish,9,18,1200,788,33155,Miami,25.74254,-80.29521,Sunshine,in network,0
+P0050,Dr. White,primary care,26,16,1,1,English;Spanish,8,17,1200,874,33012,Hialeah,25.85393,-80.31905,Humana,in network,0
+P0051,Dr. Ribeiro,primary care,38,15,1,1,English;Spanish,7,18,1200,765,33156,Miami,25.68446,-80.33446,Humana,in network,0
+P0052,Dr. Foster,primary care,29,28,0,0,English,9,19,1500,1210,33014,Miami Beach,25.81383,-80.12282,,excluded (OIG LEIE),1
+P0053,Dr. Luna,primary care,32,20,0,0,English,9,19,1200,689,33135,Miami,25.76834,-80.24987,,excluded (OIG LEIE),1
+P0054,Dr. Johnson,primary care,22,16,1,1,English;Spanish,7,17,1200,556,33014,Miami Lakes,25.91417,-80.30871,Humana,in network,0
+P0055,Dr. Scott,primary care,42,14,1,1,English;Farsi;Spanish,9,17,2000,901,33176,Miami,25.6299,-80.33953,Humana,in network,0
+P0056,Dr. Desir,primary care,22,16,1,1,English,9,17,1200,768,33014,Miami Lakes,25.91188,-80.31973,Humana,in network,0
+P0057,Dr. Gomes,primary care,34,18,0,0,English,7,16,1200,778,33155,Miami,25.74656,-80.28994,,excluded (OIG LEIE),1
+P0058,Dr. Carvalho,primary care,17,19,1,1,English;Spanish,9,17,800,777,33025,Hollywood,25.9807,-80.26299,Humana;Sunshine,in network,0
+P0059,Dr. Delgado,primary care,14,20,1,1,English;Spanish,8,19,1500,711,33024,Hollywood,26.02835,-80.24874,Sunshine,in network,0
+P0060,Dr. Green,primary care,21,17,0,0,English,8,17,1500,1112,33015,Hialeah,25.93242,-80.30136,,excluded (OIG LEIE),1
+P0061,Dr. Coleman,primary care,38,10,1,1,English,7,17,1500,1151,33186,Miami,25.68349,-80.41656,Sunshine,in network,0
+P0062,Dr. Adams,primary care,17,19,1,1,English;Spanish,7,18,800,667,33025,Hollywood,25.9807,-80.26299,Sunshine,in network,0
+P0063,Dr. Guerrero,primary care,22,16,1,1,English;Spanish,9,17,1200,961,33014,Miami Lakes,25.91417,-80.30871,Humana,in network,0
+P0064,Dr. Gonzalez,primary care,7,23,1,1,English;Spanish,9,17,1200,545,33317,Fort Lauderdale,26.12537,-80.20335,Sunshine,in network,0
+P0065,Dr. Acosta,primary care,15,20,1,1,English;Spanish,7,20,2000,1595,33024,Pembroke Pines,26.01533,-80.24847,Humana,in network,0
+P0066,Dr. Rodriguez,primary care,7,23,1,1,English;Spanish,7,16,1200,752,33317,Plantation,26.12943,-80.20178,Humana,in network,0
+P0067,Dr. Aguilar,primary care,15,18,0,1,English;Spanish,8,17,1200,1050,33024,Hollywood,26.0084,-80.27915,Sunshine,not contracted,0
+P0068,Dr. Fernandez,primary care,52,6,1,1,English;Spanish,9,18,1200,664,33030,Homestead,25.47637,-80.47722,Humana,in network,0
+P0069,Dr. Figueroa,primary care,34,17,1,1,English,9,17,2000,1687,33155,Miami,25.74254,-80.29521,Sunshine,in network,0
+P0070,Dr. Toussaint,primary care,17,12,1,1,English;Spanish,9,17,1500,1191,33029,Miramar,25.99064,-80.37279,Humana,in network,0
+P0071,Dr. Martins,primary care,38,13,1,1,English;Spanish,8,17,2000,1617,33176,Miami,25.68651,-80.37083,Humana,in network,0
+P0072,Dr. Nelson,primary care,22,17,0,1,English;Spanish,7,17,1200,656,33014,Miami Lakes,25.9112,-80.29586,Humana,not contracted,0
+P0073,Dr. Cortes,primary care,31,27,0,1,English;Haitian Creole;Spanish,9,19,2000,1636,33139,Miami Beach,25.77722,-80.1412,Humana,not contracted,0
+P0074,Dr. Lewis,primary care,7,23,1,1,English;French;Spanish;Tamil,9,17,2000,1710,33317,Plantation,26.1268,-80.20352,Humana,in network,0
+P0075,Dr. Castillo,primary care,25,16,1,1,English;Spanish,8,17,1500,1078,33012,Hialeah,25.87706,-80.32178,Sunshine,in network,0
+P0076,Dr. Gutierrez,primary care,52,6,1,1,English;Spanish,8,17,1500,955,33030,Homestead,25.47385,-80.47638,Sunshine,in network,0
+P0077,Dr. Beaumont,primary care,34,17,0,1,English;Spanish,7,20,2000,1083,33155,Miami,25.74154,-80.29507,Humana,not contracted,0
+P0078,Dr. Wilson,primary care,32,22,1,0,English;Spanish,8,16,2000,1218,33135,Miami,25.77153,-80.22518,Humana,in network,0
+P0079,Dr. Bennett,primary care,14,20,0,1,English;Spanish,7,19,1200,1044,33024,Hollywood,26.02467,-80.24657,Humana,not contracted,0
+P0080,Dr. Molina,primary care,26,16,1,1,English;Spanish,8,17,1500,1012,33012,Hialeah,25.85608,-80.32113,Humana,in network,0
+P0081,Dr. Oliveira,primary care,38,15,1,1,English,7,20,1200,1003,33176,Miami,25.68787,-80.33658,Sunshine,in network,0
+P0082,Dr. Carter,primary care,32,21,1,1,English;Spanish,8,17,800,685,33135,Miami,25.77152,-80.22745,Humana,in network,0
+P0083,Dr. Vargas,primary care,22,16,1,1,English;Spanish,7,16,1200,984,33014,Miami Lakes,25.91188,-80.31973,Humana,in network,0
+P0084,Dr. Torres,primary care,38,15,1,1,English,9,17,2000,1640,33176,Miami,25.68787,-80.33658,Sunshine,in network,0
+P0085,Dr. Mendoza,primary care,25,16,1,1,English;Spanish,8,17,2000,1571,33012,Hialeah,25.86737,-80.31075,Sunshine,in network,0
+P0086,Dr. Clark,primary care,38,10,1,1,English;Spanish,9,18,2000,1470,33186,Miami,25.68478,-80.41392,Humana,in network,0
+P0087,Dr. Espinoza,primary care,14,20,1,1,English;Spanish,7,18,2000,1117,33024,Hollywood,26.03078,-80.24894,Sunshine,in network,0
+P0088,Dr. Smith,primary care,30,27,1,1,English,7,18,1500,1370,33139,Miami Beach,25.79164,-80.13918,Humana,in network,0
+P0089,Dr. Hill,primary care,22,16,1,1,English;Portuguese;Spanish,7,16,2000,1960,33014,Miami Lakes,25.91417,-80.30871,Humana,in network,0
+P0090,Dr. Etienne,primary care,15,11,1,1,English;Spanish,8,18,800,565,33029,Pembroke Pines,26.01081,-80.39603,Humana,in network,0
+P0091,Dr. Medina,primary care,18,13,1,1,English,7,17,1200,1155,33027,Miramar,25.97574,-80.35824,Humana,in network,0
+P0092,Dr. Hall,primary care,33,18,0,0,English,9,20,800,799,33155,Miami,25.75304,-80.28739,,excluded (OIG LEIE),1
+P0093,Dr. Harris,primary care,17,19,0,0,English,9,18,2000,1434,33025,Miramar,25.98932,-80.26379,,excluded (OIG LEIE),1
+P0094,Dr. Chavez,primary care,38,15,1,1,English;Spanish,9,18,1500,1272,33176,Miami,25.68791,-80.33439,Humana,in network,0
+P0095,Dr. Moreno,primary care,34,17,1,0,English;Spanish,7,19,2000,1608,33155,Miami,25.7414,-80.2951,Humana,in network,0
+P0096,Dr. Costa,primary care,22,16,1,1,English;Spanish,8,18,1200,696,33014,Miami Lakes,25.91417,-80.30871,Humana,in network,0
+P0097,Dr. Hughes,primary care,34,17,1,1,English,8,18,1200,571,33155,Miami,25.74254,-80.29521,Sunshine,in network,0
+P0098,Dr. Reyes,primary care,34,17,0,0,English,8,17,1500,1049,33155,Miami,25.73601,-80.29157,,excluded (OIG LEIE),1
+P0099,Dr. Phillips,primary care,22,16,1,1,English;Spanish,8,18,1500,1324,33014,Miami Lakes,25.91417,-80.30871,Humana,in network,0
+P0100,Dr. Perez,primary care,22,16,1,1,English;Spanish,9,17,1200,754,33014,Miami Lakes,25.91188,-80.31973,Humana,in network,0
+P0101,Dr. Almeida,primary care,32,22,1,0,English;German;Spanish,9,16,1200,1057,33135,Miami,25.77153,-80.22518,Humana,in network,0
+P0102,Dr. Joseph,primary care,22,16,1,1,English;Spanish,7,19,1500,1215,33014,Hialeah,25.91331,-80.30927,Sunshine,in network,0
+P0103,Dr. Augustin,primary care,25,17,0,1,English;Spanish,7,16,800,666,33012,Hialeah,25.86716,-80.30586,Humana,not contracted,0
+P0104,Dr. Baker,primary care,34,17,1,1,English;Spanish,7,18,800,485,33155,Miami,25.74254,-80.29521,Sunshine,in network,0
+P0105,Dr. Davis,primary care,31,27,0,1,English;Spanish,8,16,800,566,33139,Miami Beach,25.77722,-80.1412,Humana,not contracted,0
+P0106,Dr. Brown,primary care,52,6,1,1,English;Spanish,8,17,800,439,33030,Homestead,25.47637,-80.47722,Humana,in network,0
+P0107,Dr. Allen,primary care,26,16,1,1,English;Spanish,9,19,800,468,33012,Hialeah,25.86138,-80.31616,Humana,in network,0
+P0108,Dr. Alvarez,primary care,18,13,0,1,English,7,16,800,399,33027,Hollywood,25.97478,-80.35837,Sunshine,not contracted,0
+P0109,Dr. Roberts,primary care,34,17,1,1,English;Spanish,7,18,800,415,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0110,Dr. Ferreira,primary care,22,16,1,1,English;Spanish,7,18,2000,1131,33014,Hialeah,25.91331,-80.30927,Sunshine,in network,0
+P0111,Dr. Charles,primary care,22,16,0,1,English;Spanish,7,19,800,615,33014,Miami Lakes,25.91417,-80.30871,Humana,not contracted,0
+P0112,Dr. Cruz,primary care,34,17,0,1,English;Spanish,7,16,1500,1038,33155,Miami,25.74154,-80.29507,Humana,not contracted,0
+P0113,Dr. Pereira,primary care,42,14,1,1,English;Spanish,7,18,800,477,33176,Miami,25.6299,-80.33953,Humana,in network,0
+P0114,Dr. Santos,primary care,34,17,1,1,English;Spanish,9,17,2000,1847,33155,Miami,25.7414,-80.2951,Humana,in network,0
+P0115,Dr. Silva,primary care,34,17,0,1,English;Spanish,9,17,800,591,33155,Miami,25.74185,-80.29314,Sunshine,not contracted,0
+P0116,Dr. Herrera,primary care,25,16,1,1,English,9,17,1500,1436,33012,Hialeah,25.86795,-80.31131,Humana,in network,0
+P0117,Dr. Young,primary care,34,16,1,1,English;Spanish,8,17,1500,1198,33155,Miami,25.73779,-80.31119,Sunshine,in network,0
+P0118,Dr. Dupont,primary care,52,6,1,1,English;Spanish,8,17,2000,917,33030,Homestead,25.48455,-80.47415,Sunshine,in network,0
+P0119,Dr. Romero,primary care,38,14,1,1,English,9,16,1500,1428,33176,Miami,25.68638,-80.3502,Humana,in network,0
+P0120,Dr. Rojas,primary care,23,16,0,0,English,7,17,1500,1382,33014,Hialeah,25.89251,-80.30702,,excluded (OIG LEIE),1
+P0121,Dr. Ramirez,primary care,25,17,1,1,English;Spanish,8,18,2000,1598,33012,Hialeah,25.86611,-80.30111,Humana;Sunshine,in network,0
+P0122,Dr. Guerrero-Dupont,primary care,22,16,0,1,English;Spanish,9,17,2000,1488,33014,Miami Lakes,25.91417,-80.30871,Humana,not contracted,0
+P0123,Dr. Martinez-Romero,primary care,31,27,1,1,English;Spanish,8,16,1200,838,33139,Miami Beach,25.77722,-80.1412,Humana,in network,0
+P0124,Dr. Walker-Williams,primary care,34,17,1,1,English,7,17,2000,1430,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0125,Dr. Espinoza-Guerrero,primary care,22,16,1,1,English;Spanish,8,17,2000,1746,33014,Hialeah,25.91331,-80.30927,Humana;Sunshine,in network,0
+P0126,Dr. Guerrero-Young,primary care,25,16,1,1,English;Spanish,9,18,1500,1098,33012,Hialeah,25.86651,-80.31958,Sunshine,in network,0
+P0127,Dr. Chavez-Turner,primary care,52,6,0,1,English;Spanish,7,19,2000,1093,33030,Homestead,25.47385,-80.47638,Sunshine,not contracted,0
+P0128,Dr. Jackson-Castro,primary care,18,17,1,1,English;Spanish,8,18,800,385,33025,Hollywood,25.97896,-80.29448,Sunshine,in network,0
+P0129,Dr. Adams-Valdez,primary care,17,11,1,1,English,7,18,1500,779,33029,Hollywood,25.99229,-80.3942,Sunshine,in network,0
+P0130,Dr. Sanchez-Phillips,primary care,17,12,1,1,English,7,16,1500,882,33029,Miramar,25.98974,-80.37198,Humana,in network,0
+P0131,Dr. Mendoza-Vega,primary care,34,16,0,0,English,9,20,2000,1304,33155,Miami,25.74251,-80.31456,,excluded (OIG LEIE),1
+P0132,Dr. Phillips-Mitchell,primary care,26,16,1,1,English;Spanish,8,17,800,752,33012,Hialeah,25.85608,-80.32113,Humana,in network,0
+P0133,Dr. Almeida-Baptiste,primary care,33,16,1,1,English;Spanish,7,17,2000,1162,33155,Miami,25.74841,-80.31239,Humana,in network,0
+P0134,Dr. Allen-Price,primary care,18,17,1,1,English;Spanish,8,17,800,500,33025,Hollywood,25.97896,-80.29448,Sunshine,in network,0
+P0135,Dr. Jones-Molina,primary care,32,21,1,1,English,7,16,1200,687,33135,Miami,25.77192,-80.227,Humana,in network,0
+P0136,Dr. Mitchell-Alvarez,primary care,52,6,1,1,English;Spanish,9,18,1500,1125,33030,Homestead,25.47922,-80.47659,Humana,in network,0
+P0137,Dr. Rojas-Dupont,primary care,22,16,1,1,English;Spanish,9,17,1200,947,33014,Miami Lakes,25.91417,-80.30871,Humana,in network,0
+P0138,Dr. Cabrera-Lewis,primary care,38,16,0,0,English,7,17,2000,1485,33156,Miami,25.68591,-80.3111,,excluded (OIG LEIE),1
+P0139,Dr. Miller-Cortes,primary care,40,17,0,0,English,7,16,2000,1947,33156,Miami,25.6509,-80.29722,,excluded (OIG LEIE),1
+P0140,Dr. Pereira-Cortes,primary care,38,14,0,1,English;Spanish,9,20,800,797,33176,Miami,25.68615,-80.35048,Sunshine,not contracted,0
+P0141,Dr. Price-Wright,primary care,25,17,0,0,English,9,18,1200,1092,33012,Hialeah,25.86611,-80.30112,,excluded (OIG LEIE),1
+P0142,Dr. Ruiz-Anderson,primary care,30,27,1,0,English,9,20,800,714,33139,Miami Beach,25.79164,-80.13918,Humana,in network,0
+P0143,Dr. Salazar-Fuentes,primary care,35,17,0,0,English,9,19,1500,976,33155,Miami,25.72111,-80.29838,,excluded (OIG LEIE),1
+P0144,Dr. Oliveira-Scott,primary care,32,21,0,1,English;Spanish,9,19,2000,1537,33135,Miami,25.76972,-80.23866,Humana,not contracted,0
+P0145,Dr. Ferreira-Costa,primary care,18,13,1,1,English,8,17,1500,964,33027,Hollywood,25.97478,-80.35837,Sunshine,in network,0
+P0146,Dr. Roberts-Beaumont,primary care,17,13,1,1,English,9,16,800,705,33029,Miramar,25.99004,-80.36887,Humana,in network,0
+P0147,Dr. Toussaint-Rocha,primary care,16,12,0,0,English,9,17,800,435,33027,Pembroke Pines,25.99823,-80.37567,,excluded (OIG LEIE),1
+P0148,Dr. Navarro-King,primary care,32,22,1,1,English;French,7,17,800,455,33135,Miami,25.77153,-80.22518,Humana,in network,0
+P0149,Dr. Fernandez-Jackson,primary care,7,23,1,1,English;Spanish,7,18,1200,565,33317,Fort Lauderdale,26.12638,-80.20424,Sunshine,in network,0
+P0150,Dr. Scott-Pierre,primary care,18,13,1,1,English;Spanish,8,16,1500,1177,33027,Miramar,25.97574,-80.35824,Humana,in network,0
+P0151,Dr. Jimenez-Ramirez,primary care,34,15,0,0,English,9,16,800,662,33155,Miami,25.73504,-80.33193,,excluded (OIG LEIE),1
+P0152,Dr. Phillips-King,primary care,18,17,0,1,English;Spanish,9,18,2000,903,33025,Miramar,25.97856,-80.30463,Humana,not contracted,0
+P0153,Dr. Herrera-Sandoval,primary care,31,27,1,1,English;Spanish,7,16,1200,877,33139,Miami Beach,25.77722,-80.1412,Humana,in network,0
+P0154,Dr. Gonzalez-Nelson,primary care,30,27,1,1,English;Spanish;Tagalog,8,16,1500,985,33139,Miami Beach,25.79164,-80.13918,Humana,in network,0
+P0155,Dr. Suarez-Herrera,primary care,39,15,0,0,English,9,16,1500,1328,33156,Miami,25.67016,-80.32341,,excluded (OIG LEIE),1
+P0156,Dr. Ruiz-Jones,primary care,17,12,1,1,English,7,18,1500,707,33029,Miramar,25.99064,-80.37279,Humana,in network,0
+P0157,Dr. Rodriguez-Turner,primary care,39,13,0,0,English,9,16,1200,572,33176,Miami,25.67023,-80.36978,,excluded (OIG LEIE),1
+P0158,Dr. Soto-Rocha,primary care,31,27,1,1,English;Abkhazian;French;Haitian Creole;Spanish,7,16,1200,949,33139,Miami Beach,25.77722,-80.1412,Humana,in network,0
+P0159,Dr. Moore-White,primary care,19,14,0,0,English,7,17,1200,930,33027,Hollywood,25.96219,-80.3475,,excluded (OIG LEIE),1
+P0160,Dr. Mitchell-Cortes,primary care,31,27,0,1,English;Spanish,7,18,800,725,33139,Miami Beach,25.77722,-80.1412,Humana,not contracted,0
+P0161,Dr. Santos-Medina,primary care,18,13,0,1,English;Spanish,9,17,1200,930,33027,Hollywood,25.97478,-80.35837,Humana;Sunshine,not contracted,0
+P0162,Dr. Louis-Pereira,primary care,31,27,1,1,English;Spanish,9,16,2000,1944,33139,Miami Beach,25.77722,-80.1412,Humana,in network,0
+P0163,Dr. Pereira-Perez,primary care,38,14,1,1,English;French,7,19,2000,1245,33176,Miami,25.68661,-80.35061,Humana,in network,0
+P0164,Dr. Beaumont-Espinoza,primary care,26,16,1,1,English;Spanish,8,19,2000,1337,33012,Hialeah,25.85393,-80.31905,Humana,in network,0
+P0165,Dr. King-Lopez,primary care,30,27,0,0,English;German;Spanish,7,16,1200,1185,33139,Miami Beach,25.79164,-80.13918,Humana,not contracted,0
+P0166,Dr. Adams-Lopez,primary care,33,16,0,0,English,9,17,1200,610,33155,Miami,25.74911,-80.30711,,excluded (OIG LEIE),1
+P0167,Dr. Rojas-Hernandez,primary care,31,27,1,1,English;Spanish,9,16,800,710,33139,Miami Beach,25.77722,-80.1412,Humana,in network,0
+P0168,Dr. Gomes-Baptiste,primary care,8,21,1,1,English;Spanish,9,18,1200,547,33317,Fort Lauderdale,26.1126,-80.22787,Sunshine,in network,0
+P0169,Dr. Harris-Ramirez,primary care,20,17,1,1,English;Spanish,8,17,1500,1076,33015,Hialeah,25.94119,-80.29979,Humana,in network,0
+P0170,Dr. Beaumont-Morales,primary care,34,17,1,1,English;Gujarati;Hindi;Marathi;Spanish,7,20,1200,641,33155,Miami,25.74155,-80.29506,Humana,in network,0
+P0171,Dr. Castro-King,primary care,16,12,0,1,English;Spanish,7,19,1500,1169,33029,Hollywood,26.00533,-80.38374,Sunshine,not contracted,0
+P0172,Dr. Ibarra-Chavez,primary care,25,17,1,1,English;Spanish,9,18,800,711,33012,Hialeah,25.86716,-80.30586,Humana,in network,0
+P0173,Dr. Martinez-Augustin,primary care,34,17,1,1,English;Spanish,8,16,1200,561,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0174,Dr. Chavez-Cruz,primary care,22,16,1,1,English;Haitian Creole;Yoruba,7,19,1200,648,33014,Miami Lakes,25.91417,-80.30871,Humana,in network,0
+P0175,Dr. Acosta-Cortes,primary care,26,16,0,1,English;Spanish,9,18,1200,766,33012,Hialeah,25.86138,-80.31616,Humana,not contracted,0
+P0176,Dr. Rodriguez-Hernandez,primary care,52,6,1,1,English;Haitian Creole;Spanish,7,18,800,472,33030,Homestead,25.48367,-80.47495,Sunshine,in network,0
+P0177,Dr. Santos-Coleman,primary care,17,19,1,1,English;Spanish,9,16,1200,792,33025,Miramar,25.97983,-80.26288,Humana,in network,0
+P0178,Dr. Rocha-Desir,primary care,35,17,0,0,English,7,18,2000,1947,33155,Miami,25.73051,-80.30055,,excluded (OIG LEIE),1
+P0179,Dr. Torres-Fuentes,primary care,22,16,0,0,English,8,19,2000,1011,33014,Miami Lakes,25.90748,-80.31377,,excluded (OIG LEIE),1
+P0180,Dr. Allen-Romero,primary care,18,13,1,1,English,7,20,1200,819,33027,Miramar,25.97574,-80.35824,Humana,in network,0
+P0181,Dr. Carvalho-Joseph,primary care,20,14,0,1,English;Spanish,9,18,1200,841,33015,Hialeah,25.94248,-80.34157,Sunshine,not contracted,0
+P0182,Dr. Pacheco-Cortes,primary care,33,17,1,1,English,8,17,1500,906,33155,Miami,25.74799,-80.30191,Sunshine,in network,0
+P0183,Dr. Santos-Vargas,primary care,17,16,1,1,English;Spanish,8,17,1200,723,33027,Hollywood,25.97918,-80.31748,Sunshine,in network,0
+P0184,Dr. Carvalho-Aguilar,primary care,32,20,1,0,English;Spanish,8,18,1500,1264,33135,Miami,25.77198,-80.25221,Sunshine,in network,0
+P0185,Dr. Baker-Ruiz,primary care,31,27,0,1,English,9,20,1200,947,33139,Miami Beach,25.77722,-80.1412,Humana,not contracted,0
+P0186,Dr. Figueroa-Rodriguez,primary care,3,23,1,1,English;French;Haitian Creole;Spanish,7,18,2000,1794,33309,Fort Lauderdale,26.18653,-80.19679,Sunshine,in network,0
+P0187,Dr. Delgado-Jones,primary care,25,17,1,1,English;Spanish,7,17,1500,1009,33012,Hialeah,25.86667,-80.30668,Humana;Sunshine,in network,0
+P0188,Dr. Torres-Gutierrez,primary care,34,17,1,1,English,7,16,2000,1567,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0189,Dr. Ribeiro-Vega,primary care,32,20,0,0,English,9,18,2000,1882,33135,Miami,25.7711,-80.24577,,excluded (OIG LEIE),1
+P0190,Dr. Vargas-Medina,primary care,21,16,0,0,English,9,19,1200,1101,33014,Miami Lakes,25.92348,-80.31989,,excluded (OIG LEIE),1
+P0191,Dr. Beaumont-Silva,cardiology,25,16,1,1,English;Spanish,8,16,700,669,33012,Hialeah,25.86749,-80.31283,Humana;Sunshine,in network,0
+P0192,Dr. Fuentes-Dupont,cardiology,22,16,1,1,English;Spanish,7,17,500,298,33014,Miami Lakes,25.91052,-80.30921,Humana,in network,0
+P0193,Dr. Delgado-Herrera,cardiology,22,16,1,1,English;Spanish,9,20,300,297,33014,Miami Lakes,25.91052,-80.30921,Humana,in network,0
+P0194,Dr. Baker-White,cardiology,38,14,0,1,English;Amharic,9,17,700,629,33176,Miami,25.68638,-80.3502,Humana,not contracted,0
+P0195,Dr. Brown-Etienne,cardiology,14,20,1,1,English;Gujarati;Hindi;Spanish,9,17,500,443,33024,Pembroke Pines,26.0292,-80.24879,Humana,in network,0
+P0196,Dr. Luna-Nelson,cardiology,34,17,0,1,English;Spanish,9,17,700,572,33155,Miami,25.74154,-80.29507,Humana,not contracted,0
+P0197,Dr. Scott-Jackson,cardiology,40,10,1,1,English;Spanish;Urdu,7,17,300,297,33186,Miami,25.65542,-80.41206,Humana,in network,0
+P0198,Dr. Johnson-Chavez,cardiology,40,10,1,1,English;Spanish,9,16,700,485,33186,Miami,25.65542,-80.41206,Humana,in network,0
+P0199,Dr. Rodriguez-Vargas,cardiology,14,20,1,1,English;Spanish,8,18,300,257,33024,Pembroke Pines,26.02888,-80.2482,Humana,in network,0
+P0200,Dr. Scott-Luna,cardiology,38,14,0,1,English,8,18,700,584,33176,Miami,25.68773,-80.34082,Sunshine,not contracted,0
+P0201,Dr. Mitchell-Romero,cardiology,34,17,1,1,English,7,18,500,426,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0202,Dr. Martinez-Roberts,cardiology,40,10,1,1,English;Spanish,8,18,700,604,33186,Miami,25.65542,-80.41206,Humana,in network,0
+P0203,Dr. Pacheco-Jackson,cardiology,14,20,1,1,English;Spanish,9,16,500,277,33024,Pembroke Pines,26.02888,-80.2482,Humana,in network,0
+P0204,Dr. Hernandez-Joseph,cardiology,51,6,1,1,English;Spanish,8,16,300,192,33030,Homestead,25.48696,-80.47685,Humana,in network,0
+P0205,Dr. Davis-Ibarra,cardiology,42,14,0,1,English;Burmese;Malayalam;Tamil,9,16,300,199,33176,Miami,25.63041,-80.34463,Humana,not contracted,0
+P0206,Dr. Hughes-Delgado,cardiology,34,15,1,1,English;Spanish,9,16,500,430,33155,Miami,25.73369,-80.33345,Humana,in network,0
+P0207,Dr. Rivera-Alvarez,cardiology,42,14,1,1,English;Spanish,7,18,300,253,33176,Miami,25.6304,-80.34462,Humana,in network,0
+P0208,Dr. Martins-Price,cardiology,14,20,1,1,English,9,16,500,454,33024,Pembroke Pines,26.02888,-80.2482,Humana,in network,0
+P0209,Dr. Smith-White,cardiology,34,16,1,1,English;Spanish,9,18,300,265,33155,Miami,25.73779,-80.31119,Sunshine,in network,0
+P0210,Dr. Rivera-Hughes,cardiology,42,14,1,1,English;Spanish,8,16,500,388,33176,Miami,25.6304,-80.34462,Humana,in network,0
+P0211,Dr. Adams-Navarro,cardiology,14,20,1,1,English;Hebrew;Spanish,8,16,300,158,33024,Hollywood,26.03569,-80.24418,Humana,in network,0
+P0212,Dr. Walker-Herrera,cardiology,14,20,1,1,English;Spanish,8,16,300,239,33024,Hollywood,26.02445,-80.24855,Sunshine,in network,0
+P0213,Dr. Molina-Young,cardiology,34,17,1,1,English;Hindi,9,17,500,468,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0214,Dr. Miranda-Romero,cardiology,17,12,1,1,English;Spanish,9,18,500,401,33029,Miramar,25.99064,-80.37279,Humana,in network,0
+P0215,Dr. Hill-Acosta,cardiology,34,17,0,1,English;Hindi;Spanish;Tamil,7,19,500,471,33155,Miami,25.74154,-80.29507,Humana,not contracted,0
+P0216,Dr. Charles-Navarro,cardiology,42,14,1,1,English;Amharic;Arabic,7,16,500,499,33176,Miami,25.63041,-80.34463,Humana,in network,0
+P0217,Dr. Diaz-Etienne,cardiology,13,18,1,1,English;Afrikaans;Hindi;Kannada;Russian;Spanish;Telugu,7,18,500,323,33024,Hollywood,26.04444,-80.27843,Sunshine,in network,0
+P0218,Dr. King-Ramos,cardiology,38,15,1,1,English;Spanish,8,18,500,423,33176,Miami,25.68727,-80.33469,Humana,in network,0
+P0219,Dr. Molina-Harris,cardiology,52,4,1,1,English;Spanish,9,17,500,373,33030,Homestead,25.48576,-80.50819,Sunshine,in network,0
+P0220,Dr. Rocha-Herrera,cardiology,34,17,1,0,English;Spanish,8,16,700,490,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0221,Dr. Anderson-Johnson,cardiology,16,11,1,1,English;Spanish,7,16,500,290,33029,Pembroke Pines,26.0078,-80.3952,Humana,in network,0
+P0222,Dr. Gutierrez-Valdez,cardiology,40,10,1,1,English,9,16,500,292,33186,Miami,25.65542,-80.41206,Humana,in network,0
+P0223,Dr. Ribeiro-Ferreira,cardiology,15,12,1,1,English;French;Haitian Creole;Hebrew;Spanish;Yiddish,8,19,700,386,33029,Hollywood,26.0089,-80.38508,Humana;Sunshine,in network,0
+P0224,Dr. Jackson-Garcia,cardiology,7,21,1,1,"English;Farsi;Persian, Modern;Spanish",8,17,500,398,33317,Plantation,26.12527,-80.24164,Humana,in network,0
+P0225,Dr. Sandoval-Green,cardiology,17,12,1,1,English;Spanish,9,17,700,369,33029,Miramar,25.99064,-80.37279,Humana,in network,0
+P0226,Dr. Hernandez-Castillo,cardiology,52,6,1,1,English;Spanish,7,18,500,343,33030,Homestead,25.47962,-80.47783,Humana,in network,0
+P0227,Dr. Figueroa-Williams,cardiology,38,13,0,1,English;Spanish,8,17,300,221,33176,Miami,25.67674,-80.36857,Humana,not contracted,0
+P0228,Dr. Allen-Wright,cardiology,34,17,1,1,English;Spanish,7,18,500,345,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0229,Dr. Valdez-Etienne,cardiology,52,6,1,1,English;Spanish,8,16,700,644,33030,Homestead,25.47962,-80.47783,Humana,in network,0
+P0230,Dr. Evans-Alvarez,cardiology,42,14,1,1,English;Spanish,8,17,300,208,33176,Miami,25.6304,-80.34462,Humana,in network,0
+P0231,Dr. Suarez-Costa,cardiology,52,4,1,1,English,8,16,300,148,33030,Homestead,25.48576,-80.50819,Sunshine,in network,0
+P0232,Dr. Taylor-Fuentes,cardiology,39,15,1,1,English;Spanish,9,17,500,497,33156,Pinecrest,25.66384,-80.3241,Humana,in network,0
+P0233,Dr. Roberts-Moreno,cardiology,34,17,1,1,English,7,17,700,640,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0234,Dr. Scott-Lopez,dermatology,40,11,0,1,English;Spanish,9,18,500,406,33186,Miami,25.65679,-80.3982,Sunshine,not contracted,0
+P0235,Dr. Allen-Miller,dermatology,7,21,0,1,English;Spanish,9,18,500,432,33317,Plantation,26.12493,-80.24104,Sunshine,not contracted,0
+P0236,Dr. Navarro-Lopez,dermatology,32,27,0,1,English;Hebrew,8,18,500,260,33139,Miami Beach,25.77517,-80.13378,Humana,not contracted,0
+P0237,Dr. Joseph-Campbell,dermatology,7,21,1,1,English,7,16,500,435,33317,Plantation,26.12493,-80.24104,Sunshine,in network,0
+P0238,Dr. Rodriguez-Moore,dermatology,16,16,1,1,English,7,20,300,169,33027,Pembroke Pines,26.00573,-80.31956,Humana,in network,0
+P0239,Dr. Valdez-Navarro,dermatology,29,28,0,0,English,8,16,500,359,33014,Miami Lakes,25.81383,-80.12282,,excluded (OIG LEIE),1
+P0240,Dr. Ibarra-Rojas,dermatology,7,21,0,1,English,9,19,700,383,33317,Plantation,26.12493,-80.24104,Sunshine,not contracted,0
+P0241,Dr. Santos-Luna,dermatology,16,16,1,1,"English;Greek, Modern;Spanish",8,18,700,605,33027,Pembroke Pines,26.00573,-80.31956,Humana,in network,0
+P0242,Dr. Espinoza-Rocha,dermatology,39,16,0,1,English;Hebrew;Spanish,9,18,700,409,33156,Pinecrest,25.6736,-80.31913,Humana,not contracted,0
+P0243,Dr. Price-Perez,dermatology,16,19,0,1,English,7,17,300,176,33024,Pembroke Pines,26.00768,-80.26533,Humana,not contracted,0
+P0244,Dr. Vega-Suarez,dermatology,40,11,1,1,English;French;Portuguese;Spanish,8,18,500,255,33186,Miami,25.65679,-80.3982,Sunshine,in network,0
+P0245,Dr. Beaumont-Castillo,dermatology,17,16,1,1,English;Spanish,9,18,300,253,33027,Hollywood,25.99313,-80.31203,Sunshine,in network,0
+P0246,Dr. Costa-Sanchez,dermatology,16,16,1,1,English,8,16,300,183,33027,Pembroke Pines,26.00573,-80.31956,Humana,in network,0
+P0247,Dr. King-Bennett,dermatology,38,16,1,1,English,9,18,700,514,33156,Miami,25.687,-80.3157,Humana,in network,0
+P0248,Dr. Pereira-Mitchell,dermatology,32,27,1,1,English,7,16,500,316,33139,Miami Beach,25.77517,-80.13378,Humana,in network,0
+P0249,Dr. Augustin-Mitchell,dermatology,39,16,1,1,English;Spanish,9,17,300,262,33156,Pinecrest,25.6736,-80.31913,Humana,in network,0
+P0250,Dr. Rocha-Fuentes,endocrinology,17,12,1,1,English;Spanish,9,18,700,402,33029,Miramar,25.99064,-80.37279,Humana,in network,0
+P0251,Dr. Cabrera-Anderson,endocrinology,17,12,0,1,English,8,19,700,677,33029,Miramar,25.99064,-80.37279,Humana,not contracted,0
+P0252,Dr. Hughes-Louis,endocrinology,33,17,0,1,English;French;Spanish,8,17,500,313,33155,Miami,25.74779,-80.30639,Humana,not contracted,0
+P0253,Dr. Cortes-Foster,endocrinology,32,20,1,1,English;Spanish,9,17,700,354,33135,Miami,25.77198,-80.25221,Humana;Sunshine,in network,0
+P0254,Dr. Guerrero-Miranda,endocrinology,25,18,1,1,English;Spanish,8,17,700,407,33012,Hialeah,25.86696,-80.28907,Humana,in network,0
+P0255,Dr. Anderson-Acosta,endocrinology,34,17,1,1,English;Spanish,7,17,500,245,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0256,Dr. Carvalho-Chavez,endocrinology,20,14,1,1,English;Spanish,9,17,700,495,33015,Hialeah,25.94248,-80.34157,Humana;Sunshine,in network,0
+P0257,Dr. Turner-Smith,endocrinology,32,20,1,1,English;Spanish,7,17,300,176,33135,Miami,25.77198,-80.25221,Sunshine,in network,0
+P0258,Dr. Ramos-Medina,endocrinology,17,12,1,1,English;Spanish,8,18,500,468,33029,Miramar,25.99064,-80.37279,Humana;Sunshine,in network,0
+P0259,Dr. Moreno-Smith,endocrinology,32,20,0,1,English;Egyptian Arabic,7,17,500,367,33135,Miami,25.77198,-80.25221,Sunshine,not contracted,0
+P0260,Dr. Molina-Hill,ob-gyn,15,18,1,1,English;Spanish,9,16,700,404,33024,Pembroke Pines,26.00923,-80.2785,Humana,in network,0
+P0261,Dr. Price-Gonzalez,ob-gyn,17,11,1,1,English;French;Haitian Creole;Spanish,9,17,500,349,33029,Hollywood,25.99229,-80.3942,Humana;Sunshine,in network,0
+P0262,Dr. Joseph-Luna,ob-gyn,42,14,1,1,English,8,16,500,278,33176,Miami,25.62936,-80.34918,Humana,in network,0
+P0263,Dr. Guerrero-Vega,ob-gyn,26,16,0,0,English,8,17,300,164,33012,Hialeah,25.85938,-80.31472,,excluded (OIG LEIE),1
+P0264,Dr. Rivera-Ferreira,ob-gyn,38,16,1,1,English;French;Spanish,8,17,500,307,33156,Miami,25.687,-80.3157,Humana,in network,0
+P0265,Dr. Wilson-Santos,ob-gyn,38,14,1,1,English,8,17,300,152,33176,Miami,25.68638,-80.3502,Humana,in network,0
+P0266,Dr. Thomas-Diaz,ob-gyn,14,20,1,1,English;Hebrew;Spanish,9,17,500,276,33024,Pembroke Pines,26.0292,-80.24879,Humana;Sunshine,in network,0
+P0267,Dr. Louis-Molina,ob-gyn,42,14,1,1,English;Spanish,7,18,500,482,33176,Miami,25.62936,-80.34918,Humana,in network,0
+P0268,Dr. Gutierrez-Herrera,ob-gyn,38,14,1,1,English;Arabic;Spanish,9,19,700,571,33176,Miami,25.68638,-80.3502,Humana,in network,0
+P0269,Dr. Davis-Scott,ob-gyn,39,17,0,0,English,8,17,500,478,33156,Miami,25.6682,-80.29701,,excluded (OIG LEIE),1
+P0270,Dr. Lima-Joseph,ob-gyn,38,17,0,0,English,9,17,300,177,33156,Miami,25.68533,-80.30576,,excluded (OIG LEIE),1
+P0271,Dr. Luna-Ribeiro,ob-gyn,17,11,1,1,English;Spanish,8,16,500,460,33029,Hollywood,25.99229,-80.3942,Sunshine,in network,0
+P0272,Dr. Allen-Oliveira,ob-gyn,17,16,1,1,English;Spanish,9,16,300,194,33027,Miramar,25.98051,-80.31702,Humana,in network,0
+P0273,Dr. Almeida-Beaumont,ob-gyn,14,20,1,1,English;Haitian Creole,8,18,500,264,33024,Hollywood,26.02467,-80.24657,Humana,in network,0
+P0274,Dr. Nelson-Carvalho,ob-gyn,7,23,1,1,English;Haitian Creole,8,18,300,267,33317,Plantation,26.12566,-80.20356,Humana,in network,0
+P0275,Dr. Aguilar-Valdez,ob-gyn,38,14,1,1,English,7,16,300,144,33176,Miami,25.68661,-80.35061,Humana,in network,0
+P0276,Dr. Martinez-Young,ob-gyn,38,14,1,1,English;Spanish,7,16,700,470,33176,Miami,25.68638,-80.3502,Humana,in network,0
+P0277,Dr. Davis-Rivera,ob-gyn,38,14,0,1,English,7,17,300,270,33176,Miami,25.68638,-80.3502,Humana,not contracted,0
+P0278,Dr. Molina-Rocha,ob-gyn,8,20,0,0,English,8,17,500,394,33317,Plantation,26.10983,-80.2449,,excluded (OIG LEIE),1
+P0279,Dr. Moreno-Oliveira,ob-gyn,17,11,1,1,English;Romanian;Spanish,9,20,700,514,33029,Hollywood,25.99229,-80.3942,Sunshine,in network,0
+P0280,Dr. Cortes-Wright,ob-gyn,38,14,1,1,English;Hindi,9,17,500,322,33176,Miami,25.68638,-80.3502,Humana,in network,0
+P0281,Dr. Guerrero-Hernandez,ob-gyn,38,14,1,1,English,9,16,700,343,33176,Miami,25.68661,-80.35061,Humana,in network,0
+P0282,Dr. Miranda-Louis,ob-gyn,17,11,0,1,English;Chinese;Spanish,8,17,500,497,33029,Miramar,25.99229,-80.3942,Sunshine,not contracted,0
+P0283,Dr. Turner-Toussaint,ob-gyn,38,15,1,1,English;Spanish,8,16,700,382,33176,Miami,25.68208,-80.33633,Humana,in network,0
+P0284,Dr. Santos-White,ob-gyn,17,11,1,1,English,9,16,500,295,33029,Hollywood,25.99229,-80.3942,Sunshine,in network,0
+P0285,Dr. Salazar-Castro,ob-gyn,53,5,1,1,English;French;Haitian Creole;Spanish,7,17,300,173,33030,Homestead,25.46906,-80.48785,Humana,in network,0
+P0286,Dr. Wright-Lewis,ob-gyn,17,12,0,1,English;Spanish,9,17,700,664,33029,Miramar,25.99064,-80.37278,Humana,not contracted,0
+P0287,Dr. Miranda-Hughes,ob-gyn,17,11,1,1,English,9,16,700,609,33029,Hollywood,25.99229,-80.3942,Sunshine,in network,0
+P0288,Dr. Medina-Acosta,ob-gyn,38,14,1,1,English;Spanish,9,18,700,491,33176,Miami,25.68661,-80.35061,Humana,in network,0
+P0289,Dr. Medina-Fernandez,ob-gyn,38,14,1,1,English,7,17,300,292,33176,Miami,25.68661,-80.35061,Humana,in network,0
+P0290,Dr. Gonzalez-King,ob-gyn,8,23,1,1,English;French;Spanish,9,16,700,335,33317,Fort Lauderdale,26.12082,-80.20521,Sunshine,in network,0
+P0291,Dr. Alvarez-Valdez,ob-gyn,42,14,1,1,English;Spanish,8,19,500,470,33176,Miami,25.62936,-80.34918,Humana,in network,0
+P0292,Dr. Coleman-Phillips,ob-gyn,38,15,1,1,English;Spanish,8,17,700,338,33176,Miami,25.68208,-80.33633,Humana,in network,0
+P0293,Dr. Vega-Cortes,orthopedic surgery,18,16,0,1,English,7,20,700,465,33025,Hollywood,25.97858,-80.30883,Sunshine,not contracted,0
+P0294,Dr. Thomas-Mendoza,orthopedic surgery,17,12,1,1,English,8,20,300,143,33029,Miramar,25.98974,-80.37198,Humana,in network,0
+P0295,Dr. Jackson-Lewis,orthopedic surgery,38,16,1,1,English;Spanish,8,17,500,499,33156,Miami,25.68894,-80.32076,Humana,in network,0
+P0296,Dr. Martins-Baker,orthopedic surgery,38,14,0,1,English;Portuguese;Spanish,9,17,300,285,33176,Miami,25.68615,-80.35048,Sunshine,not contracted,0
+P0297,Dr. Hughes-Ruiz,orthopedic surgery,18,16,1,1,English;Spanish,8,19,300,231,33025,Hollywood,25.97858,-80.30883,Sunshine,in network,0
+P0298,Dr. Fuentes-Hill,orthopedic surgery,34,17,1,1,English;Spanish,7,17,500,284,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0299,Dr. Pierre-Brown,orthopedic surgery,34,17,1,1,English,9,16,500,301,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0300,Dr. Medina-Carvalho,orthopedic surgery,34,17,0,1,English;Spanish,7,18,500,348,33155,Miami,25.74154,-80.29507,Humana,not contracted,0
+P0301,Dr. Phillips-Romero,orthopedic surgery,18,16,1,1,English,9,17,700,439,33025,Miramar,25.97858,-80.30883,Sunshine,in network,0
+P0302,Dr. Bennett-Adams,orthopedic surgery,17,11,1,1,English,9,19,300,138,33029,Hollywood,25.99229,-80.3942,Humana;Sunshine,in network,0
+P0303,Dr. Rojas-Beaumont,orthopedic surgery,2,25,1,1,English;Spanish,7,18,300,243,33309,Fort Lauderdale,26.20182,-80.17222,Humana,in network,0
+P0304,Dr. Scott-Campbell,orthopedic surgery,18,16,1,1,English;Spanish,9,19,700,551,33025,Hollywood,25.97858,-80.30883,Humana;Sunshine,in network,0
+P0305,Dr. Gonzalez-Taylor,orthopedic surgery,34,17,1,1,English,9,18,300,284,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0306,Dr. Cruz-Gutierrez,orthopedic surgery,38,14,1,1,English;Spanish,8,18,300,213,33176,Miami,25.68638,-80.3502,Humana,in network,0
+P0307,Dr. Figueroa-Etienne,orthopedic surgery,42,14,1,1,English;Spanish,9,17,500,319,33176,Miami,25.62945,-80.34919,Humana,in network,0
+P0308,Dr. Pereira-Coleman,orthopedic surgery,7,23,1,1,English;Spanish,7,20,300,219,33317,Plantation,26.12706,-80.20359,Humana,in network,0
+P0309,Dr. Chavez-Oliveira,orthopedic surgery,38,15,0,1,English,8,20,300,167,33176,Miami,25.68516,-80.33599,Humana,not contracted,0
+P0310,Dr. Pereira-Adams,psychiatry,14,21,1,1,English;Spanish,8,19,300,238,33024,Hollywood,26.03188,-80.23607,Humana,in network,0
+P0311,Dr. Anderson-Rodriguez,psychiatry,14,21,0,1,English;Russian;Ukranian,8,18,500,436,33024,Hollywood,26.03188,-80.23607,Humana,not contracted,0
+P0312,Dr. Acosta-Rivera,psychiatry,38,12,0,1,English;Haitian Creole;Portuguese;Spanish,9,18,700,374,33176,Miami,25.68503,-80.3818,Humana,not contracted,0
+P0313,Dr. Medina-Perez,psychiatry,22,17,1,1,English;Spanish,9,17,700,437,33014,Miami Lakes,25.9112,-80.29586,Humana,in network,0
+P0314,Dr. Fuentes-Clark,psychiatry,52,6,1,1,English;Spanish,8,19,700,649,33030,Homestead,25.4794,-80.4684,Humana;Sunshine,in network,0
+P0315,Dr. Navarro-Mendoza,psychiatry,38,15,1,1,English;Spanish,8,16,700,509,33176,Miami,25.68445,-80.33894,Humana,in network,0
+P0316,Dr. Chavez-Lima,psychiatry,32,20,0,1,English;Spanish,8,17,500,371,33135,Miami,25.77208,-80.24534,Sunshine,not contracted,0
+P0317,Dr. Roberts-Coleman,psychiatry,38,15,1,1,English;Spanish,7,17,500,423,33176,Miami,25.68521,-80.33848,Humana,in network,0
+P0318,Dr. Ferreira-Soto,psychiatry,15,11,1,1,English;French;Haitian Creole;Spanish,8,18,700,537,33029,Pembroke Pines,26.01081,-80.39603,Humana,in network,0
+P0319,Dr. Moreno-Mendoza,psychiatry,9,23,1,1,English;French;Haitian Creole,7,18,300,146,33317,Plantation,26.10799,-80.20112,Humana,in network,0
+P0320,Dr. Williams-Dupont,psychiatry,16,20,1,1,English;Spanish,9,16,700,624,33025,Pembroke Pines,25.99741,-80.25402,Sunshine,in network,0
+P0321,Dr. Scott-Acosta,psychiatry,38,10,0,1,English;Italian;Polish;Spanish,9,16,700,670,33186,Miami,25.68274,-80.41673,Humana,not contracted,0
+P0322,Dr. Hall-Alvarez,psychiatry,35,16,1,1,English;French;Spanish,9,17,500,239,33155,Miami,25.73107,-80.31065,Humana,in network,0
+P0323,Dr. Desir-Morales,psychiatry,2,27,1,1,English,9,17,500,258,33309,Fort Lauderdale,26.20888,-80.14023,Humana,in network,0
+P0324,Dr. Ramirez-Clark,psychiatry,34,17,1,1,English;Spanish,8,16,700,585,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0325,Dr. Green-Sandoval,psychiatry,34,17,1,1,English;Spanish,8,18,700,547,33155,Miami,25.74155,-80.29506,Humana,in network,0
+P0326,Dr. Harris-Carter,psychiatry,38,13,1,1,English;Spanish,8,17,300,198,33176,Miami,25.68799,-80.36534,Humana,in network,0
+P0327,Dr. Pacheco-Etienne,psychiatry,52,6,1,1,English;French;Haitian Creole;Japanese;Spanish;Tagalog,8,17,700,522,33030,Homestead,25.4794,-80.4684,Humana;Sunshine,in network,0
+P0328,Dr. Navarro-Luna,psychiatry,39,16,1,1,English;American Sign Language;Spanish,7,17,500,418,33156,Miami,25.67417,-80.32237,Humana,in network,0
+P0329,Dr. Santos-Pierre,psychiatry,34,16,0,1,English;Spanish,9,17,300,218,33155,Miami,25.73779,-80.31119,Sunshine,not contracted,0
+P0330,Dr. Hill-Baptiste,psychiatry,14,20,1,1,English,8,19,300,158,33024,Hollywood,26.02636,-80.24463,Sunshine,in network,0
+P0331,Dr. Ramirez-Smith,psychiatry,16,11,1,1,English;French;Haitian Creole;Spanish,9,16,700,349,33029,Pembroke Pines,26.0078,-80.3952,Humana,in network,0
+P0332,Dr. Acosta-Laurent,psychiatry,25,17,1,1,English;Spanish,7,17,500,345,33012,Hialeah,25.86634,-80.30126,Humana,in network,0
+P0333,Dr. Pacheco-Figueroa,psychiatry,52,6,1,1,English;Spanish,8,18,300,287,33030,Homestead,25.4794,-80.4684,Sunshine,in network,0
+P0334,Dr. Perez-Cabrera,psychiatry,34,16,1,1,English;Spanish,8,16,500,378,33155,Miami,25.74643,-80.31777,Humana,in network,0
+P0335,Dr. Cortes-Evans,psychiatry,14,21,1,1,English;French;Spanish,9,19,500,323,33024,Hollywood,26.03182,-80.23425,Humana,in network,0
+P0336,Dr. Moise-Herrera,psychiatry,14,21,1,1,English;Armenian,8,20,300,284,33024,Hollywood,26.03188,-80.23607,Humana,in network,0
+P0337,Dr. Rocha-Molina,psychiatry,16,20,0,1,English;Spanish,7,18,500,331,33025,Pembroke Pines,25.99741,-80.25402,Sunshine,not contracted,0
+P0338,Dr. Cortes-Valdez,psychiatry,39,13,0,1,English,8,20,500,365,33176,Miami,25.67474,-80.36759,Sunshine,not contracted,0
+P0339,Dr. Dupont-Ramirez,psychiatry,34,17,1,1,English;Spanish,9,17,700,359,33155,Miami,25.74154,-80.29507,Humana,in network,0
+P0340,Dr. Roberts-Hill,psychiatry,26,16,1,1,English;Spanish,7,17,500,427,33012,Hialeah,25.85975,-80.32175,Humana,in network,0
+P0341,Dr. Coleman-King,psychiatry,38,10,1,1,English;Hebrew;Romanian;Spanish,8,16,300,250,33186,Miami,25.68536,-80.41395,Sunshine,in network,0
+P0342,Dr. Joseph-Torres,psychiatry,26,16,1,1,English;Spanish,7,16,500,443,33012,Hialeah,25.85939,-80.31504,Humana,in network,0
+P0343,Dr. Moise-Medina,psychiatry,22,17,0,1,English;Spanish,9,17,700,440,33014,Miami Lakes,25.91121,-80.29585,Humana,not contracted,0
+P0344,Dr. Morales-Jimenez,psychiatry,14,21,0,1,English;Spanish,7,17,300,206,33024,Hollywood,26.03182,-80.23425,Humana,not contracted,0
+P0345,Dr. Pacheco-Davis,psychiatry,38,13,1,1,English;French;Haitian Creole;Spanish,8,17,700,379,33176,Miami,25.68737,-80.36348,Humana,in network,0
+P0346,Dr. Rios-Evans,psychiatry,34,16,0,1,"English;Haitian Creole;Serbo-Croation, Cyril;Spanish",9,17,300,294,33155,Miami,25.74643,-80.31777,Humana,not contracted,0
+P0347,Dr. Carvalho-Acosta,psychiatry,2,27,1,1,English;Russian,9,18,500,248,33309,Fort Lauderdale,26.20888,-80.14023,Humana,in network,0
+P0348,Dr. White-Ruiz,psychiatry,22,17,1,1,English;Haitian Creole;Spanish,7,16,500,403,33014,Miami Lakes,25.9145,-80.30656,Humana,in network,0
+P0349,Dr. Green-Vargas,psychiatry,38,15,1,1,English;Spanish,7,17,700,586,33176,Miami,25.68794,-80.33355,Humana,in network,0
+P0350,Dr. Guerrero-Martins,psychiatry,2,27,1,1,English;Spanish,7,16,700,375,33309,Fort Lauderdale,26.20888,-80.14023,Humana,in network,0
+P0351,Dr. Costa-Turner,psychiatry,16,27,0,1,English;Hindi;Spanish;Urdu,8,18,700,455,33139,Miami Beach,26.0,-80.13694,Humana,not contracted,0
+P0352,Dr. Rodriguez-Rivera,psychiatry,31,27,0,0,English,9,17,700,331,33139,Miami Beach,25.78821,-80.13185,,excluded (OIG LEIE),1
+P0353,Dr. Ramirez-King,psychiatry,16,20,1,1,English,7,18,700,529,33025,Pembroke Pines,25.99741,-80.25402,Sunshine,in network,0
+P0354,Dr. Ramirez-Bennett,psychiatry,32,22,1,1,English;Portuguese;Spanish,7,16,300,299,33135,Miami,25.7655,-80.2256,Humana,in network,0
+P0355,Dr. Romero-Coleman,psychiatry,14,20,1,1,English;Italian;Spanish,8,17,500,343,33024,Hollywood,26.0285,-80.24874,Sunshine,in network,0
+P0356,Dr. Hill-Rocha,psychiatry,34,17,1,1,English,9,20,700,696,33155,Miami,25.74254,-80.29521,Sunshine,in network,0
+P0357,Dr. Almeida-Coleman,psychiatry,25,17,1,1,English;Spanish,8,16,300,155,33012,Hialeah,25.86634,-80.30126,Humana,in network,0
+P0358,Dr. Mitchell-Etienne,psychiatry,5,26,1,1,English;Russian;Ukranian,8,17,500,332,33309,Fort Lauderdale,26.16686,-80.15423,Humana,in network,0
+P0359,Dr. Ramirez-Jimenez,psychiatry,32,22,1,1,English;Spanish,9,16,500,473,33135,Miami,25.7723,-80.22527,Humana,in network,0
+P0360,Dr. Rocha-Espinoza,psychiatry,14,21,1,1,English;French;Portuguese;Spanish,9,16,700,652,33024,Hollywood,26.03188,-80.23607,Humana,in network,0
+P0361,Dr. Ferreira-Scott,psychiatry,38,10,1,1,English;Spanish,8,17,300,188,33186,Miami,25.68349,-80.41656,Sunshine,in network,0
+P0362,Dr. Baptiste-Hernandez,psychiatry,38,15,0,1,English;Spanish,8,16,300,246,33156,Miami,25.68206,-80.32348,Humana,not contracted,0
+P0363,Dr. Nelson-Walker,psychiatry,41,15,1,1,English;Spanish,8,17,300,281,33176,Miami,25.63337,-80.33845,Humana,in network,0
+P0364,Dr. Guerrero-Mitchell,psychiatry,21,17,1,1,English;American Sign Language;French;Spanish,7,20,500,435,33015,Hialeah,25.93119,-80.2994,Humana,in network,0

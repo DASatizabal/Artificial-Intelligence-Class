@@ -1,36 +1,36 @@
 specialty,method,members,nodes,backtracks,seconds,solved,lookaheads
-cardiology,Plain backtracking,41,200000,199965,0.626,False,
-cardiology,Backtracking + forward checking,41,200000,136029,0.793,False,
-cardiology,MRV + forward checking,41,41,0,0.001,True,
-cardiology,MRV + FC + LCV,41,41,0,0.001,True,
-cardiology,MRV + FC + look-ahead,41,41,0,0.056,True,40.0
-dermatology,Plain backtracking,29,73,44,0.0,True,
-dermatology,Backtracking + forward checking,29,45,11,0.0,True,
-dermatology,MRV + forward checking,29,29,0,0.0,True,
-dermatology,MRV + FC + LCV,29,29,0,0.0,True,
-dermatology,MRV + FC + look-ahead,29,29,0,0.024,True,28.0
-endocrinology,Plain backtracking,41,8177,8136,0.032,True,
-endocrinology,Backtracking + forward checking,41,1445,762,0.007,True,
-endocrinology,MRV + forward checking,41,41,0,0.001,True,
-endocrinology,MRV + FC + LCV,41,41,0,0.001,True,
-endocrinology,MRV + FC + look-ahead,41,41,0,0.056,True,40.0
-ob-gyn,Plain backtracking,44,44,0,0.0,True,
-ob-gyn,Backtracking + forward checking,44,44,0,0.0,True,
-ob-gyn,MRV + forward checking,44,44,0,0.001,True,
-ob-gyn,MRV + FC + LCV,44,44,0,0.001,True,
-ob-gyn,MRV + FC + look-ahead,44,44,0,0.059,True,43.0
-orthopedic surgery,Plain backtracking,44,8397,8353,0.036,True,
-orthopedic surgery,Backtracking + forward checking,44,6694,3915,0.032,True,
-orthopedic surgery,MRV + forward checking,44,44,0,0.001,True,
-orthopedic surgery,MRV + FC + LCV,44,44,0,0.001,True,
-orthopedic surgery,MRV + FC + look-ahead,44,44,0,0.052,True,43.0
-primary care,Plain backtracking,228,200000,199878,1.8,False,
-primary care,Backtracking + forward checking,228,200000,145126,1.86,False,
-primary care,MRV + forward checking,228,200000,160716,3.589,False,
-primary care,MRV + FC + LCV,228,200000,142307,3.578,False,
-primary care,MRV + FC + look-ahead,228,239,0,0.974,True,238.0
-psychiatry,Plain backtracking,38,135691,135653,0.347,True,
-psychiatry,Backtracking + forward checking,38,72791,55709,0.252,True,
-psychiatry,MRV + forward checking,38,107,48,0.001,True,
-psychiatry,MRV + FC + LCV,38,155,78,0.001,True,
-psychiatry,MRV + FC + look-ahead,38,41,0,0.023,True,40.0
+cardiology,Plain backtracking,39,200000,199965,0.482,False,
+cardiology,Backtracking + forward checking,39,200000,112237,0.717,False,
+cardiology,MRV + forward checking,39,200000,128295,1.236,False,
+cardiology,MRV + FC + LCV,39,200000,126420,1.224,False,
+cardiology,MRV + FC + look-ahead,39,43,0,0.076,True,42.0
+dermatology,Plain backtracking,32,32,0,0.0,True,
+dermatology,Backtracking + forward checking,32,32,0,0.0,True,
+dermatology,MRV + forward checking,32,32,0,0.0,True,
+dermatology,MRV + FC + LCV,32,32,0,0.0,True,
+dermatology,MRV + FC + look-ahead,32,32,0,0.015,True,31.0
+endocrinology,Plain backtracking,33,200000,199977,0.391,False,
+endocrinology,Backtracking + forward checking,33,73,21,0.0,True,
+endocrinology,MRV + forward checking,33,33,0,0.0,True,
+endocrinology,MRV + FC + LCV,33,33,0,0.001,True,
+endocrinology,MRV + FC + look-ahead,33,33,0,0.017,True,32.0
+ob-gyn,Plain backtracking,45,200000,199961,0.531,False,
+ob-gyn,Backtracking + forward checking,45,200000,110302,0.829,False,
+ob-gyn,MRV + forward checking,45,45,0,0.0,True,
+ob-gyn,MRV + FC + LCV,45,45,0,0.001,True,
+ob-gyn,MRV + FC + look-ahead,45,45,0,0.093,True,44.0
+orthopedic surgery,Plain backtracking,49,181,132,0.001,True,
+orthopedic surgery,Backtracking + forward checking,49,51,1,0.0,True,
+orthopedic surgery,MRV + forward checking,49,49,0,0.0,True,
+orthopedic surgery,MRV + FC + LCV,49,49,0,0.001,True,
+orthopedic surgery,MRV + FC + look-ahead,49,49,0,0.038,True,48.0
+primary care,Plain backtracking,289,200000,199933,1.644,False,
+primary care,Backtracking + forward checking,289,200000,103045,2.992,False,
+primary care,MRV + forward checking,289,200000,151056,14.303,False,
+primary care,MRV + FC + LCV,289,200000,142044,18.783,False,
+primary care,MRV + FC + look-ahead,289,320,0,5.446,True,319.0
+psychiatry,Plain backtracking,50,200000,199959,0.534,False,
+psychiatry,Backtracking + forward checking,50,200000,125225,0.921,False,
+psychiatry,MRV + forward checking,50,141834,91864,1.141,True,
+psychiatry,MRV + FC + LCV,50,50,0,0.001,True,
+psychiatry,MRV + FC + look-ahead,50,53,0,0.086,True,52.0

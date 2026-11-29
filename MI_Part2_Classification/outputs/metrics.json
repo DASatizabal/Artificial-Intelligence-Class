@@ -1,9 +1,9 @@
 {
-  "high_cost_cutoff_dollars": 3904.47,
+  "high_cost_cutoff_dollars": 3625.42,
   "train_rows": 13500,
   "test_rows": 3000,
   "train_positive_rate": 0.1,
-  "test_positive_rate": 0.1017,
+  "test_positive_rate": 0.0993,
   "cv": [
     {
       "model": "Majority baseline (always 'no')",
@@ -18,101 +18,101 @@
     },
     {
       "model": "Logistic regression",
-      "accuracy_mean": 0.9019,
-      "precision_mean": 0.5677,
-      "recall_mean": 0.0785,
-      "f1_mean": 0.1363,
-      "roc_auc_mean": 0.761,
-      "pr_auc_mean": 0.3096,
-      "recall_sd": 0.0299,
-      "roc_auc_sd": 0.015
+      "accuracy_mean": 0.904,
+      "precision_mean": 0.6554,
+      "recall_mean": 0.0786,
+      "f1_mean": 0.1373,
+      "roc_auc_mean": 0.7478,
+      "pr_auc_mean": 0.3139,
+      "recall_sd": 0.0453,
+      "roc_auc_sd": 0.0229
     },
     {
       "model": "Logistic regression, balanced",
-      "accuracy_mean": 0.7019,
-      "precision_mean": 0.1994,
-      "recall_mean": 0.6547,
-      "f1_mean": 0.3054,
-      "roc_auc_mean": 0.76,
-      "pr_auc_mean": 0.3087,
-      "recall_sd": 0.0496,
-      "roc_auc_sd": 0.0138
+      "accuracy_mean": 0.7027,
+      "precision_mean": 0.2006,
+      "recall_mean": 0.6598,
+      "f1_mean": 0.3075,
+      "roc_auc_mean": 0.7467,
+      "pr_auc_mean": 0.3134,
+      "recall_sd": 0.0646,
+      "roc_auc_sd": 0.023
     },
     {
       "model": "Decision tree, balanced",
-      "accuracy_mean": 0.6622,
-      "precision_mean": 0.1826,
-      "recall_mean": 0.6742,
-      "f1_mean": 0.2865,
-      "roc_auc_mean": 0.7214,
-      "pr_auc_mean": 0.2389,
-      "recall_sd": 0.0495,
-      "roc_auc_sd": 0.0211
+      "accuracy_mean": 0.6994,
+      "precision_mean": 0.1875,
+      "recall_mean": 0.596,
+      "f1_mean": 0.2841,
+      "roc_auc_mean": 0.7053,
+      "pr_auc_mean": 0.2396,
+      "recall_sd": 0.0804,
+      "roc_auc_sd": 0.0205
     }
   ],
   "test": [
     {
       "model": "Majority baseline (always 'no')",
-      "accuracy": 0.8983,
+      "accuracy": 0.9007,
       "precision": 0.0,
       "recall": 0.0,
       "f1": 0.0,
       "roc_auc": 0.5,
-      "pr_auc": 0.1017
+      "pr_auc": 0.0993
     },
     {
       "model": "Logistic regression",
-      "accuracy": 0.9027,
-      "precision": 0.7241,
-      "recall": 0.0689,
-      "f1": 0.1257,
-      "roc_auc": 0.7528,
-      "pr_auc": 0.3366
+      "accuracy": 0.9023,
+      "precision": 0.5676,
+      "recall": 0.0705,
+      "f1": 0.1254,
+      "roc_auc": 0.7627,
+      "pr_auc": 0.3204
     },
     {
       "model": "Logistic regression, balanced",
-      "accuracy": 0.7047,
-      "precision": 0.2063,
-      "recall": 0.6689,
-      "f1": 0.3153,
-      "roc_auc": 0.7523,
-      "pr_auc": 0.3372
+      "accuracy": 0.7107,
+      "precision": 0.2086,
+      "recall": 0.6846,
+      "f1": 0.3197,
+      "roc_auc": 0.7631,
+      "pr_auc": 0.3202
     },
     {
       "model": "Decision tree, balanced",
-      "accuracy": 0.6207,
-      "precision": 0.1728,
-      "recall": 0.7213,
-      "f1": 0.2788,
-      "roc_auc": 0.7124,
-      "pr_auc": 0.2562
+      "accuracy": 0.715,
+      "precision": 0.1956,
+      "recall": 0.6007,
+      "f1": 0.2951,
+      "roc_auc": 0.7267,
+      "pr_auc": 0.264
     }
   ],
   "lr_balanced_coefficients": {
-    "age": 0.628,
-    "plan_type_Unknown": -0.487,
-    "chronic_conditions": 0.361,
-    "cost_prior_12m": 0.324,
-    "plan_type_Marketplace": 0.299,
-    "saw_pcp_last_3m": -0.195,
-    "sex_F": -0.191,
-    "county_Broward": -0.154,
-    "admits_12m": -0.126,
-    "er_visits_6m": 0.115
+    "age": 0.508,
+    "chronic_conditions": 0.474,
+    "plan_type_Marketplace": 0.309,
+    "plan_type_Medicaid": -0.266,
+    "plan_type_Unknown": -0.125,
+    "er_visits_6m": 0.117,
+    "county_Broward": -0.104,
+    "sex_F": -0.103,
+    "cost_prior_12m": 0.102,
+    "saw_pcp_last_3m": -0.086
   },
   "tree_importances": {
-    "age": 0.578,
-    "cost_prior_12m": 0.244,
-    "chronic_conditions": 0.074,
-    "cost_prior_3m": 0.025,
-    "cost_month": 0.021,
-    "plan_type_Marketplace": 0.017,
-    "county_Miami-Dade": 0.011,
-    "miles_to_pcp": 0.01
+    "chronic_conditions": 0.465,
+    "age": 0.222,
+    "cost_prior_12m": 0.186,
+    "er_visits_6m": 0.03,
+    "cost_prior_3m": 0.027,
+    "miles_to_pcp": 0.026,
+    "plan_type_Marketplace": 0.023,
+    "plan_type_Medicaid": 0.02
   },
   "flags_for_ai_planner": {
     "members": 600,
     "flagged": 60,
-    "would_be_flagged_at_0.5": 195
+    "would_be_flagged_at_0.5": 188
   }
 }

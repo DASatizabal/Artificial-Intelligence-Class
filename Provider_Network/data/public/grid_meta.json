@@ -1,0 +1,17 @@
+{
+ "rows": 57,
+ "cols": 30,
+ "lat_north": 26.24,
+ "lat_south": 25.42,
+ "lon_west": -80.58,
+ "lon_east": -80.09822548313659,
+ "cell_deg_lat": 0.014492753623188406,
+ "cell_deg_lon": 0.016059150562113742,
+ "cell_miles": 1.0,
+ "water_cells": 306,
+ "sources": {
+  "zip_centers": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_zcta_national.zip",
+  "water": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Hydro/MapServer/1 (AREAWATER > 250,000 m2)",
+  "bridges": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation/MapServer/2 and /6 (primary and secondary roads)"
+ }
+}

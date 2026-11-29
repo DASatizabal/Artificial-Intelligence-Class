@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# real directory downloads (real names and NPIs): never committed
+Provider_Network/data/raw/

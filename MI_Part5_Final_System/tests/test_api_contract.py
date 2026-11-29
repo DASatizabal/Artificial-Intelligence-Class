@@ -50,7 +50,11 @@ def test_forecast(client):
 
 
 def test_policy_and_intent(client):
+    import pandas as pd
+    from conftest import ROOT
     g = client.get("/policy/gridworld").json()
-    assert len(g["rows"]) == 40 and all(len(r) == 30 for r in g["rows"]) and sum(r.count("G") for r in g["rows"]) == 1
-    j = client.post("/intent", json={"text": "is Dr. Rios in my network"}).json()
+    grid = pd.read_csv(ROOT / "data" / "base" / "kb" / "county_grid.csv", header=None)
+    assert len(g["rows"]) == grid.shape[0] and all(len(r) == grid.shape[1] for r in g["rows"])
+    assert sum(r.count("G") for r in g["rows"]) == 1
+    j = client.post("/intent", json={"text": "is Dr. Garcia in my network"}).json()
     assert j["intent"] in {"find_provider", "check_network", "change_pcp", "report_access_issue"}

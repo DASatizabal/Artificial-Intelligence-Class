@@ -1,6 +1,6 @@
 """Tabular Q-learning that learns to drive across the county grid to one doctor's office.
 
-Gridworld: the 40 x 30 county grid (1 cell = 1 mile). Blocked cells (water, preserves) can't be entered.
+Gridworld: the real 57 x 30 Broward and Miami-Dade grid (1 cell = 1 mile, Census TIGER). Water cells can't be entered.
   State   the cell the member is in
   Actions up, down, left, right
   Reward  -1 per mile driven, -5 for trying to drive into a blocked cell or off the map (stay put),

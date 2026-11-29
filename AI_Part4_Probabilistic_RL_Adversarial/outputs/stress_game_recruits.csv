@@ -1,9 +1,9 @@
 first_recruit,specialty,gain_if_nobody_leaves,expected_placed_pinecrest_40pct,worst_case_placed,expected_placed_uniform
-P0024,primary care,20,462.4,442,470.33
-P0021,primary care,16,462.4,442,470.33
-P0018,primary care,15,459.8,437,468.67
-P0033,primary care,13,457.8,435,466.67
-P0040,primary care,7,451.8,429,460.67
-P0112,psychiatry,7,451.8,429,460.67
-P0117,psychiatry,6,450.08,428,458.67
-P0063,dermatology,4,448.32,426,457.0
+P0004,primary care,11,384.6,520,534.17
+P0018,primary care,11,383.52,520,532.67
+P0044,primary care,11,383.64,520,532.83
+P0067,primary care,11,383.52,520,532.67
+P0079,primary care,11,384.6,520,534.17
+P0093,primary care,11,383.52,520,532.67
+P0001,primary care,9,383.16,511,532.17
+P0043,primary care,9,384.48,521,534.0

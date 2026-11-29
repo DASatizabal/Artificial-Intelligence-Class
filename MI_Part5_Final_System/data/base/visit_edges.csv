@@ -1,2164 +1,2164 @@
 member_id,provider_id,specialty,miles
-M0001,P0043,primary care,3.0
-M0001,P0115,psychiatry,10.0
-M0001,P0081,endocrinology,7.0
-M0001,P0078,endocrinology,6.0
-M0001,P0055,cardiology,4.0
-M0001,P0065,dermatology,1.0
-M0002,P0032,primary care,3.0
-M0002,P0080,endocrinology,6.0
-M0002,P0061,cardiology,1.0
-M0003,P0030,primary care,4.0
-M0003,P0058,cardiology,9.0
-M0003,P0072,dermatology,6.0
-M0003,P0054,cardiology,9.0
-M0003,P0056,cardiology,4.0
-M0003,P0075,endocrinology,2.0
-M0004,P0015,primary care,2.0
-M0004,P0075,endocrinology,4.0
-M0004,P0071,dermatology,2.0
-M0005,P0005,primary care,6.0
-M0005,P0062,dermatology,20.0
-M0005,P0055,cardiology,7.0
-M0005,P0081,endocrinology,2.0
-M0005,P0049,cardiology,12.0
-M0005,P0056,cardiology,14.0
-M0006,P0001,primary care,2.0
-M0006,P0088,ob-gyn,8.0
-M0006,P0053,cardiology,24.0
-M0007,P0006,primary care,2.0
-M0007,P0077,endocrinology,13.0
-M0007,P0074,endocrinology,28.0
-M0007,P0076,endocrinology,20.0
-M0008,P0017,primary care,0.0
-M0008,P0084,ob-gyn,11.0
-M0008,P0108,psychiatry,6.0
-M0009,P0010,primary care,0.0
-M0009,P0068,dermatology,7.0
-M0009,P0105,orthopedic surgery,5.0
-M0010,P0001,primary care,3.0
-M0010,P0067,dermatology,0.0
-M0010,P0109,psychiatry,12.0
-M0011,P0001,primary care,5.0
-M0011,P0067,dermatology,6.0
-M0011,P0049,cardiology,3.0
-M0011,P0080,endocrinology,15.0
-M0011,P0072,dermatology,17.0
-M0012,P0013,primary care,0.0
-M0012,P0115,psychiatry,14.0
-M0012,P0099,orthopedic surgery,12.0
-M0013,P0023,primary care,4.0
-M0013,P0096,orthopedic surgery,2.0
-M0013,P0088,ob-gyn,6.0
-M0014,P0009,primary care,3.0
-M0014,P0114,psychiatry,15.0
-M0014,P0075,endocrinology,12.0
-M0015,P0022,primary care,2.0
-M0015,P0103,orthopedic surgery,0.0
-M0015,P0100,orthopedic surgery,10.0
-M0016,P0006,primary care,4.0
-M0016,P0084,ob-gyn,13.0
-M0016,P0089,ob-gyn,27.0
-M0017,P0001,primary care,5.0
-M0017,P0078,endocrinology,4.0
-M0017,P0065,dermatology,11.0
-M0018,P0038,primary care,5.0
-M0018,P0075,endocrinology,10.0
-M0018,P0072,dermatology,14.0
-M0018,P0078,endocrinology,17.0
-M0019,P0010,primary care,4.0
-M0019,P0094,ob-gyn,7.0
-M0019,P0085,ob-gyn,7.0
-M0020,P0020,primary care,0.0
-M0020,P0055,cardiology,1.0
-M0020,P0065,dermatology,6.0
-M0021,P0010,primary care,2.0
-M0021,P0075,endocrinology,10.0
-M0021,P0058,cardiology,3.0
-M0021,P0077,endocrinology,6.0
-M0022,P0044,primary care,5.0
-M0022,P0049,cardiology,11.0
-M0022,P0109,psychiatry,10.0
-M0023,P0032,primary care,2.0
-M0023,P0073,dermatology,19.0
-M0023,P0113,psychiatry,11.0
-M0024,P0020,primary care,5.0
-M0024,P0106,orthopedic surgery,6.0
-M0024,P0055,cardiology,4.0
-M0024,P0049,cardiology,3.0
-M0024,P0073,dermatology,1.0
-M0025,P0008,primary care,2.0
-M0025,P0069,dermatology,6.0
-M0025,P0053,cardiology,5.0
-M0026,P0023,primary care,4.0
-M0026,P0106,orthopedic surgery,9.0
-M0026,P0067,dermatology,9.0
-M0027,P0020,primary care,1.0
-M0027,P0103,orthopedic surgery,3.0
-M0027,P0055,cardiology,2.0
-M0028,P0013,primary care,7.0
-M0028,P0059,cardiology,15.0
-M0028,P0104,orthopedic surgery,7.0
+M0001,P0005,primary care,2.0
+M0001,P0328,psychiatry,3.0
+M0001,P0257,endocrinology,14.0
+M0001,P0255,endocrinology,9.0
+M0001,P0230,cardiology,2.0
+M0001,P0247,dermatology,4.0
+M0002,P0002,primary care,3.0
+M0002,P0257,endocrinology,39.0
+M0002,P0229,cardiology,5.0
+M0003,P0039,primary care,2.0
+M0003,P0208,cardiology,12.0
+M0003,P0249,dermatology,17.0
+M0003,P0191,cardiology,3.0
+M0003,P0193,cardiology,2.0
+M0003,P0254,endocrinology,3.0
+M0004,P0134,primary care,1.0
+M0004,P0256,endocrinology,4.0
+M0004,P0241,dermatology,4.0
+M0005,P0081,primary care,1.0
+M0005,P0244,dermatology,7.0
+M0005,P0232,cardiology,2.0
+M0005,P0255,endocrinology,5.0
+M0005,P0218,cardiology,1.0
+M0005,P0222,cardiology,8.0
+M0006,P0020,primary care,2.0
+M0006,P0264,ob-gyn,7.0
+M0006,P0216,cardiology,3.0
+M0007,P0186,primary care,4.0
+M0007,P0253,endocrinology,36.0
+M0007,P0250,endocrinology,29.0
+M0007,P0256,endocrinology,30.0
+M0008,P0090,primary care,3.0
+M0008,P0271,ob-gyn,5.0
+M0008,P0318,psychiatry,3.0
+M0009,P0065,primary care,2.0
+M0009,P0241,dermatology,7.0
+M0009,P0304,orthopedic surgery,9.0
+M0010,P0040,primary care,1.0
+M0010,P0244,dermatology,1.0
+M0010,P0315,psychiatry,5.0
+M0011,P0005,primary care,2.0
+M0011,P0247,dermatology,4.0
+M0011,P0210,cardiology,2.0
+M0011,P0255,endocrinology,9.0
+M0011,P0249,dermatology,3.0
+M0012,P0009,primary care,1.0
+M0012,P0353,psychiatry,4.0
+M0012,P0298,orthopedic surgery,25.0
+M0013,P0082,primary care,2.0
+M0013,P0299,orthopedic surgery,4.0
+M0013,P0268,ob-gyn,11.0
+M0014,P0065,primary care,1.0
+M0014,P0320,psychiatry,0.0
+M0014,P0253,endocrinology,16.0
+M0015,P0011,primary care,2.0
+M0015,P0299,orthopedic surgery,6.0
+M0015,P0295,orthopedic surgery,1.0
+M0016,P0186,primary care,3.0
+M0016,P0266,ob-gyn,15.0
+M0016,P0274,ob-gyn,5.0
+M0017,P0034,primary care,2.0
+M0017,P0253,endocrinology,14.0
+M0017,P0244,dermatology,3.0
+M0018,P0142,primary care,2.0
+M0018,P0253,endocrinology,9.0
+M0018,P0248,dermatology,4.0
+M0018,P0256,endocrinology,21.0
+M0019,P0062,primary care,2.0
+M0019,P0284,ob-gyn,10.0
+M0019,P0272,ob-gyn,5.0
+M0020,P0035,primary care,2.0
+M0020,P0213,cardiology,2.0
+M0020,P0241,dermatology,21.0
+M0021,P0087,primary care,0.0
+M0021,P0253,endocrinology,18.0
+M0021,P0211,cardiology,0.0
+M0021,P0257,endocrinology,18.0
+M0022,P0135,primary care,1.0
+M0022,P0206,cardiology,7.0
+M0022,P0320,psychiatry,18.0
+M0023,P0002,primary care,1.0
+M0023,P0249,dermatology,24.0
+M0023,P0314,psychiatry,3.0
+M0024,P0037,primary care,0.0
+M0024,P0307,orthopedic surgery,0.0
+M0024,P0230,cardiology,0.0
+M0024,P0216,cardiology,0.0
+M0024,P0249,dermatology,5.0
+M0025,P0168,primary care,3.0
+M0025,P0237,dermatology,4.0
+M0025,P0224,cardiology,4.0
+M0026,P0012,primary care,2.0
+M0026,P0306,orthopedic surgery,12.0
+M0026,P0241,dermatology,12.0
+M0027,P0035,primary care,1.0
+M0027,P0298,orthopedic surgery,1.0
+M0027,P0220,cardiology,1.0
+M0028,P0168,primary care,3.0
+M0028,P0224,cardiology,4.0
+M0028,P0308,orthopedic surgery,6.0
 M0029,P0007,primary care,1.0
-M0029,P0052,cardiology,7.0
-M0029,P0047,cardiology,2.0
-M0030,P0001,primary care,3.0
-M0030,P0100,orthopedic surgery,5.0
-M0030,P0081,endocrinology,1.0
-M0031,P0041,primary care,8.0
-M0031,P0116,psychiatry,4.0
-M0031,P0058,cardiology,16.0
-M0032,P0004,primary care,3.0
-M0032,P0072,dermatology,2.0
-M0032,P0075,endocrinology,2.0
-M0033,P0015,primary care,4.0
-M0033,P0085,ob-gyn,11.0
-M0033,P0086,ob-gyn,8.0
-M0034,P0006,primary care,3.0
-M0034,P0058,cardiology,15.0
-M0034,P0104,orthopedic surgery,3.0
-M0034,P0085,ob-gyn,17.0
-M0034,P0053,cardiology,20.0
-M0034,P0077,endocrinology,16.0
-M0034,P0076,endocrinology,23.0
-M0035,P0015,primary care,3.0
-M0035,P0067,dermatology,14.0
-M0035,P0097,orthopedic surgery,3.0
-M0035,P0102,orthopedic surgery,4.0
-M0036,P0036,primary care,3.0
-M0036,P0055,cardiology,9.0
-M0036,P0114,psychiatry,3.0
-M0036,P0051,cardiology,11.0
-M0037,P0035,primary care,1.0
-M0037,P0052,cardiology,5.0
-M0037,P0068,dermatology,15.0
-M0038,P0001,primary care,5.0
-M0038,P0089,ob-gyn,7.0
-M0038,P0081,endocrinology,3.0
-M0039,P0015,primary care,6.0
-M0039,P0053,cardiology,14.0
-M0039,P0054,cardiology,17.0
-M0040,P0019,primary care,2.0
-M0040,P0056,cardiology,7.0
-M0040,P0062,dermatology,1.0
-M0041,P0020,primary care,3.0
-M0041,P0103,orthopedic surgery,3.0
-M0041,P0055,cardiology,2.0
-M0042,P0044,primary care,14.0
-M0042,P0106,orthopedic surgery,15.0
-M0042,P0051,cardiology,3.0
-M0042,P0065,dermatology,16.0
-M0042,P0072,dermatology,20.0
-M0043,P0012,primary care,2.0
-M0043,P0084,ob-gyn,8.0
-M0043,P0093,ob-gyn,4.0
-M0044,P0019,primary care,3.0
-M0044,P0075,endocrinology,8.0
-M0044,P0094,ob-gyn,7.0
+M0029,P0223,cardiology,3.0
+M0029,P0193,cardiology,8.0
+M0030,P0034,primary care,3.0
+M0030,P0295,orthopedic surgery,9.0
+M0030,P0257,endocrinology,19.0
+M0031,P0066,primary care,7.0
+M0031,P0319,psychiatry,9.0
+M0031,P0224,cardiology,7.0
+M0032,P0016,primary care,2.0
+M0032,P0249,dermatology,15.0
+M0032,P0254,endocrinology,1.0
+M0033,P0039,primary care,1.0
+M0033,P0260,ob-gyn,10.0
+M0033,P0265,ob-gyn,17.0
+M0034,P0186,primary care,7.0
+M0034,P0224,cardiology,13.0
+M0034,P0303,orthopedic surgery,4.0
+M0034,P0274,ob-gyn,11.0
+M0034,P0203,cardiology,21.0
+M0034,P0254,endocrinology,34.0
+M0034,P0257,endocrinology,39.0
+M0035,P0085,primary care,2.0
+M0035,P0238,dermatology,9.0
+M0035,P0294,orthopedic surgery,10.0
+M0035,P0302,orthopedic surgery,11.0
+M0036,P0184,primary care,3.0
+M0036,P0206,cardiology,6.0
+M0036,P0324,psychiatry,4.0
+M0036,P0195,cardiology,19.0
+M0037,P0065,primary care,1.0
+M0037,P0195,cardiology,2.0
+M0037,P0245,dermatology,5.0
+M0038,P0034,primary care,2.0
+M0038,P0280,ob-gyn,4.0
+M0038,P0257,endocrinology,14.0
+M0039,P0050,primary care,2.0
+M0039,P0191,cardiology,3.0
+M0039,P0201,cardiology,7.0
+M0040,P0134,primary care,1.0
+M0040,P0211,cardiology,6.0
+M0040,P0238,dermatology,4.0
+M0041,P0071,primary care,0.0
+M0041,P0307,orthopedic surgery,5.0
+M0041,P0230,cardiology,5.0
+M0042,P0101,primary care,3.0
+M0042,P0305,orthopedic surgery,6.0
+M0042,P0213,cardiology,6.0
+M0042,P0248,dermatology,8.0
+M0042,P0247,dermatology,11.0
+M0043,P0090,primary care,1.0
+M0043,P0271,ob-gyn,3.0
+M0043,P0279,ob-gyn,3.0
+M0044,P0058,primary care,1.0
+M0044,P0253,endocrinology,15.0
+M0044,P0284,ob-gyn,9.0
 M0045,P0009,primary care,4.0
-M0045,P0058,cardiology,4.0
-M0045,P0068,dermatology,8.0
-M0046,P0037,primary care,3.0
-M0046,P0085,ob-gyn,1.0
-M0046,P0058,cardiology,3.0
-M0046,P0074,endocrinology,13.0
-M0046,P0106,orthopedic surgery,17.0
-M0047,P0043,primary care,4.0
-M0047,P0119,psychiatry,10.0
-M0047,P0055,cardiology,9.0
-M0048,P0013,primary care,4.0
-M0048,P0107,orthopedic surgery,13.0
-M0048,P0099,orthopedic surgery,8.0
-M0049,P0013,primary care,2.0
-M0049,P0054,cardiology,2.0
-M0049,P0077,endocrinology,9.0
-M0050,P0015,primary care,3.0
-M0050,P0102,orthopedic surgery,6.0
-M0050,P0105,orthopedic surgery,2.0
-M0050,P0062,dermatology,3.0
-M0051,P0005,primary care,2.0
-M0051,P0080,endocrinology,6.0
-M0051,P0067,dermatology,7.0
-M0052,P0013,primary care,4.0
-M0052,P0054,cardiology,8.0
-M0052,P0058,cardiology,4.0
-M0052,P0053,cardiology,5.0
-M0052,P0116,psychiatry,14.0
-M0052,P0071,dermatology,9.0
-M0053,P0032,primary care,2.0
-M0053,P0090,ob-gyn,15.0
-M0053,P0120,psychiatry,12.0
-M0054,P0019,primary care,0.0
-M0054,P0047,cardiology,13.0
-M0054,P0085,ob-gyn,4.0
-M0054,P0094,ob-gyn,4.0
-M0055,P0015,primary care,5.0
-M0055,P0120,psychiatry,12.0
-M0055,P0097,orthopedic surgery,7.0
-M0055,P0059,cardiology,6.0
-M0055,P0111,psychiatry,16.0
-M0056,P0044,primary care,12.0
-M0056,P0096,orthopedic surgery,14.0
-M0056,P0106,orthopedic surgery,13.0
-M0057,P0019,primary care,3.0
-M0057,P0075,endocrinology,4.0
-M0057,P0051,cardiology,17.0
-M0057,P0096,orthopedic surgery,12.0
-M0058,P0030,primary care,4.0
-M0058,P0059,cardiology,7.0
-M0058,P0105,orthopedic surgery,9.0
-M0058,P0056,cardiology,4.0
-M0059,P0019,primary care,2.0
-M0059,P0098,orthopedic surgery,10.0
-M0059,P0054,cardiology,6.0
-M0060,P0019,primary care,2.0
-M0060,P0094,ob-gyn,6.0
-M0060,P0085,ob-gyn,6.0
-M0061,P0013,primary care,7.0
-M0061,P0075,endocrinology,16.0
-M0061,P0116,psychiatry,9.0
-M0061,P0076,endocrinology,13.0
-M0062,P0015,primary care,5.0
-M0062,P0056,cardiology,3.0
-M0062,P0059,cardiology,6.0
-M0062,P0115,psychiatry,12.0
-M0063,P0019,primary care,1.0
-M0063,P0075,endocrinology,6.0
-M0063,P0077,endocrinology,10.0
-M0063,P0076,endocrinology,17.0
-M0063,P0104,orthopedic surgery,17.0
-M0064,P0006,primary care,1.0
-M0064,P0066,dermatology,12.0
-M0064,P0077,endocrinology,14.0
-M0065,P0001,primary care,1.0
-M0065,P0067,dermatology,4.0
-M0065,P0048,cardiology,5.0
-M0065,P0079,endocrinology,9.0
-M0066,P0020,primary care,1.0
-M0066,P0081,endocrinology,5.0
-M0066,P0078,endocrinology,4.0
-M0067,P0009,primary care,4.0
-M0067,P0068,dermatology,4.0
-M0067,P0102,orthopedic surgery,14.0
-M0068,P0015,primary care,0.0
-M0068,P0102,orthopedic surgery,5.0
-M0068,P0097,orthopedic surgery,4.0
-M0068,P0077,endocrinology,14.0
-M0068,P0075,endocrinology,4.0
-M0069,P0019,primary care,3.0
-M0069,P0098,orthopedic surgery,7.0
-M0069,P0054,cardiology,7.0
-M0070,P0012,primary care,2.0
-M0070,P0047,cardiology,4.0
-M0070,P0097,orthopedic surgery,10.0
-M0070,P0107,orthopedic surgery,4.0
-M0071,P0001,primary care,2.0
-M0071,P0113,psychiatry,4.0
-M0071,P0115,psychiatry,23.0
-M0072,P0001,primary care,3.0
-M0072,P0079,endocrinology,11.0
-M0072,P0048,cardiology,7.0
-M0072,P0049,cardiology,7.0
-M0073,P0038,primary care,4.0
-M0073,P0062,dermatology,7.0
-M0073,P0068,dermatology,4.0
-M0073,P0059,cardiology,4.0
-M0073,P0096,orthopedic surgery,9.0
-M0073,P0071,dermatology,9.0
-M0073,P0066,dermatology,21.0
-M0074,P0001,primary care,4.0
-M0074,P0078,endocrinology,3.0
-M0074,P0067,dermatology,3.0
-M0075,P0036,primary care,2.0
-M0075,P0106,orthopedic surgery,0.0
-M0075,P0096,orthopedic surgery,3.0
-M0076,P0022,primary care,5.0
-M0076,P0073,dermatology,7.0
-M0076,P0055,cardiology,4.0
-M0077,P0005,primary care,5.0
-M0077,P0113,psychiatry,3.0
-M0077,P0089,ob-gyn,9.0
-M0077,P0119,psychiatry,7.0
-M0078,P0013,primary care,2.0
-M0078,P0058,cardiology,2.0
-M0078,P0054,cardiology,4.0
-M0078,P0052,cardiology,12.0
-M0078,P0053,cardiology,9.0
-M0079,P0004,primary care,0.0
-M0079,P0081,endocrinology,15.0
-M0079,P0075,endocrinology,3.0
-M0080,P0032,primary care,3.0
-M0080,P0079,endocrinology,4.0
-M0080,P0072,dermatology,20.0
-M0080,P0080,endocrinology,4.0
-M0080,P0078,endocrinology,11.0
-M0080,P0113,psychiatry,6.0
-M0080,P0109,psychiatry,15.0
-M0081,P0044,primary care,13.0
-M0081,P0096,orthopedic surgery,15.0
-M0081,P0051,cardiology,2.0
-M0081,P0086,ob-gyn,23.0
-M0081,P0099,orthopedic surgery,24.0
-M0081,P0118,psychiatry,3.0
-M0081,P0106,orthopedic surgery,14.0
-M0082,P0020,primary care,2.0
-M0082,P0048,cardiology,14.0
-M0082,P0055,cardiology,1.0
-M0082,P0081,endocrinology,4.0
-M0082,P0096,orthopedic surgery,8.0
-M0083,P0017,primary care,2.0
-M0083,P0108,psychiatry,4.0
-M0083,P0107,orthopedic surgery,9.0
-M0084,P0009,primary care,1.0
-M0084,P0077,endocrinology,10.0
-M0084,P0062,dermatology,6.0
-M0084,P0054,cardiology,1.0
-M0085,P0022,primary care,1.0
-M0085,P0106,orthopedic surgery,4.0
-M0085,P0103,orthopedic surgery,1.0
-M0086,P0032,primary care,5.0
-M0086,P0080,endocrinology,8.0
-M0086,P0113,psychiatry,6.0
-M0087,P0037,primary care,2.0
-M0087,P0053,cardiology,5.0
-M0087,P0074,endocrinology,12.0
-M0087,P0054,cardiology,6.0
-M0088,P0001,primary care,2.0
-M0088,P0090,ob-gyn,8.0
-M0088,P0113,psychiatry,0.0
-M0089,P0025,primary care,0.0
-M0089,P0053,cardiology,7.0
-M0089,P0108,psychiatry,0.0
-M0089,P0076,endocrinology,2.0
-M0090,P0001,primary care,3.0
-M0090,P0067,dermatology,4.0
-M0090,P0081,endocrinology,5.0
-M0091,P0032,primary care,2.0
-M0091,P0080,endocrinology,1.0
-M0091,P0100,orthopedic surgery,7.0
-M0092,P0006,primary care,3.0
-M0092,P0116,psychiatry,5.0
-M0092,P0094,ob-gyn,9.0
-M0093,P0008,primary care,5.0
-M0093,P0051,cardiology,23.0
-M0093,P0066,dermatology,6.0
-M0094,P0008,primary care,3.0
-M0094,P0097,orthopedic surgery,8.0
-M0094,P0077,endocrinology,2.0
-M0095,P0022,primary care,2.0
-M0095,P0055,cardiology,1.0
-M0095,P0049,cardiology,8.0
-M0096,P0038,primary care,8.0
-M0096,P0051,cardiology,2.0
-M0096,P0058,cardiology,16.0
-M0097,P0010,primary care,0.0
-M0097,P0062,dermatology,4.0
-M0097,P0066,dermatology,12.0
-M0098,P0010,primary care,2.0
-M0098,P0056,cardiology,12.0
-M0098,P0085,ob-gyn,1.0
-M0099,P0023,primary care,1.0
-M0099,P0096,orthopedic surgery,3.0
-M0099,P0114,psychiatry,6.0
-M0100,P0041,primary care,2.0
-M0100,P0068,dermatology,14.0
-M0100,P0116,psychiatry,4.0
-M0100,P0051,cardiology,16.0
-M0100,P0062,dermatology,17.0
-M0101,P0042,primary care,3.0
-M0101,P0047,cardiology,9.0
-M0101,P0066,dermatology,3.0
-M0102,P0004,primary care,1.0
-M0102,P0075,endocrinology,4.0
-M0102,P0074,endocrinology,23.0
-M0103,P0028,primary care,2.0
-M0103,P0076,endocrinology,1.0
-M0103,P0053,cardiology,6.0
-M0104,P0009,primary care,0.0
-M0104,P0077,endocrinology,9.0
-M0104,P0114,psychiatry,14.0
-M0104,P0071,dermatology,7.0
-M0105,P0019,primary care,4.0
-M0105,P0054,cardiology,4.0
-M0105,P0062,dermatology,5.0
-M0106,P0004,primary care,2.0
-M0106,P0059,cardiology,2.0
-M0106,P0056,cardiology,3.0
-M0107,P0015,primary care,3.0
-M0107,P0108,psychiatry,12.0
-M0107,P0086,ob-gyn,1.0
-M0108,P0015,primary care,2.0
-M0108,P0062,dermatology,6.0
-M0108,P0108,psychiatry,15.0
-M0109,P0023,primary care,3.0
-M0109,P0102,orthopedic surgery,16.0
-M0109,P0096,orthopedic surgery,1.0
-M0109,P0075,endocrinology,9.0
-M0110,P0004,primary care,4.0
-M0110,P0072,dermatology,1.0
-M0110,P0096,orthopedic surgery,7.0
-M0111,P0004,primary care,4.0
-M0111,P0103,orthopedic surgery,13.0
-M0111,P0056,cardiology,1.0
-M0112,P0004,primary care,0.0
-M0112,P0089,ob-gyn,9.0
-M0112,P0106,orthopedic surgery,6.0
-M0113,P0030,primary care,4.0
-M0113,P0072,dermatology,8.0
-M0113,P0053,cardiology,8.0
-M0114,P0012,primary care,2.0
-M0114,P0107,orthopedic surgery,4.0
-M0114,P0066,dermatology,8.0
-M0115,P0020,primary care,4.0
-M0115,P0073,dermatology,6.0
-M0115,P0071,dermatology,18.0
-M0116,P0042,primary care,4.0
-M0116,P0077,endocrinology,2.0
-M0116,P0111,psychiatry,9.0
-M0117,P0032,primary care,2.0
-M0117,P0103,orthopedic surgery,15.0
-M0117,P0080,endocrinology,3.0
-M0117,P0061,cardiology,2.0
-M0118,P0022,primary care,0.0
-M0118,P0065,dermatology,4.0
-M0118,P0090,ob-gyn,2.0
-M0119,P0037,primary care,3.0
-M0119,P0076,endocrinology,11.0
-M0119,P0074,endocrinology,11.0
-M0119,P0066,dermatology,8.0
-M0119,P0077,endocrinology,6.0
-M0119,P0097,orthopedic surgery,4.0
-M0120,P0032,primary care,3.0
-M0120,P0119,psychiatry,20.0
-M0120,P0073,dermatology,20.0
-M0120,P0061,cardiology,5.0
-M0121,P0037,primary care,1.0
-M0121,P0075,endocrinology,10.0
-M0121,P0062,dermatology,6.0
-M0122,P0019,primary care,2.0
-M0122,P0059,cardiology,4.0
-M0122,P0058,cardiology,6.0
-M0122,P0106,orthopedic surgery,10.0
-M0122,P0097,orthopedic surgery,7.0
-M0122,P0098,orthopedic surgery,8.0
-M0123,P0032,primary care,4.0
-M0123,P0090,ob-gyn,13.0
-M0123,P0067,dermatology,8.0
-M0124,P0015,primary care,1.0
-M0124,P0062,dermatology,3.0
-M0124,P0072,dermatology,5.0
-M0125,P0001,primary care,2.0
-M0125,P0072,dermatology,16.0
-M0125,P0067,dermatology,5.0
-M0125,P0103,orthopedic surgery,10.0
-M0126,P0008,primary care,4.0
-M0126,P0108,psychiatry,10.0
-M0126,P0058,cardiology,8.0
-M0127,P0001,primary care,4.0
-M0127,P0071,dermatology,18.0
-M0127,P0056,cardiology,12.0
-M0128,P0032,primary care,4.0
-M0128,P0073,dermatology,13.0
-M0128,P0067,dermatology,8.0
-M0128,P0061,cardiology,4.0
-M0129,P0030,primary care,5.0
-M0129,P0086,ob-gyn,7.0
-M0129,P0084,ob-gyn,13.0
-M0130,P0043,primary care,5.0
-M0130,P0055,cardiology,10.0
-M0130,P0119,psychiatry,11.0
-M0131,P0006,primary care,5.0
-M0131,P0058,cardiology,7.0
-M0131,P0053,cardiology,12.0
-M0131,P0054,cardiology,9.0
-M0132,P0006,primary care,6.0
-M0132,P0058,cardiology,6.0
-M0132,P0116,psychiatry,8.0
-M0132,P0099,orthopedic surgery,6.0
-M0133,P0029,primary care,6.0
-M0133,P0061,cardiology,4.0
-M0133,P0100,orthopedic surgery,7.0
-M0133,P0078,endocrinology,14.0
-M0134,P0036,primary care,6.0
-M0134,P0048,cardiology,13.0
-M0134,P0115,psychiatry,14.0
-M0134,P0065,dermatology,11.0
-M0135,P0037,primary care,1.0
-M0135,P0107,orthopedic surgery,8.0
-M0135,P0066,dermatology,10.0
-M0136,P0005,primary care,8.0
-M0136,P0089,ob-gyn,22.0
-M0136,P0090,ob-gyn,20.0
-M0137,P0023,primary care,3.0
-M0137,P0096,orthopedic surgery,3.0
-M0137,P0114,psychiatry,6.0
-M0138,P0002,primary care,3.0
-M0138,P0054,cardiology,15.0
-M0138,P0115,psychiatry,15.0
-M0138,P0072,dermatology,6.0
-M0138,P0102,orthopedic surgery,3.0
-M0138,P0067,dermatology,17.0
-M0139,P0037,primary care,0.0
-M0139,P0071,dermatology,5.0
-M0139,P0058,cardiology,4.0
-M0139,P0054,cardiology,4.0
-M0140,P0001,primary care,4.0
-M0140,P0048,cardiology,2.0
-M0140,P0061,cardiology,3.0
-M0141,P0006,primary care,1.0
-M0141,P0099,orthopedic surgery,1.0
-M0141,P0053,cardiology,16.0
-M0142,P0020,primary care,0.0
-M0142,P0114,psychiatry,5.0
-M0142,P0119,psychiatry,2.0
-M0143,P0008,primary care,3.0
-M0143,P0093,ob-gyn,6.0
-M0143,P0062,dermatology,12.0
-M0143,P0108,psychiatry,7.0
-M0143,P0077,endocrinology,2.0
-M0144,P0038,primary care,9.0
-M0144,P0115,psychiatry,7.0
-M0144,P0105,orthopedic surgery,17.0
-M0145,P0038,primary care,5.0
-M0145,P0088,ob-gyn,12.0
-M0145,P0094,ob-gyn,17.0
-M0146,P0012,primary care,1.0
-M0146,P0108,psychiatry,0.0
-M0146,P0111,psychiatry,2.0
-M0147,P0005,primary care,6.0
-M0147,P0067,dermatology,5.0
-M0147,P0048,cardiology,4.0
-M0148,P0001,primary care,5.0
-M0148,P0100,orthopedic surgery,7.0
-M0148,P0106,orthopedic surgery,8.0
-M0148,P0056,cardiology,11.0
-M0148,P0048,cardiology,11.0
+M0045,P0217,cardiology,6.0
+M0045,P0241,dermatology,11.0
+M0046,P0059,primary care,3.0
+M0046,P0266,ob-gyn,3.0
+M0046,P0211,cardiology,3.0
+M0046,P0250,endocrinology,10.0
+M0046,P0304,orthopedic surgery,7.0
+M0047,P0078,primary care,6.0
+M0047,P0359,psychiatry,6.0
+M0047,P0228,cardiology,9.0
+M0048,P0003,primary care,4.0
+M0048,P0308,orthopedic surgery,5.0
+M0048,P0297,orthopedic surgery,13.0
+M0049,P0059,primary care,3.0
+M0049,P0199,cardiology,3.0
+M0049,P0256,endocrinology,9.0
+M0050,P0169,primary care,3.0
+M0050,P0301,orthopedic surgery,6.0
+M0050,P0304,orthopedic surgery,6.0
+M0050,P0238,dermatology,8.0
+M0051,P0020,primary care,1.0
+M0051,P0256,endocrinology,24.0
+M0051,P0244,dermatology,1.0
+M0052,P0009,primary care,4.0
+M0052,P0208,cardiology,5.0
+M0052,P0217,cardiology,2.0
+M0052,P0203,cardiology,5.0
+M0052,P0360,psychiatry,6.0
+M0052,P0245,dermatology,8.0
+M0053,P0020,primary care,3.0
+M0053,P0288,ob-gyn,10.0
+M0053,P0363,psychiatry,8.0
+M0054,P0065,primary care,2.0
+M0054,P0193,cardiology,11.0
+M0054,P0266,ob-gyn,3.0
+M0054,P0273,ob-gyn,3.0
+M0055,P0012,primary care,1.0
+M0055,P0357,psychiatry,3.0
+M0055,P0298,orthopedic surgery,8.0
+M0055,P0218,cardiology,12.0
+M0055,P0328,psychiatry,12.0
+M0056,P0008,primary care,0.0
+M0056,P0295,orthopedic surgery,18.0
+M0056,P0306,orthopedic surgery,20.0
+M0057,P0169,primary care,4.0
+M0057,P0256,endocrinology,7.0
+M0057,P0192,cardiology,7.0
+M0057,P0294,orthopedic surgery,12.0
+M0058,P0012,primary care,2.0
+M0058,P0216,cardiology,16.0
+M0058,P0306,orthopedic surgery,12.0
+M0058,P0213,cardiology,9.0
+M0059,P0058,primary care,0.0
+M0059,P0297,orthopedic surgery,4.0
+M0059,P0195,cardiology,4.0
+M0060,P0058,primary care,1.0
+M0060,P0273,ob-gyn,3.0
+M0060,P0260,ob-gyn,4.0
+M0061,P0168,primary care,3.0
+M0061,P0250,endocrinology,15.0
+M0061,P0335,psychiatry,9.0
+M0061,P0254,endocrinology,17.0
+M0062,P0050,primary care,2.0
+M0062,P0191,cardiology,3.0
+M0062,P0222,cardiology,18.0
+M0062,P0342,psychiatry,2.0
+M0063,P0058,primary care,1.0
+M0063,P0250,endocrinology,6.0
+M0063,P0256,endocrinology,7.0
+M0063,P0255,endocrinology,18.0
+M0063,P0301,orthopedic surgery,3.0
+M0064,P0186,primary care,5.0
+M0064,P0237,dermatology,11.0
+M0064,P0254,endocrinology,32.0
+M0065,P0020,primary care,2.0
+M0065,P0244,dermatology,2.0
+M0065,P0197,cardiology,3.0
+M0065,P0255,endocrinology,12.0
+M0066,P0006,primary care,1.0
+M0066,P0255,endocrinology,6.0
+M0066,P0257,endocrinology,11.0
+M0067,P0065,primary care,3.0
+M0067,P0241,dermatology,6.0
+M0067,P0301,orthopedic surgery,8.0
+M0068,P0169,primary care,1.0
+M0068,P0304,orthopedic surgery,4.0
+M0068,P0297,orthopedic surgery,4.0
+M0068,P0256,endocrinology,4.0
+M0068,P0254,endocrinology,5.0
+M0069,P0029,primary care,2.0
+M0069,P0297,orthopedic surgery,4.0
+M0069,P0192,cardiology,2.0
+M0070,P0015,primary care,1.0
+M0070,P0212,cardiology,8.0
+M0070,P0294,orthopedic surgery,3.0
+M0070,P0302,orthopedic surgery,4.0
+M0071,P0020,primary care,1.0
+M0071,P0361,psychiatry,4.0
+M0071,P0331,psychiatry,25.0
+M0072,P0005,primary care,3.0
+M0072,P0255,endocrinology,14.0
+M0072,P0207,cardiology,3.0
+M0072,P0210,cardiology,3.0
+M0073,P0135,primary care,3.0
+M0073,P0241,dermatology,18.0
+M0073,P0245,dermatology,17.0
+M0073,P0232,cardiology,16.0
+M0073,P0295,orthopedic surgery,14.0
+M0073,P0247,dermatology,14.0
+M0073,P0248,dermatology,9.0
+M0074,P0034,primary care,1.0
+M0074,P0253,endocrinology,17.0
+M0074,P0244,dermatology,2.0
+M0075,P0071,primary care,3.0
+M0075,P0306,orthopedic surgery,4.0
+M0075,P0307,orthopedic surgery,8.0
+M0076,P0006,primary care,1.0
+M0076,P0249,dermatology,4.0
+M0076,P0213,cardiology,6.0
+M0077,P0028,primary care,2.0
+M0077,P0341,psychiatry,2.0
+M0077,P0280,ob-gyn,4.0
+M0077,P0349,psychiatry,5.0
+M0078,P0009,primary care,3.0
+M0078,P0217,cardiology,5.0
+M0078,P0203,cardiology,4.0
+M0078,P0199,cardiology,4.0
+M0078,P0211,cardiology,4.0
+M0079,P0012,primary care,3.0
+M0079,P0258,endocrinology,12.0
+M0079,P0254,endocrinology,6.0
+M0080,P0020,primary care,2.0
+M0080,P0255,endocrinology,16.0
+M0080,P0244,dermatology,4.0
+M0080,P0257,endocrinology,21.0
+M0080,P0253,endocrinology,21.0
+M0080,P0326,psychiatry,8.0
+M0080,P0315,psychiatry,10.0
+M0081,P0101,primary care,2.0
+M0081,P0295,orthopedic surgery,14.0
+M0081,P0209,cardiology,10.0
+M0081,P0262,ob-gyn,20.0
+M0081,P0298,orthopedic surgery,9.0
+M0081,P0359,psychiatry,2.0
+M0081,P0305,orthopedic surgery,9.0
+M0082,P0081,primary care,2.0
+M0082,P0191,cardiology,14.0
+M0082,P0218,cardiology,2.0
+M0082,P0255,endocrinology,6.0
+M0082,P0295,orthopedic surgery,1.0
+M0083,P0038,primary care,2.0
+M0083,P0318,psychiatry,3.0
+M0083,P0302,orthopedic surgery,3.0
+M0084,P0007,primary care,0.0
+M0084,P0258,endocrinology,2.0
+M0084,P0238,dermatology,5.0
+M0084,P0192,cardiology,7.0
+M0085,P0011,primary care,4.0
+M0085,P0307,orthopedic surgery,7.0
+M0085,P0295,orthopedic surgery,3.0
+M0086,P0002,primary care,1.0
+M0086,P0255,endocrinology,32.0
+M0086,P0327,psychiatry,3.0
+M0087,P0059,primary care,1.0
+M0087,P0199,cardiology,1.0
+M0087,P0250,endocrinology,10.0
+M0087,P0208,cardiology,1.0
+M0088,P0020,primary care,0.0
+M0088,P0288,ob-gyn,7.0
+M0088,P0345,psychiatry,6.0
+M0089,P0070,primary care,0.0
+M0089,P0225,cardiology,0.0
+M0089,P0331,psychiatry,2.0
+M0089,P0258,endocrinology,0.0
+M0090,P0005,primary care,2.0
+M0090,P0244,dermatology,5.0
+M0090,P0257,endocrinology,18.0
+M0091,P0002,primary care,5.0
+M0091,P0256,endocrinology,41.0
+M0091,P0306,orthopedic surgery,23.0
+M0092,P0186,primary care,4.0
+M0092,P0358,psychiatry,1.0
+M0092,P0290,ob-gyn,7.0
+M0093,P0059,primary care,6.0
+M0093,P0195,cardiology,6.0
+M0093,P0245,dermatology,7.0
+M0094,P0059,primary care,3.0
+M0094,P0294,orthopedic surgery,14.0
+M0094,P0258,endocrinology,14.0
+M0095,P0006,primary care,0.0
+M0095,P0210,cardiology,4.0
+M0095,P0216,cardiology,4.0
+M0096,P0142,primary care,5.0
+M0096,P0191,cardiology,11.0
+M0096,P0220,cardiology,13.0
+M0097,P0065,primary care,3.0
+M0097,P0237,dermatology,10.0
+M0097,P0238,dermatology,8.0
+M0098,P0087,primary care,0.0
+M0098,P0208,cardiology,0.0
+M0098,P0266,ob-gyn,0.0
+M0099,P0035,primary care,0.0
+M0099,P0298,orthopedic surgery,0.0
+M0099,P0325,psychiatry,0.0
+M0100,P0066,primary care,6.0
+M0100,P0237,dermatology,8.0
+M0100,P0319,psychiatry,8.0
+M0100,P0199,cardiology,16.0
+M0100,P0238,dermatology,22.0
+M0101,P0014,primary care,3.0
+M0101,P0195,cardiology,4.0
+M0101,P0237,dermatology,4.0
+M0102,P0184,primary care,3.0
+M0102,P0257,endocrinology,3.0
+M0102,P0250,endocrinology,20.0
+M0103,P0046,primary care,1.0
+M0103,P0258,endocrinology,3.0
+M0103,P0224,cardiology,16.0
+M0104,P0065,primary care,3.0
+M0104,P0258,endocrinology,7.0
+M0104,P0330,psychiatry,4.0
+M0104,P0246,dermatology,2.0
+M0105,P0058,primary care,3.0
+M0105,P0203,cardiology,5.0
+M0105,P0238,dermatology,7.0
+M0106,P0142,primary care,4.0
+M0106,P0220,cardiology,12.0
+M0106,P0216,cardiology,23.0
+M0107,P0029,primary care,3.0
+M0107,P0320,psychiatry,5.0
+M0107,P0260,ob-gyn,6.0
+M0108,P0075,primary care,3.0
+M0108,P0237,dermatology,24.0
+M0108,P0313,psychiatry,5.0
+M0109,P0036,primary care,1.0
+M0109,P0299,orthopedic surgery,1.0
+M0109,P0298,orthopedic surgery,1.0
+M0109,P0253,endocrinology,4.0
+M0110,P0016,primary care,1.0
+M0110,P0247,dermatology,13.0
+M0110,P0294,orthopedic surgery,14.0
+M0111,P0016,primary care,3.0
+M0111,P0301,orthopedic surgery,11.0
+M0111,P0199,cardiology,15.0
+M0112,P0012,primary care,2.0
+M0112,P0280,ob-gyn,12.0
+M0112,P0304,orthopedic surgery,10.0
+M0113,P0169,primary care,1.0
+M0113,P0246,dermatology,4.0
+M0113,P0193,cardiology,2.0
+M0114,P0183,primary care,3.0
+M0114,P0302,orthopedic surgery,8.0
+M0114,P0238,dermatology,2.0
+M0115,P0081,primary care,1.0
+M0115,P0249,dermatology,3.0
+M0115,P0247,dermatology,2.0
+M0116,P0009,primary care,5.0
+M0116,P0258,endocrinology,11.0
+M0116,P0330,psychiatry,6.0
+M0117,P0002,primary care,3.0
+M0117,P0307,orthopedic surgery,17.0
+M0117,P0257,endocrinology,33.0
+M0117,P0231,cardiology,3.0
+M0118,P0011,primary care,5.0
+M0118,P0244,dermatology,11.0
+M0118,P0292,ob-gyn,5.0
+M0119,P0134,primary care,1.0
+M0119,P0256,endocrinology,4.0
+M0119,P0250,endocrinology,7.0
+M0119,P0241,dermatology,4.0
+M0119,P0254,endocrinology,7.0
+M0119,P0297,orthopedic surgery,2.0
+M0120,P0002,primary care,1.0
+M0120,P0333,psychiatry,1.0
+M0120,P0249,dermatology,24.0
+M0120,P0219,cardiology,1.0
+M0121,P0059,primary care,0.0
+M0121,P0253,endocrinology,18.0
+M0121,P0237,dermatology,8.0
+M0122,P0007,primary care,2.0
+M0122,P0230,cardiology,23.0
+M0122,P0228,cardiology,18.0
+M0122,P0304,orthopedic surgery,5.0
+M0122,P0294,orthopedic surgery,4.0
+M0122,P0297,orthopedic surgery,5.0
+M0123,P0020,primary care,3.0
+M0123,P0291,ob-gyn,4.0
+M0123,P0244,dermatology,3.0
+M0124,P0083,primary care,0.0
+M0124,P0238,dermatology,6.0
+M0124,P0246,dermatology,6.0
+M0125,P0005,primary care,2.0
+M0125,P0249,dermatology,3.0
+M0125,P0244,dermatology,7.0
+M0125,P0307,orthopedic surgery,2.0
+M0126,P0014,primary care,1.0
+M0126,P0319,psychiatry,2.0
+M0126,P0224,cardiology,2.0
+M0127,P0031,primary care,2.0
+M0127,P0249,dermatology,4.0
+M0127,P0230,cardiology,5.0
+M0128,P0022,primary care,2.0
+M0128,P0249,dermatology,8.0
+M0128,P0244,dermatology,2.0
+M0128,P0222,cardiology,1.0
+M0129,P0016,primary care,3.0
+M0129,P0273,ob-gyn,11.0
+M0129,P0271,ob-gyn,17.0
+M0130,P0184,primary care,0.0
+M0130,P0213,cardiology,5.0
+M0130,P0359,psychiatry,2.0
+M0131,P0186,primary care,1.0
+M0131,P0224,cardiology,5.0
+M0131,P0203,cardiology,13.0
+M0131,P0211,cardiology,13.0
+M0132,P0066,primary care,3.0
+M0132,P0224,cardiology,5.0
+M0132,P0323,psychiatry,6.0
+M0132,P0303,orthopedic surgery,4.0
+M0133,P0076,primary care,3.0
+M0133,P0229,cardiology,3.0
+M0133,P0307,orthopedic surgery,21.0
+M0133,P0253,endocrinology,37.0
+M0134,P0011,primary care,3.0
+M0134,P0201,cardiology,3.0
+M0134,P0326,psychiatry,5.0
+M0134,P0247,dermatology,4.0
+M0135,P0059,primary care,0.0
+M0135,P0308,orthopedic surgery,10.0
+M0135,P0238,dermatology,6.0
+M0136,P0076,primary care,7.0
+M0136,P0285,ob-gyn,5.0
+M0136,P0291,ob-gyn,25.0
+M0137,P0117,primary care,1.0
+M0137,P0295,orthopedic surgery,3.0
+M0137,P0325,psychiatry,2.0
+M0138,P0063,primary care,0.0
+M0138,P0193,cardiology,0.0
+M0138,P0364,psychiatry,2.0
+M0138,P0245,dermatology,5.0
+M0138,P0304,orthopedic surgery,4.0
+M0138,P0241,dermatology,6.0
+M0139,P0183,primary care,0.0
+M0139,P0245,dermatology,0.0
+M0139,P0214,cardiology,4.0
+M0139,P0217,cardiology,6.0
+M0140,P0020,primary care,1.0
+M0140,P0222,cardiology,2.0
+M0140,P0216,cardiology,4.0
+M0141,P0186,primary care,4.0
+M0141,P0303,orthopedic surgery,1.0
+M0141,P0199,cardiology,18.0
+M0142,P0011,primary care,1.0
+M0142,P0317,psychiatry,1.0
+M0142,P0334,psychiatry,4.0
+M0143,P0087,primary care,1.0
+M0143,P0273,ob-gyn,1.0
+M0143,P0237,dermatology,9.0
+M0143,P0335,psychiatry,2.0
+M0143,P0258,endocrinology,10.0
+M0144,P0010,primary care,0.0
+M0144,P0339,psychiatry,13.0
+M0144,P0299,orthopedic surgery,13.0
+M0145,P0142,primary care,2.0
+M0145,P0266,ob-gyn,21.0
+M0145,P0291,ob-gyn,25.0
+M0146,P0046,primary care,3.0
+M0146,P0353,psychiatry,6.0
+M0146,P0349,psychiatry,23.0
+M0147,P0022,primary care,2.0
+M0147,P0244,dermatology,4.0
+M0147,P0198,cardiology,3.0
+M0148,P0031,primary care,1.0
+M0148,P0306,orthopedic surgery,2.0
+M0148,P0307,orthopedic surgery,6.0
+M0148,P0230,cardiology,6.0
+M0148,P0201,cardiology,9.0
 M0149,P0009,primary care,4.0
-M0149,P0073,dermatology,25.0
-M0149,P0085,ob-gyn,6.0
-M0150,P0030,primary care,1.0
-M0150,P0072,dermatology,3.0
-M0150,P0081,endocrinology,13.0
-M0151,P0035,primary care,3.0
-M0151,P0107,orthopedic surgery,4.0
-M0151,P0071,dermatology,10.0
-M0152,P0037,primary care,3.0
-M0152,P0111,psychiatry,9.0
-M0152,P0068,dermatology,11.0
-M0153,P0007,primary care,1.0
-M0153,P0113,psychiatry,28.0
-M0153,P0107,orthopedic surgery,6.0
-M0154,P0023,primary care,4.0
-M0154,P0073,dermatology,14.0
-M0154,P0096,orthopedic surgery,6.0
-M0155,P0034,primary care,2.0
-M0155,P0076,endocrinology,7.0
-M0155,P0052,cardiology,5.0
-M0155,P0107,orthopedic surgery,6.0
-M0156,P0025,primary care,1.0
-M0156,P0097,orthopedic surgery,10.0
-M0156,P0052,cardiology,7.0
-M0156,P0098,orthopedic surgery,13.0
-M0156,P0047,cardiology,2.0
-M0157,P0015,primary care,3.0
-M0157,P0102,orthopedic surgery,8.0
-M0157,P0059,cardiology,4.0
-M0158,P0005,primary care,1.0
-M0158,P0100,orthopedic surgery,3.0
-M0158,P0105,orthopedic surgery,26.0
-M0159,P0013,primary care,2.0
-M0159,P0065,dermatology,21.0
-M0159,P0105,orthopedic surgery,10.0
-M0160,P0006,primary care,3.0
-M0160,P0069,dermatology,13.0
-M0160,P0062,dermatology,16.0
-M0160,P0066,dermatology,10.0
-M0161,P0035,primary care,3.0
-M0161,P0120,psychiatry,23.0
-M0161,P0062,dermatology,10.0
-M0162,P0031,primary care,5.0
-M0162,P0077,endocrinology,7.0
-M0162,P0069,dermatology,4.0
-M0163,P0044,primary care,11.0
-M0163,P0051,cardiology,0.0
-M0163,P0078,endocrinology,20.0
-M0164,P0006,primary care,2.0
-M0164,P0058,cardiology,12.0
-M0164,P0077,endocrinology,13.0
-M0164,P0069,dermatology,10.0
-M0164,P0054,cardiology,12.0
-M0164,P0066,dermatology,11.0
-M0165,P0015,primary care,3.0
-M0165,P0075,endocrinology,3.0
-M0165,P0096,orthopedic surgery,9.0
-M0166,P0001,primary care,4.0
-M0166,P0096,orthopedic surgery,10.0
-M0166,P0067,dermatology,1.0
-M0166,P0073,dermatology,4.0
-M0166,P0113,psychiatry,4.0
-M0167,P0030,primary care,4.0
-M0167,P0052,cardiology,9.0
-M0167,P0072,dermatology,2.0
-M0167,P0056,cardiology,4.0
-M0168,P0006,primary care,2.0
-M0168,P0054,cardiology,10.0
-M0168,P0068,dermatology,14.0
-M0169,P0006,primary care,3.0
-M0169,P0116,psychiatry,7.0
-M0169,P0108,psychiatry,19.0
-M0170,P0006,primary care,4.0
-M0170,P0104,orthopedic surgery,4.0
-M0170,P0058,cardiology,16.0
-M0171,P0030,primary care,3.0
-M0171,P0114,psychiatry,10.0
-M0171,P0054,cardiology,10.0
-M0172,P0044,primary care,3.0
-M0172,P0114,psychiatry,0.0
-M0172,P0067,dermatology,12.0
-M0172,P0073,dermatology,7.0
-M0172,P0109,psychiatry,14.0
-M0173,P0025,primary care,1.0
-M0173,P0071,dermatology,16.0
-M0173,P0068,dermatology,21.0
-M0174,P0004,primary care,2.0
-M0174,P0089,ob-gyn,11.0
-M0174,P0094,ob-gyn,10.0
-M0175,P0036,primary care,4.0
-M0175,P0058,cardiology,12.0
-M0175,P0068,dermatology,8.0
-M0176,P0006,primary care,2.0
-M0176,P0099,orthopedic surgery,2.0
-M0176,P0066,dermatology,11.0
-M0177,P0001,primary care,4.0
-M0177,P0055,cardiology,5.0
-M0177,P0048,cardiology,10.0
-M0177,P0081,endocrinology,2.0
-M0178,P0036,primary care,5.0
-M0178,P0059,cardiology,1.0
-M0178,P0115,psychiatry,7.0
-M0178,P0062,dermatology,4.0
-M0179,P0019,primary care,0.0
-M0179,P0108,psychiatry,16.0
-M0179,P0105,orthopedic surgery,4.0
-M0180,P0005,primary care,9.0
-M0180,P0073,dermatology,21.0
-M0180,P0048,cardiology,7.0
-M0181,P0020,primary care,2.0
-M0181,P0078,endocrinology,3.0
-M0181,P0073,dermatology,2.0
-M0182,P0004,primary care,3.0
-M0182,P0118,psychiatry,14.0
-M0182,P0114,psychiatry,7.0
-M0183,P0006,primary care,4.0
-M0183,P0058,cardiology,12.0
-M0183,P0104,orthopedic surgery,2.0
-M0183,P0069,dermatology,8.0
-M0184,P0036,primary care,2.0
-M0184,P0081,endocrinology,11.0
-M0184,P0059,cardiology,4.0
-M0185,P0022,primary care,5.0
-M0185,P0103,orthopedic surgery,5.0
-M0185,P0055,cardiology,4.0
-M0186,P0004,primary care,1.0
-M0186,P0056,cardiology,4.0
-M0186,P0089,ob-gyn,10.0
-M0187,P0004,primary care,1.0
-M0187,P0062,dermatology,4.0
-M0187,P0056,cardiology,4.0
-M0188,P0013,primary care,3.0
-M0188,P0066,dermatology,10.0
-M0188,P0116,psychiatry,11.0
-M0189,P0020,primary care,6.0
-M0189,P0090,ob-gyn,4.0
-M0189,P0114,psychiatry,11.0
-M0190,P0001,primary care,2.0
-M0190,P0081,endocrinology,4.0
-M0190,P0109,psychiatry,9.0
-M0191,P0036,primary care,3.0
-M0191,P0106,orthopedic surgery,5.0
-M0191,P0096,orthopedic surgery,2.0
-M0191,P0056,cardiology,6.0
-M0191,P0059,cardiology,9.0
-M0192,P0001,primary care,2.0
-M0192,P0081,endocrinology,4.0
-M0192,P0048,cardiology,8.0
-M0193,P0036,primary care,1.0
-M0193,P0119,psychiatry,6.0
-M0193,P0058,cardiology,15.0
-M0194,P0023,primary care,5.0
-M0194,P0120,psychiatry,6.0
-M0194,P0096,orthopedic surgery,7.0
-M0195,P0030,primary care,4.0
-M0195,P0072,dermatology,4.0
-M0195,P0073,dermatology,16.0
-M0196,P0009,primary care,1.0
-M0196,P0066,dermatology,12.0
-M0196,P0068,dermatology,9.0
-M0197,P0013,primary care,3.0
-M0197,P0055,cardiology,21.0
-M0197,P0118,psychiatry,22.0
-M0198,P0008,primary care,6.0
-M0198,P0059,cardiology,14.0
-M0198,P0053,cardiology,7.0
-M0199,P0019,primary care,3.0
-M0199,P0056,cardiology,6.0
-M0199,P0059,cardiology,7.0
-M0199,P0054,cardiology,7.0
-M0199,P0058,cardiology,7.0
-M0200,P0006,primary care,4.0
-M0200,P0116,psychiatry,8.0
-M0200,P0108,psychiatry,20.0
-M0200,P0077,endocrinology,11.0
-M0201,P0015,primary care,5.0
-M0201,P0072,dermatology,1.0
-M0201,P0097,orthopedic surgery,5.0
-M0202,P0020,primary care,0.0
-M0202,P0103,orthopedic surgery,2.0
-M0202,P0096,orthopedic surgery,6.0
-M0203,P0029,primary care,7.0
-M0203,P0111,psychiatry,31.0
-M0203,P0061,cardiology,3.0
-M0204,P0031,primary care,5.0
-M0204,P0094,ob-gyn,10.0
-M0204,P0085,ob-gyn,10.0
-M0205,P0013,primary care,2.0
-M0205,P0084,ob-gyn,7.0
-M0205,P0072,dermatology,17.0
-M0205,P0094,ob-gyn,2.0
-M0206,P0023,primary care,3.0
-M0206,P0072,dermatology,7.0
-M0206,P0056,cardiology,5.0
-M0207,P0036,primary care,2.0
-M0207,P0078,endocrinology,8.0
-M0207,P0103,orthopedic surgery,5.0
-M0208,P0001,primary care,2.0
-M0208,P0089,ob-gyn,8.0
-M0208,P0100,orthopedic surgery,6.0
-M0208,P0090,ob-gyn,6.0
-M0208,P0096,orthopedic surgery,12.0
-M0209,P0037,primary care,1.0
-M0209,P0107,orthopedic surgery,8.0
-M0209,P0053,cardiology,6.0
-M0209,P0054,cardiology,5.0
-M0210,P0022,primary care,2.0
-M0210,P0103,orthopedic surgery,0.0
-M0210,P0096,orthopedic surgery,8.0
-M0211,P0035,primary care,3.0
-M0211,P0066,dermatology,6.0
-M0211,P0062,dermatology,10.0
-M0212,P0030,primary care,0.0
-M0212,P0072,dermatology,4.0
-M0212,P0098,orthopedic surgery,1.0
-M0212,P0086,ob-gyn,2.0
-M0213,P0015,primary care,1.0
-M0213,P0053,cardiology,9.0
-M0213,P0068,dermatology,8.0
-M0214,P0001,primary care,5.0
-M0214,P0048,cardiology,1.0
-M0214,P0061,cardiology,2.0
-M0215,P0034,primary care,1.0
-M0215,P0107,orthopedic surgery,5.0
-M0215,P0111,psychiatry,4.0
-M0215,P0073,dermatology,29.0
-M0216,P0004,primary care,0.0
-M0216,P0059,cardiology,0.0
-M0216,P0062,dermatology,5.0
-M0216,P0068,dermatology,6.0
-M0216,P0072,dermatology,5.0
-M0216,P0075,endocrinology,3.0
-M0216,P0081,endocrinology,15.0
-M0217,P0010,primary care,4.0
-M0217,P0072,dermatology,8.0
-M0217,P0054,cardiology,7.0
-M0217,P0075,endocrinology,4.0
-M0218,P0038,primary care,3.0
-M0218,P0051,cardiology,11.0
-M0218,P0059,cardiology,9.0
-M0219,P0017,primary care,3.0
-M0219,P0107,orthopedic surgery,10.0
-M0219,P0047,cardiology,8.0
-M0219,P0098,orthopedic surgery,17.0
-M0219,P0058,cardiology,19.0
-M0219,P0074,endocrinology,7.0
-M0220,P0037,primary care,2.0
-M0220,P0058,cardiology,6.0
-M0220,P0098,orthopedic surgery,8.0
-M0221,P0041,primary care,6.0
-M0221,P0059,cardiology,22.0
-M0221,P0075,endocrinology,23.0
-M0222,P0038,primary care,3.0
-M0222,P0105,orthopedic surgery,7.0
-M0222,P0058,cardiology,7.0
-M0223,P0001,primary care,3.0
-M0223,P0067,dermatology,6.0
-M0223,P0072,dermatology,17.0
-M0224,P0015,primary care,3.0
-M0224,P0066,dermatology,15.0
-M0224,P0114,psychiatry,12.0
-M0224,P0052,cardiology,6.0
-M0224,P0086,ob-gyn,3.0
-M0224,P0098,orthopedic surgery,2.0
-M0225,P0013,primary care,2.0
-M0225,P0105,orthopedic surgery,10.0
-M0225,P0111,psychiatry,12.0
-M0226,P0001,primary care,4.0
-M0226,P0049,cardiology,6.0
-M0226,P0113,psychiatry,4.0
-M0227,P0005,primary care,4.0
-M0227,P0067,dermatology,11.0
-M0227,P0048,cardiology,2.0
-M0228,P0036,primary care,3.0
-M0228,P0120,psychiatry,9.0
-M0228,P0096,orthopedic surgery,2.0
-M0229,P0038,primary care,5.0
-M0229,P0078,endocrinology,17.0
-M0229,P0106,orthopedic surgery,9.0
-M0229,P0055,cardiology,13.0
-M0230,P0031,primary care,1.0
-M0230,P0054,cardiology,16.0
-M0230,P0058,cardiology,12.0
-M0230,P0077,endocrinology,5.0
-M0230,P0076,endocrinology,8.0
-M0230,P0075,endocrinology,19.0
-M0230,P0066,dermatology,1.0
-M0231,P0013,primary care,4.0
-M0231,P0071,dermatology,11.0
-M0231,P0099,orthopedic surgery,8.0
-M0231,P0058,cardiology,4.0
-M0231,P0077,endocrinology,5.0
-M0231,P0054,cardiology,8.0
-M0231,P0116,psychiatry,10.0
-M0232,P0027,primary care,2.0
-M0232,P0052,cardiology,2.0
-M0232,P0069,dermatology,12.0
-M0233,P0013,primary care,4.0
-M0233,P0062,dermatology,11.0
-M0233,P0099,orthopedic surgery,8.0
-M0234,P0019,primary care,3.0
-M0234,P0054,cardiology,7.0
-M0234,P0118,psychiatry,14.0
-M0235,P0042,primary care,2.0
-M0235,P0105,orthopedic surgery,13.0
-M0235,P0053,cardiology,4.0
-M0236,P0038,primary care,9.0
-M0236,P0051,cardiology,1.0
-M0236,P0118,psychiatry,2.0
-M0237,P0044,primary care,6.0
-M0237,P0068,dermatology,5.0
-M0237,P0065,dermatology,8.0
-M0238,P0019,primary care,4.0
-M0238,P0054,cardiology,8.0
-M0238,P0114,psychiatry,6.0
-M0238,P0097,orthopedic surgery,9.0
-M0238,P0096,orthopedic surgery,9.0
-M0239,P0035,primary care,3.0
-M0239,P0052,cardiology,5.0
-M0239,P0108,psychiatry,9.0
-M0240,P0020,primary care,3.0
-M0240,P0081,endocrinology,3.0
-M0240,P0103,orthopedic surgery,3.0
-M0241,P0030,primary care,4.0
-M0241,P0072,dermatology,4.0
-M0241,P0098,orthopedic surgery,3.0
-M0242,P0015,primary care,2.0
-M0242,P0097,orthopedic surgery,6.0
-M0242,P0054,cardiology,9.0
-M0243,P0020,primary care,3.0
-M0243,P0078,endocrinology,4.0
-M0243,P0103,orthopedic surgery,1.0
-M0244,P0001,primary care,4.0
-M0244,P0078,endocrinology,3.0
-M0244,P0113,psychiatry,4.0
-M0245,P0019,primary care,2.0
-M0245,P0094,ob-gyn,6.0
-M0245,P0052,cardiology,10.0
-M0245,P0085,ob-gyn,6.0
-M0245,P0086,ob-gyn,7.0
-M0246,P0043,primary care,4.0
-M0246,P0073,dermatology,10.0
-M0246,P0075,endocrinology,14.0
-M0247,P0013,primary care,3.0
-M0247,P0068,dermatology,7.0
-M0247,P0104,orthopedic surgery,11.0
-M0248,P0019,primary care,0.0
-M0248,P0115,psychiatry,10.0
-M0248,P0094,ob-gyn,4.0
-M0249,P0030,primary care,4.0
-M0249,P0078,endocrinology,17.0
-M0249,P0071,dermatology,2.0
-M0250,P0032,primary care,4.0
-M0250,P0047,cardiology,31.0
-M0250,P0061,cardiology,6.0
-M0250,P0048,cardiology,7.0
-M0251,P0001,primary care,5.0
-M0251,P0081,endocrinology,9.0
-M0251,P0048,cardiology,3.0
-M0252,P0038,primary care,6.0
-M0252,P0081,endocrinology,19.0
-M0252,P0105,orthopedic surgery,14.0
-M0252,P0068,dermatology,8.0
-M0253,P0029,primary care,5.0
-M0253,P0061,cardiology,9.0
-M0253,P0049,cardiology,6.0
-M0253,P0081,endocrinology,6.0
-M0253,P0120,psychiatry,3.0
-M0254,P0030,primary care,1.0
-M0254,P0075,endocrinology,5.0
-M0254,P0098,orthopedic surgery,2.0
-M0255,P0008,primary care,3.0
-M0255,P0111,psychiatry,9.0
-M0255,P0108,psychiatry,9.0
-M0256,P0006,primary care,4.0
-M0256,P0094,ob-gyn,16.0
-M0256,P0085,ob-gyn,18.0
-M0257,P0044,primary care,12.0
-M0257,P0051,cardiology,3.0
-M0257,P0049,cardiology,18.0
-M0257,P0105,orthopedic surgery,17.0
-M0258,P0001,primary care,4.0
-M0258,P0073,dermatology,4.0
-M0258,P0048,cardiology,10.0
-M0259,P0015,primary care,1.0
-M0259,P0077,endocrinology,15.0
-M0259,P0052,cardiology,8.0
-M0260,P0022,primary care,3.0
-M0260,P0065,dermatology,5.0
-M0260,P0073,dermatology,1.0
-M0261,P0010,primary care,3.0
-M0261,P0058,cardiology,4.0
-M0261,P0054,cardiology,6.0
-M0262,P0009,primary care,2.0
-M0262,P0077,endocrinology,11.0
-M0262,P0094,ob-gyn,6.0
-M0263,P0038,primary care,3.0
-M0263,P0054,cardiology,3.0
-M0263,P0062,dermatology,6.0
-M0264,P0029,primary care,4.0
-M0264,P0083,ob-gyn,30.0
-M0264,P0100,orthopedic surgery,5.0
-M0265,P0043,primary care,4.0
-M0265,P0106,orthopedic surgery,5.0
-M0265,P0119,psychiatry,10.0
-M0266,P0001,primary care,4.0
-M0266,P0061,cardiology,9.0
-M0266,P0067,dermatology,3.0
-M0266,P0073,dermatology,8.0
-M0266,P0048,cardiology,8.0
-M0266,P0103,orthopedic surgery,6.0
-M0267,P0044,primary care,7.0
-M0267,P0059,cardiology,8.0
-M0267,P0106,orthopedic surgery,8.0
-M0268,P0005,primary care,7.0
-M0268,P0113,psychiatry,3.0
-M0268,P0089,ob-gyn,7.0
-M0268,P0088,ob-gyn,7.0
-M0269,P0015,primary care,2.0
-M0269,P0075,endocrinology,6.0
-M0269,P0098,orthopedic surgery,1.0
-M0270,P0006,primary care,3.0
-M0270,P0069,dermatology,9.0
-M0270,P0066,dermatology,8.0
-M0270,P0094,ob-gyn,9.0
-M0270,P0116,psychiatry,7.0
-M0271,P0010,primary care,4.0
-M0271,P0075,endocrinology,4.0
-M0271,P0108,psychiatry,17.0
-M0271,P0056,cardiology,6.0
-M0271,P0058,cardiology,7.0
-M0271,P0076,endocrinology,17.0
-M0272,P0042,primary care,1.0
-M0272,P0108,psychiatry,6.0
-M0272,P0076,endocrinology,6.0
-M0272,P0053,cardiology,1.0
-M0272,P0097,orthopedic surgery,7.0
-M0272,P0066,dermatology,5.0
-M0273,P0038,primary care,8.0
-M0273,P0089,ob-gyn,15.0
-M0273,P0086,ob-gyn,19.0
-M0274,P0013,primary care,1.0
-M0274,P0077,endocrinology,6.0
-M0274,P0062,dermatology,8.0
-M0275,P0019,primary care,2.0
-M0275,P0071,dermatology,1.0
-M0275,P0054,cardiology,6.0
-M0276,P0042,primary care,0.0
-M0276,P0084,ob-gyn,0.0
-M0276,P0052,cardiology,5.0
-M0277,P0013,primary care,3.0
-M0277,P0058,cardiology,3.0
-M0277,P0108,psychiatry,11.0
-M0278,P0043,primary care,3.0
-M0278,P0106,orthopedic surgery,4.0
-M0278,P0075,endocrinology,13.0
-M0278,P0114,psychiatry,6.0
-M0279,P0006,primary care,2.0
-M0279,P0047,cardiology,23.0
-M0279,P0116,psychiatry,6.0
-M0280,P0020,primary care,3.0
-M0280,P0081,endocrinology,3.0
-M0280,P0089,ob-gyn,3.0
-M0281,P0015,primary care,1.0
-M0281,P0114,psychiatry,12.0
-M0281,P0051,cardiology,18.0
-M0282,P0019,primary care,4.0
-M0282,P0118,psychiatry,13.0
-M0282,P0054,cardiology,4.0
-M0282,P0066,dermatology,17.0
-M0283,P0023,primary care,5.0
-M0283,P0049,cardiology,13.0
-M0283,P0056,cardiology,11.0
-M0283,P0053,cardiology,21.0
-M0283,P0055,cardiology,6.0
-M0283,P0078,endocrinology,4.0
-M0284,P0044,primary care,3.0
-M0284,P0106,orthopedic surgery,2.0
-M0284,P0075,endocrinology,7.0
-M0284,P0049,cardiology,11.0
-M0285,P0012,primary care,3.0
-M0285,P0047,cardiology,5.0
-M0285,P0093,ob-gyn,3.0
-M0286,P0019,primary care,4.0
-M0286,P0097,orthopedic surgery,9.0
-M0286,P0115,psychiatry,6.0
-M0286,P0068,dermatology,4.0
-M0287,P0031,primary care,0.0
-M0287,P0108,psychiatry,9.0
-M0287,P0052,cardiology,9.0
-M0287,P0053,cardiology,6.0
-M0288,P0030,primary care,0.0
-M0288,P0071,dermatology,6.0
-M0288,P0062,dermatology,6.0
-M0288,P0066,dermatology,14.0
-M0289,P0005,primary care,1.0
-M0289,P0073,dermatology,11.0
-M0289,P0048,cardiology,5.0
-M0289,P0100,orthopedic surgery,5.0
-M0289,P0105,orthopedic surgery,24.0
-M0289,P0098,orthopedic surgery,18.0
-M0290,P0004,primary care,4.0
-M0290,P0111,psychiatry,16.0
-M0290,P0105,orthopedic surgery,2.0
-M0291,P0006,primary care,5.0
-M0291,P0099,orthopedic surgery,5.0
-M0291,P0054,cardiology,7.0
-M0291,P0053,cardiology,12.0
-M0291,P0066,dermatology,10.0
-M0292,P0001,primary care,4.0
-M0292,P0120,psychiatry,1.0
-M0292,P0067,dermatology,3.0
-M0293,P0022,primary care,5.0
-M0293,P0065,dermatology,3.0
-M0293,P0073,dermatology,3.0
-M0294,P0028,primary care,1.0
-M0294,P0093,ob-gyn,3.0
-M0294,P0076,endocrinology,4.0
-M0295,P0030,primary care,4.0
-M0295,P0118,psychiatry,16.0
-M0295,P0111,psychiatry,15.0
-M0296,P0004,primary care,3.0
-M0296,P0096,orthopedic surgery,4.0
-M0296,P0078,endocrinology,13.0
-M0297,P0001,primary care,4.0
-M0297,P0088,ob-gyn,6.0
-M0297,P0090,ob-gyn,4.0
-M0298,P0010,primary care,4.0
-M0298,P0054,cardiology,7.0
-M0298,P0094,ob-gyn,7.0
-M0299,P0043,primary care,1.0
-M0299,P0049,cardiology,7.0
-M0299,P0075,endocrinology,13.0
-M0299,P0107,orthopedic surgery,27.0
-M0299,P0065,dermatology,3.0
-M0300,P0003,primary care,6.0
-M0300,P0116,psychiatry,5.0
-M0300,P0058,cardiology,9.0
-M0301,P0013,primary care,4.0
-M0301,P0068,dermatology,6.0
-M0301,P0062,dermatology,9.0
-M0302,P0004,primary care,4.0
-M0302,P0053,cardiology,13.0
-M0302,P0096,orthopedic surgery,9.0
-M0303,P0037,primary care,1.0
-M0303,P0062,dermatology,6.0
-M0303,P0107,orthopedic surgery,8.0
-M0304,P0020,primary care,5.0
-M0304,P0055,cardiology,4.0
-M0304,P0048,cardiology,11.0
-M0304,P0067,dermatology,2.0
-M0305,P0001,primary care,1.0
-M0305,P0067,dermatology,4.0
-M0305,P0073,dermatology,9.0
-M0306,P0004,primary care,4.0
-M0306,P0120,psychiatry,14.0
-M0306,P0072,dermatology,1.0
-M0306,P0077,endocrinology,17.0
-M0307,P0036,primary care,3.0
-M0307,P0073,dermatology,10.0
-M0307,P0078,endocrinology,7.0
-M0308,P0001,primary care,3.0
-M0308,P0103,orthopedic surgery,5.0
-M0308,P0067,dermatology,2.0
-M0308,P0100,orthopedic surgery,5.0
-M0309,P0030,primary care,4.0
-M0309,P0097,orthopedic surgery,4.0
-M0309,P0102,orthopedic surgery,5.0
-M0310,P0042,primary care,3.0
-M0310,P0111,psychiatry,8.0
-M0310,P0097,orthopedic surgery,9.0
-M0311,P0007,primary care,1.0
-M0311,P0047,cardiology,4.0
-M0311,P0102,orthopedic surgery,11.0
-M0311,P0107,orthopedic surgery,6.0
-M0312,P0029,primary care,6.0
-M0312,P0048,cardiology,9.0
-M0312,P0049,cardiology,5.0
-M0312,P0090,ob-gyn,5.0
-M0313,P0010,primary care,3.0
-M0313,P0068,dermatology,4.0
-M0313,P0066,dermatology,15.0
-M0313,P0058,cardiology,6.0
-M0314,P0029,primary care,6.0
-M0314,P0061,cardiology,4.0
-M0314,P0048,cardiology,5.0
-M0314,P0056,cardiology,25.0
-M0314,P0049,cardiology,17.0
-M0315,P0019,primary care,1.0
-M0315,P0062,dermatology,2.0
-M0315,P0059,cardiology,5.0
-M0316,P0043,primary care,1.0
-M0316,P0089,ob-gyn,3.0
-M0316,P0088,ob-gyn,3.0
-M0317,P0009,primary care,9.0
-M0317,P0094,ob-gyn,9.0
-M0317,P0085,ob-gyn,11.0
-M0318,P0030,primary care,0.0
-M0318,P0056,cardiology,6.0
-M0318,P0052,cardiology,5.0
-M0319,P0009,primary care,10.0
-M0319,P0111,psychiatry,20.0
-M0319,P0108,psychiatry,20.0
-M0320,P0005,primary care,2.0
-M0320,P0100,orthopedic surgery,6.0
-M0320,P0048,cardiology,6.0
-M0321,P0005,primary care,6.0
-M0321,P0081,endocrinology,6.0
-M0321,P0088,ob-gyn,12.0
-M0322,P0031,primary care,4.0
-M0322,P0066,dermatology,2.0
-M0322,P0105,orthopedic surgery,15.0
-M0323,P0019,primary care,3.0
-M0323,P0068,dermatology,3.0
-M0323,P0075,endocrinology,8.0
-M0324,P0038,primary care,9.0
-M0324,P0080,endocrinology,36.0
-M0324,P0068,dermatology,11.0
-M0325,P0022,primary care,4.0
-M0325,P0061,cardiology,13.0
-M0325,P0049,cardiology,10.0
-M0325,P0055,cardiology,3.0
-M0325,P0088,ob-gyn,4.0
-M0326,P0019,primary care,3.0
-M0326,P0075,endocrinology,4.0
-M0326,P0115,psychiatry,11.0
-M0326,P0058,cardiology,7.0
-M0326,P0056,cardiology,6.0
-M0327,P0005,primary care,4.0
-M0327,P0048,cardiology,0.0
-M0327,P0061,cardiology,1.0
-M0327,P0100,orthopedic surgery,4.0
-M0327,P0078,endocrinology,11.0
-M0327,P0113,psychiatry,6.0
-M0328,P0015,primary care,3.0
-M0328,P0111,psychiatry,14.0
-M0328,P0058,cardiology,14.0
-M0329,P0032,primary care,3.0
-M0329,P0109,psychiatry,19.0
-M0329,P0100,orthopedic surgery,8.0
-M0330,P0001,primary care,3.0
-M0330,P0081,endocrinology,1.0
-M0330,P0067,dermatology,0.0
-M0330,P0089,ob-gyn,7.0
-M0330,P0119,psychiatry,5.0
-M0331,P0038,primary care,5.0
-M0331,P0055,cardiology,11.0
-M0331,P0075,endocrinology,6.0
-M0332,P0038,primary care,10.0
-M0332,P0068,dermatology,12.0
-M0332,P0105,orthopedic surgery,18.0
-M0333,P0020,primary care,4.0
-M0333,P0090,ob-gyn,2.0
-M0333,P0119,psychiatry,2.0
-M0334,P0023,primary care,1.0
-M0334,P0059,cardiology,10.0
-M0334,P0081,endocrinology,5.0
-M0335,P0023,primary care,1.0
-M0335,P0089,ob-gyn,9.0
-M0335,P0096,orthopedic surgery,3.0
-M0335,P0078,endocrinology,8.0
-M0336,P0010,primary care,2.0
-M0336,P0059,cardiology,5.0
-M0336,P0054,cardiology,5.0
-M0336,P0056,cardiology,8.0
-M0336,P0052,cardiology,9.0
-M0337,P0001,primary care,0.0
-M0337,P0100,orthopedic surgery,4.0
-M0337,P0106,orthopedic surgery,13.0
-M0337,P0048,cardiology,6.0
-M0338,P0015,primary care,3.0
-M0338,P0114,psychiatry,10.0
-M0338,P0098,orthopedic surgery,4.0
-M0339,P0026,primary care,0.0
-M0339,P0058,cardiology,2.0
-M0339,P0098,orthopedic surgery,12.0
-M0339,P0108,psychiatry,16.0
-M0340,P0043,primary care,4.0
-M0340,P0088,ob-gyn,6.0
-M0340,P0089,ob-gyn,6.0
-M0340,P0090,ob-gyn,6.0
-M0341,P0005,primary care,6.0
-M0341,P0048,cardiology,8.0
-M0341,P0067,dermatology,3.0
-M0342,P0019,primary care,3.0
-M0342,P0072,dermatology,8.0
-M0342,P0097,orthopedic surgery,6.0
-M0343,P0025,primary care,2.0
-M0343,P0077,endocrinology,11.0
-M0343,P0076,endocrinology,4.0
-M0343,P0093,ob-gyn,3.0
-M0343,P0047,cardiology,3.0
-M0344,P0042,primary care,3.0
-M0344,P0066,dermatology,5.0
-M0344,P0068,dermatology,14.0
-M0345,P0004,primary care,1.0
-M0345,P0085,ob-gyn,11.0
-M0345,P0114,psychiatry,5.0
-M0346,P0032,primary care,0.0
-M0346,P0090,ob-gyn,17.0
-M0346,P0093,ob-gyn,29.0
-M0347,P0006,primary care,6.0
-M0347,P0058,cardiology,6.0
-M0347,P0069,dermatology,10.0
-M0347,P0054,cardiology,10.0
-M0348,P0030,primary care,2.0
-M0348,P0061,cardiology,21.0
-M0348,P0047,cardiology,12.0
-M0348,P0098,orthopedic surgery,3.0
-M0349,P0044,primary care,1.0
-M0349,P0119,psychiatry,7.0
-M0349,P0106,orthopedic surgery,2.0
-M0350,P0011,primary care,1.0
-M0350,P0111,psychiatry,2.0
-M0350,P0047,cardiology,1.0
-M0351,P0001,primary care,1.0
-M0351,P0078,endocrinology,4.0
-M0351,P0067,dermatology,2.0
-M0352,P0013,primary care,2.0
-M0352,P0055,cardiology,20.0
-M0352,P0072,dermatology,15.0
-M0352,P0119,psychiatry,21.0
-M0352,P0056,cardiology,13.0
-M0353,P0001,primary care,6.0
-M0353,P0048,cardiology,10.0
-M0353,P0090,ob-gyn,8.0
-M0353,P0072,dermatology,10.0
-M0353,P0088,ob-gyn,8.0
-M0354,P0045,primary care,1.0
-M0354,P0072,dermatology,15.0
-M0354,P0052,cardiology,6.0
-M0355,P0020,primary care,2.0
-M0355,P0119,psychiatry,0.0
-M0355,P0120,psychiatry,3.0
-M0356,P0019,primary care,3.0
-M0356,P0085,ob-gyn,7.0
-M0356,P0075,endocrinology,4.0
-M0357,P0022,primary care,2.0
-M0357,P0090,ob-gyn,0.0
-M0357,P0119,psychiatry,0.0
-M0358,P0015,primary care,2.0
-M0358,P0088,ob-gyn,14.0
-M0358,P0068,dermatology,7.0
-M0359,P0019,primary care,6.0
-M0359,P0115,psychiatry,6.0
-M0359,P0072,dermatology,5.0
-M0359,P0114,psychiatry,4.0
-M0360,P0038,primary care,3.0
-M0360,P0062,dermatology,4.0
-M0360,P0118,psychiatry,12.0
-M0360,P0068,dermatology,3.0
-M0360,P0075,endocrinology,4.0
-M0360,P0054,cardiology,9.0
-M0361,P0030,primary care,2.0
-M0361,P0075,endocrinology,6.0
-M0361,P0072,dermatology,2.0
-M0361,P0078,endocrinology,13.0
-M0361,P0068,dermatology,11.0
-M0362,P0015,primary care,3.0
-M0362,P0097,orthopedic surgery,7.0
-M0362,P0102,orthopedic surgery,8.0
-M0362,P0055,cardiology,14.0
-M0362,P0075,endocrinology,1.0
-M0363,P0023,primary care,3.0
-M0363,P0114,psychiatry,4.0
-M0363,P0106,orthopedic surgery,6.0
-M0363,P0056,cardiology,3.0
-M0363,P0096,orthopedic surgery,3.0
-M0363,P0054,cardiology,16.0
-M0364,P0026,primary care,2.0
-M0364,P0054,cardiology,0.0
-M0364,P0077,endocrinology,11.0
-M0364,P0114,psychiatry,14.0
-M0364,P0058,cardiology,4.0
-M0364,P0059,cardiology,10.0
-M0365,P0001,primary care,4.0
-M0365,P0100,orthopedic surgery,0.0
-M0365,P0072,dermatology,16.0
-M0365,P0073,dermatology,10.0
-M0366,P0019,primary care,0.0
-M0366,P0068,dermatology,6.0
-M0366,P0085,ob-gyn,4.0
-M0366,P0075,endocrinology,7.0
-M0366,P0071,dermatology,3.0
-M0367,P0001,primary care,2.0
-M0367,P0114,psychiatry,13.0
-M0367,P0067,dermatology,1.0
-M0368,P0022,primary care,5.0
-M0368,P0049,cardiology,7.0
-M0368,P0065,dermatology,3.0
-M0369,P0023,primary care,5.0
-M0369,P0106,orthopedic surgery,8.0
-M0369,P0100,orthopedic surgery,9.0
-M0369,P0096,orthopedic surgery,7.0
-M0370,P0038,primary care,4.0
-M0370,P0054,cardiology,10.0
-M0370,P0058,cardiology,14.0
-M0370,P0118,psychiatry,7.0
-M0371,P0005,primary care,5.0
-M0371,P0097,orthopedic surgery,17.0
-M0371,P0100,orthopedic surgery,3.0
-M0372,P0023,primary care,4.0
-M0372,P0056,cardiology,10.0
-M0372,P0055,cardiology,5.0
-M0372,P0081,endocrinology,2.0
-M0372,P0061,cardiology,13.0
-M0372,P0049,cardiology,12.0
-M0373,P0019,primary care,5.0
-M0373,P0077,endocrinology,14.0
-M0373,P0115,psychiatry,7.0
-M0374,P0019,primary care,3.0
-M0374,P0107,orthopedic surgery,12.0
-M0374,P0114,psychiatry,11.0
-M0375,P0036,primary care,1.0
-M0375,P0088,ob-gyn,6.0
-M0375,P0055,cardiology,7.0
-M0376,P0005,primary care,10.0
-M0376,P0061,cardiology,7.0
-M0376,P0048,cardiology,8.0
-M0377,P0015,primary care,1.0
-M0377,P0072,dermatology,5.0
-M0377,P0054,cardiology,10.0
-M0378,P0019,primary care,4.0
-M0378,P0080,endocrinology,33.0
-M0378,P0059,cardiology,4.0
-M0379,P0019,primary care,3.0
-M0379,P0077,endocrinology,12.0
-M0379,P0058,cardiology,7.0
-M0379,P0068,dermatology,3.0
-M0379,P0071,dermatology,4.0
-M0380,P0011,primary care,0.0
-M0380,P0106,orthopedic surgery,23.0
-M0380,P0066,dermatology,12.0
-M0380,P0071,dermatology,12.0
-M0381,P0006,primary care,4.0
-M0381,P0099,orthopedic surgery,4.0
-M0381,P0066,dermatology,7.0
-M0382,P0008,primary care,7.0
-M0382,P0116,psychiatry,11.0
-M0382,P0077,endocrinology,6.0
-M0382,P0066,dermatology,2.0
-M0383,P0019,primary care,3.0
-M0383,P0062,dermatology,0.0
-M0383,P0053,cardiology,12.0
-M0384,P0001,primary care,4.0
-M0384,P0097,orthopedic surgery,22.0
-M0384,P0114,psychiatry,13.0
-M0385,P0022,primary care,4.0
-M0385,P0049,cardiology,2.0
-M0385,P0065,dermatology,2.0
-M0386,P0023,primary care,2.0
-M0386,P0075,endocrinology,6.0
-M0386,P0051,cardiology,13.0
-M0387,P0015,primary care,3.0
-M0387,P0066,dermatology,17.0
-M0387,P0062,dermatology,3.0
-M0388,P0005,primary care,6.0
-M0388,P0061,cardiology,9.0
-M0388,P0049,cardiology,10.0
-M0389,P0032,primary care,2.0
-M0389,P0113,psychiatry,11.0
-M0389,P0067,dermatology,14.0
-M0389,P0090,ob-gyn,19.0
-M0390,P0002,primary care,1.0
-M0390,P0098,orthopedic surgery,3.0
-M0390,P0074,endocrinology,11.0
-M0390,P0075,endocrinology,8.0
-M0390,P0056,cardiology,8.0
-M0390,P0076,endocrinology,11.0
-M0390,P0078,endocrinology,17.0
-M0391,P0005,primary care,5.0
-M0391,P0048,cardiology,1.0
-M0391,P0049,cardiology,15.0
-M0392,P0043,primary care,1.0
-M0392,P0103,orthopedic surgery,7.0
-M0392,P0080,endocrinology,25.0
-M0393,P0023,primary care,4.0
-M0393,P0089,ob-gyn,10.0
-M0393,P0114,psychiatry,5.0
-M0394,P0026,primary care,0.0
-M0394,P0047,cardiology,13.0
-M0394,P0073,dermatology,19.0
-M0395,P0037,primary care,2.0
-M0395,P0077,endocrinology,5.0
-M0395,P0094,ob-gyn,6.0
-M0395,P0076,endocrinology,12.0
-M0396,P0013,primary care,4.0
-M0396,P0098,orthopedic surgery,16.0
-M0396,P0074,endocrinology,18.0
-M0396,P0054,cardiology,8.0
-M0397,P0044,primary care,12.0
-M0397,P0114,psychiatry,11.0
-M0397,P0118,psychiatry,2.0
-M0398,P0023,primary care,4.0
-M0398,P0056,cardiology,4.0
-M0398,P0051,cardiology,15.0
-M0399,P0013,primary care,2.0
-M0399,P0114,psychiatry,14.0
-M0399,P0077,endocrinology,5.0
-M0399,P0115,psychiatry,14.0
-M0400,P0030,primary care,3.0
-M0400,P0075,endocrinology,3.0
-M0400,P0056,cardiology,3.0
-M0401,P0038,primary care,2.0
-M0401,P0052,cardiology,14.0
-M0401,P0075,endocrinology,5.0
-M0402,P0015,primary care,4.0
-M0402,P0077,endocrinology,14.0
-M0402,P0075,endocrinology,6.0
-M0402,P0072,dermatology,2.0
-M0403,P0004,primary care,4.0
-M0403,P0059,cardiology,4.0
-M0403,P0102,orthopedic surgery,8.0
-M0403,P0055,cardiology,14.0
-M0404,P0015,primary care,2.0
-M0404,P0102,orthopedic surgery,5.0
-M0404,P0077,endocrinology,14.0
-M0405,P0032,primary care,4.0
-M0405,P0061,cardiology,6.0
-M0405,P0048,cardiology,7.0
-M0405,P0067,dermatology,16.0
-M0405,P0079,endocrinology,3.0
-M0405,P0073,dermatology,21.0
-M0406,P0006,primary care,4.0
-M0406,P0099,orthopedic surgery,4.0
-M0406,P0053,cardiology,13.0
-M0407,P0041,primary care,10.0
-M0407,P0058,cardiology,12.0
-M0407,P0077,endocrinology,13.0
-M0407,P0069,dermatology,10.0
-M0407,P0116,psychiatry,6.0
-M0408,P0036,primary care,1.0
-M0408,P0096,orthopedic surgery,2.0
-M0408,P0119,psychiatry,8.0
-M0409,P0022,primary care,2.0
-M0409,P0078,endocrinology,7.0
-M0409,P0051,cardiology,13.0
-M0409,P0056,cardiology,10.0
-M0409,P0055,cardiology,3.0
-M0409,P0080,endocrinology,22.0
-M0410,P0022,primary care,3.0
-M0410,P0067,dermatology,4.0
-M0410,P0096,orthopedic surgery,9.0
-M0411,P0045,primary care,1.0
-M0411,P0111,psychiatry,4.0
-M0411,P0066,dermatology,15.0
-M0411,P0074,endocrinology,2.0
-M0411,P0076,endocrinology,6.0
-M0412,P0004,primary care,4.0
-M0412,P0097,orthopedic surgery,7.0
-M0412,P0068,dermatology,4.0
-M0413,P0035,primary care,2.0
-M0413,P0115,psychiatry,18.0
-M0413,P0111,psychiatry,6.0
-M0414,P0005,primary care,8.0
-M0414,P0079,endocrinology,4.0
-M0414,P0048,cardiology,6.0
-M0415,P0012,primary care,1.0
-M0415,P0111,psychiatry,4.0
-M0415,P0053,cardiology,9.0
-M0416,P0044,primary care,5.0
-M0416,P0103,orthopedic surgery,11.0
-M0416,P0065,dermatology,9.0
-M0417,P0012,primary care,1.0
-M0417,P0053,cardiology,7.0
-M0417,P0052,cardiology,8.0
-M0418,P0042,primary care,3.0
-M0418,P0085,ob-gyn,4.0
-M0418,P0053,cardiology,3.0
-M0419,P0012,primary care,3.0
-M0419,P0047,cardiology,5.0
-M0419,P0066,dermatology,7.0
-M0420,P0031,primary care,2.0
-M0420,P0093,ob-gyn,10.0
-M0420,P0058,cardiology,13.0
-M0421,P0010,primary care,1.0
-M0421,P0058,cardiology,2.0
-M0421,P0074,endocrinology,14.0
-M0421,P0077,endocrinology,7.0
-M0422,P0001,primary care,1.0
-M0422,P0113,psychiatry,1.0
-M0422,P0055,cardiology,8.0
-M0422,P0100,orthopedic surgery,3.0
-M0423,P0032,primary care,5.0
-M0423,P0061,cardiology,5.0
-M0423,P0079,endocrinology,6.0
-M0424,P0036,primary care,2.0
-M0424,P0059,cardiology,8.0
-M0424,P0054,cardiology,18.0
-M0425,P0045,primary care,1.0
-M0425,P0074,endocrinology,2.0
-M0425,P0076,endocrinology,6.0
-M0425,P0075,endocrinology,17.0
-M0426,P0019,primary care,3.0
-M0426,P0104,orthopedic surgery,17.0
-M0426,P0075,endocrinology,6.0
-M0426,P0052,cardiology,11.0
-M0426,P0074,endocrinology,19.0
-M0426,P0115,psychiatry,7.0
-M0426,P0071,dermatology,4.0
-M0427,P0038,primary care,3.0
-M0427,P0055,cardiology,13.0
-M0427,P0056,cardiology,10.0
-M0428,P0009,primary care,2.0
-M0428,P0085,ob-gyn,6.0
-M0428,P0093,ob-gyn,17.0
-M0429,P0041,primary care,6.0
-M0429,P0104,orthopedic surgery,6.0
-M0429,P0116,psychiatry,4.0
-M0430,P0020,primary care,3.0
-M0430,P0065,dermatology,7.0
-M0430,P0049,cardiology,9.0
-M0431,P0006,primary care,4.0
-M0431,P0069,dermatology,8.0
-M0431,P0116,psychiatry,8.0
-M0432,P0032,primary care,5.0
-M0432,P0096,orthopedic surgery,24.0
-M0432,P0067,dermatology,15.0
-M0433,P0031,primary care,5.0
-M0433,P0104,orthopedic surgery,8.0
-M0433,P0098,orthopedic surgery,18.0
-M0434,P0036,primary care,4.0
-M0434,P0075,endocrinology,3.0
-M0434,P0071,dermatology,7.0
-M0434,P0062,dermatology,5.0
-M0435,P0023,primary care,2.0
-M0435,P0114,psychiatry,5.0
-M0435,P0055,cardiology,9.0
-M0436,P0005,primary care,11.0
-M0436,P0079,endocrinology,5.0
-M0436,P0061,cardiology,8.0
-M0436,P0090,ob-gyn,23.0
-M0437,P0002,primary care,4.0
-M0437,P0108,psychiatry,10.0
-M0437,P0098,orthopedic surgery,6.0
-M0438,P0001,primary care,2.0
-M0438,P0048,cardiology,8.0
-M0438,P0081,endocrinology,2.0
-M0438,P0049,cardiology,10.0
-M0439,P0044,primary care,3.0
-M0439,P0065,dermatology,9.0
-M0439,P0056,cardiology,7.0
-M0440,P0010,primary care,3.0
-M0440,P0068,dermatology,4.0
-M0440,P0115,psychiatry,8.0
-M0441,P0013,primary care,7.0
-M0441,P0104,orthopedic surgery,7.0
-M0441,P0099,orthopedic surgery,7.0
-M0442,P0001,primary care,3.0
-M0442,P0078,endocrinology,2.0
-M0442,P0048,cardiology,9.0
-M0443,P0032,primary care,1.0
-M0443,P0079,endocrinology,4.0
-M0443,P0061,cardiology,1.0
-M0443,P0089,ob-gyn,18.0
-M0444,P0037,primary care,1.0
-M0444,P0094,ob-gyn,5.0
-M0444,P0114,psychiatry,13.0
-M0445,P0035,primary care,1.0
-M0445,P0108,psychiatry,5.0
-M0445,P0073,dermatology,28.0
-M0446,P0008,primary care,2.0
-M0446,P0047,cardiology,5.0
-M0446,P0053,cardiology,5.0
-M0447,P0038,primary care,9.0
-M0447,P0051,cardiology,3.0
-M0447,P0078,endocrinology,21.0
-M0447,P0059,cardiology,13.0
-M0447,P0055,cardiology,17.0
-M0447,P0056,cardiology,16.0
-M0447,P0054,cardiology,15.0
-M0448,P0019,primary care,1.0
-M0448,P0077,endocrinology,8.0
-M0448,P0062,dermatology,4.0
-M0449,P0019,primary care,2.0
-M0449,P0068,dermatology,4.0
-M0449,P0072,dermatology,9.0
-M0450,P0042,primary care,4.0
-M0450,P0062,dermatology,10.0
-M0450,P0097,orthopedic surgery,10.0
-M0451,P0038,primary care,3.0
-M0451,P0075,endocrinology,8.0
-M0451,P0096,orthopedic surgery,10.0
-M0451,P0062,dermatology,10.0
-M0452,P0032,primary care,3.0
-M0452,P0067,dermatology,9.0
-M0452,P0061,cardiology,1.0
-M0453,P0004,primary care,3.0
-M0453,P0086,ob-gyn,8.0
-M0453,P0075,endocrinology,0.0
-M0454,P0019,primary care,3.0
-M0454,P0075,endocrinology,4.0
-M0454,P0081,endocrinology,18.0
-M0454,P0051,cardiology,17.0
-M0455,P0001,primary care,6.0
-M0455,P0048,cardiology,2.0
-M0455,P0062,dermatology,28.0
-M0456,P0015,primary care,4.0
-M0456,P0119,psychiatry,16.0
-M0456,P0072,dermatology,2.0
-M0457,P0004,primary care,2.0
-M0457,P0078,endocrinology,12.0
-M0457,P0075,endocrinology,5.0
-M0458,P0004,primary care,2.0
-M0458,P0075,endocrinology,3.0
-M0458,P0115,psychiatry,4.0
-M0459,P0015,primary care,6.0
-M0459,P0056,cardiology,4.0
-M0459,P0084,ob-gyn,14.0
-M0460,P0038,primary care,3.0
-M0460,P0075,endocrinology,4.0
-M0460,P0054,cardiology,9.0
-M0460,P0078,endocrinology,17.0
-M0460,P0059,cardiology,3.0
-M0460,P0074,endocrinology,23.0
-M0460,P0056,cardiology,6.0
-M0461,P0044,primary care,10.0
-M0461,P0065,dermatology,12.0
-M0461,P0056,cardiology,14.0
-M0461,P0081,endocrinology,20.0
-M0462,P0030,primary care,2.0
-M0462,P0114,psychiatry,13.0
-M0462,P0071,dermatology,4.0
-M0462,P0052,cardiology,5.0
-M0463,P0028,primary care,1.0
-M0463,P0102,orthopedic surgery,8.0
-M0463,P0062,dermatology,13.0
-M0464,P0019,primary care,1.0
-M0464,P0105,orthopedic surgery,3.0
-M0464,P0058,cardiology,5.0
-M0465,P0001,primary care,2.0
-M0465,P0113,psychiatry,4.0
-M0465,P0096,orthopedic surgery,12.0
-M0466,P0032,primary care,6.0
-M0466,P0120,psychiatry,16.0
-M0466,P0103,orthopedic surgery,19.0
-M0467,P0015,primary care,5.0
-M0467,P0102,orthopedic surgery,8.0
-M0467,P0062,dermatology,9.0
-M0468,P0007,primary care,2.0
-M0468,P0066,dermatology,13.0
-M0468,P0069,dermatology,16.0
-M0468,P0108,psychiatry,2.0
-M0468,P0076,endocrinology,4.0
-M0469,P0045,primary care,1.0
-M0469,P0111,psychiatry,6.0
-M0469,P0108,psychiatry,6.0
-M0470,P0037,primary care,2.0
-M0470,P0113,psychiatry,23.0
-M0470,P0114,psychiatry,14.0
-M0471,P0041,primary care,9.0
-M0471,P0077,endocrinology,14.0
-M0471,P0075,endocrinology,24.0
-M0471,P0058,cardiology,13.0
-M0471,P0104,orthopedic surgery,1.0
-M0472,P0030,primary care,2.0
-M0472,P0075,endocrinology,4.0
-M0472,P0056,cardiology,4.0
-M0472,P0081,endocrinology,14.0
-M0472,P0077,endocrinology,14.0
-M0473,P0022,primary care,3.0
-M0473,P0078,endocrinology,4.0
-M0473,P0055,cardiology,2.0
-M0473,P0081,endocrinology,5.0
-M0473,P0103,orthopedic surgery,1.0
-M0473,P0065,dermatology,5.0
-M0473,P0096,orthopedic surgery,9.0
-M0474,P0020,primary care,5.0
-M0474,P0055,cardiology,4.0
-M0474,P0073,dermatology,3.0
-M0474,P0049,cardiology,3.0
-M0475,P0032,primary care,3.0
-M0475,P0073,dermatology,16.0
-M0475,P0080,endocrinology,6.0
-M0476,P0020,primary care,5.0
-M0476,P0073,dermatology,1.0
-M0476,P0081,endocrinology,7.0
-M0477,P0008,primary care,1.0
-M0477,P0102,orthopedic surgery,9.0
-M0477,P0098,orthopedic surgery,11.0
-M0478,P0028,primary care,1.0
-M0478,P0047,cardiology,3.0
-M0478,P0107,orthopedic surgery,3.0
-M0479,P0034,primary care,1.0
-M0479,P0111,psychiatry,4.0
-M0479,P0098,orthopedic surgery,10.0
-M0479,P0107,orthopedic surgery,5.0
-M0479,P0068,dermatology,18.0
-M0479,P0097,orthopedic surgery,7.0
-M0479,P0047,cardiology,3.0
-M0480,P0015,primary care,4.0
-M0480,P0051,cardiology,13.0
-M0480,P0103,orthopedic surgery,14.0
-M0481,P0004,primary care,4.0
-M0481,P0072,dermatology,7.0
-M0481,P0105,orthopedic surgery,2.0
-M0482,P0032,primary care,2.0
-M0482,P0096,orthopedic surgery,23.0
-M0482,P0073,dermatology,19.0
-M0482,P0103,orthopedic surgery,19.0
-M0482,P0061,cardiology,4.0
-M0483,P0010,primary care,3.0
-M0483,P0059,cardiology,6.0
-M0483,P0062,dermatology,3.0
-M0483,P0054,cardiology,6.0
-M0484,P0034,primary care,1.0
-M0484,P0066,dermatology,13.0
-M0484,P0093,ob-gyn,3.0
-M0485,P0023,primary care,3.0
-M0485,P0073,dermatology,9.0
-M0485,P0056,cardiology,5.0
-M0485,P0065,dermatology,11.0
-M0486,P0015,primary care,1.0
-M0486,P0075,endocrinology,5.0
-M0486,P0076,endocrinology,14.0
-M0486,P0056,cardiology,5.0
-M0486,P0047,cardiology,11.0
-M0486,P0116,psychiatry,24.0
-M0487,P0001,primary care,3.0
-M0487,P0048,cardiology,7.0
-M0487,P0049,cardiology,11.0
-M0487,P0100,orthopedic surgery,3.0
-M0488,P0022,primary care,4.0
-M0488,P0065,dermatology,8.0
-M0488,P0114,psychiatry,9.0
-M0489,P0032,primary care,5.0
-M0489,P0061,cardiology,3.0
-M0489,P0048,cardiology,4.0
-M0489,P0067,dermatology,13.0
-M0490,P0008,primary care,2.0
-M0490,P0053,cardiology,5.0
-M0490,P0052,cardiology,8.0
-M0490,P0056,cardiology,17.0
-M0490,P0047,cardiology,9.0
-M0491,P0017,primary care,2.0
-M0491,P0108,psychiatry,4.0
-M0491,P0111,psychiatry,6.0
-M0492,P0001,primary care,5.0
-M0492,P0078,endocrinology,0.0
-M0492,P0053,cardiology,23.0
-M0493,P0006,primary care,3.0
-M0493,P0116,psychiatry,5.0
-M0493,P0077,endocrinology,16.0
-M0493,P0051,cardiology,23.0
-M0494,P0001,primary care,3.0
-M0494,P0100,orthopedic surgery,1.0
-M0494,P0086,ob-gyn,21.0
-M0495,P0034,primary care,1.0
-M0495,P0066,dermatology,15.0
-M0495,P0107,orthopedic surgery,5.0
-M0496,P0015,primary care,2.0
-M0496,P0054,cardiology,9.0
-M0496,P0056,cardiology,4.0
-M0497,P0028,primary care,0.0
-M0497,P0093,ob-gyn,2.0
-M0497,P0084,ob-gyn,2.0
-M0497,P0111,psychiatry,3.0
-M0497,P0076,endocrinology,3.0
-M0497,P0094,ob-gyn,9.0
-M0497,P0074,endocrinology,9.0
-M0498,P0020,primary care,4.0
-M0498,P0081,endocrinology,6.0
-M0498,P0054,cardiology,21.0
-M0498,P0109,psychiatry,7.0
-M0498,P0049,cardiology,4.0
-M0498,P0103,orthopedic surgery,2.0
-M0499,P0019,primary care,3.0
-M0499,P0105,orthopedic surgery,1.0
-M0499,P0054,cardiology,7.0
-M0500,P0038,primary care,11.0
-M0500,P0068,dermatology,13.0
-M0500,P0065,dermatology,16.0
-M0501,P0015,primary care,2.0
-M0501,P0052,cardiology,5.0
-M0501,P0120,psychiatry,17.0
-M0502,P0020,primary care,0.0
-M0502,P0055,cardiology,1.0
-M0502,P0049,cardiology,8.0
-M0503,P0001,primary care,5.0
-M0503,P0106,orthopedic surgery,8.0
-M0503,P0090,ob-gyn,3.0
-M0504,P0001,primary care,2.0
-M0504,P0080,endocrinology,8.0
-M0504,P0120,psychiatry,7.0
-M0504,P0061,cardiology,5.0
-M0504,P0100,orthopedic surgery,2.0
-M0504,P0113,psychiatry,4.0
-M0504,P0048,cardiology,4.0
-M0505,P0027,primary care,1.0
-M0505,P0066,dermatology,10.0
-M0505,P0047,cardiology,2.0
-M0506,P0022,primary care,4.0
-M0506,P0088,ob-gyn,4.0
-M0506,P0067,dermatology,3.0
-M0506,P0049,cardiology,6.0
-M0507,P0044,primary care,1.0
-M0507,P0081,endocrinology,9.0
-M0507,P0078,endocrinology,8.0
-M0508,P0023,primary care,4.0
-M0508,P0065,dermatology,12.0
-M0508,P0089,ob-gyn,8.0
-M0509,P0005,primary care,1.0
-M0509,P0059,cardiology,24.0
-M0509,P0090,ob-gyn,13.0
-M0510,P0045,primary care,1.0
-M0510,P0074,endocrinology,2.0
-M0510,P0077,endocrinology,13.0
-M0510,P0047,cardiology,3.0
-M0511,P0001,primary care,2.0
-M0511,P0089,ob-gyn,8.0
-M0511,P0088,ob-gyn,8.0
-M0512,P0004,primary care,3.0
-M0512,P0105,orthopedic surgery,7.0
-M0512,P0059,cardiology,3.0
-M0512,P0075,endocrinology,4.0
-M0513,P0030,primary care,3.0
-M0513,P0097,orthopedic surgery,5.0
-M0513,P0098,orthopedic surgery,4.0
-M0514,P0042,primary care,3.0
-M0514,P0068,dermatology,14.0
-M0514,P0066,dermatology,5.0
-M0515,P0009,primary care,4.0
-M0515,P0085,ob-gyn,6.0
-M0515,P0103,orthopedic surgery,25.0
-M0516,P0022,primary care,3.0
-M0516,P0118,psychiatry,19.0
-M0516,P0055,cardiology,2.0
-M0516,P0078,endocrinology,4.0
-M0517,P0001,primary care,5.0
-M0517,P0061,cardiology,12.0
-M0517,P0049,cardiology,3.0
-M0518,P0031,primary care,6.0
-M0518,P0069,dermatology,7.0
-M0518,P0077,endocrinology,4.0
-M0518,P0107,orthopedic surgery,12.0
-M0519,P0013,primary care,3.0
-M0519,P0118,psychiatry,22.0
-M0519,P0108,psychiatry,11.0
-M0520,P0042,primary care,0.0
-M0520,P0084,ob-gyn,0.0
-M0520,P0094,ob-gyn,7.0
-M0521,P0019,primary care,1.0
-M0521,P0058,cardiology,5.0
-M0521,P0054,cardiology,5.0
-M0521,P0056,cardiology,8.0
-M0522,P0019,primary care,0.0
-M0522,P0105,orthopedic surgery,4.0
-M0522,P0075,endocrinology,7.0
-M0522,P0106,orthopedic surgery,12.0
-M0523,P0020,primary care,0.0
-M0523,P0078,endocrinology,5.0
-M0523,P0077,endocrinology,24.0
-M0523,P0081,endocrinology,6.0
-M0524,P0038,primary care,3.0
-M0524,P0115,psychiatry,5.0
-M0524,P0056,cardiology,8.0
-M0525,P0007,primary care,2.0
-M0525,P0108,psychiatry,4.0
-M0525,P0074,endocrinology,2.0
-M0526,P0038,primary care,3.0
-M0526,P0062,dermatology,10.0
-M0526,P0075,endocrinology,8.0
-M0526,P0068,dermatology,5.0
-M0527,P0013,primary care,4.0
-M0527,P0107,orthopedic surgery,5.0
-M0527,P0054,cardiology,8.0
-M0527,P0058,cardiology,4.0
-M0528,P0032,primary care,5.0
-M0528,P0109,psychiatry,13.0
-M0528,P0100,orthopedic surgery,2.0
-M0529,P0030,primary care,2.0
-M0529,P0114,psychiatry,11.0
-M0529,P0053,cardiology,10.0
-M0530,P0032,primary care,4.0
-M0530,P0067,dermatology,14.0
-M0530,P0061,cardiology,4.0
-M0530,P0079,endocrinology,7.0
-M0531,P0030,primary care,4.0
-M0531,P0049,cardiology,20.0
-M0531,P0052,cardiology,9.0
-M0531,P0056,cardiology,2.0
-M0532,P0001,primary care,1.0
-M0532,P0048,cardiology,7.0
-M0532,P0088,ob-gyn,9.0
-M0533,P0025,primary care,1.0
-M0533,P0059,cardiology,21.0
-M0533,P0073,dermatology,32.0
-M0534,P0004,primary care,6.0
-M0534,P0055,cardiology,12.0
-M0534,P0056,cardiology,3.0
-M0534,P0059,cardiology,6.0
-M0535,P0019,primary care,2.0
-M0535,P0097,orthopedic surgery,7.0
-M0535,P0056,cardiology,7.0
-M0535,P0075,endocrinology,5.0
-M0536,P0043,primary care,1.0
-M0536,P0055,cardiology,6.0
-M0536,P0103,orthopedic surgery,7.0
-M0536,P0049,cardiology,7.0
-M0537,P0031,primary care,4.0
-M0537,P0099,orthopedic surgery,9.0
-M0537,P0053,cardiology,8.0
-M0538,P0020,primary care,2.0
-M0538,P0119,psychiatry,4.0
-M0538,P0114,psychiatry,3.0
-M0539,P0032,primary care,1.0
-M0539,P0079,endocrinology,2.0
-M0539,P0080,endocrinology,2.0
-M0539,P0061,cardiology,3.0
-M0539,P0073,dermatology,16.0
-M0540,P0032,primary care,3.0
-M0540,P0113,psychiatry,10.0
-M0540,P0067,dermatology,13.0
-M0540,P0061,cardiology,3.0
-M0541,P0002,primary care,6.0
-M0541,P0102,orthopedic surgery,6.0
-M0541,P0106,orthopedic surgery,14.0
-M0541,P0072,dermatology,3.0
-M0541,P0111,psychiatry,16.0
-M0541,P0076,endocrinology,18.0
-M0542,P0004,primary care,1.0
-M0542,P0102,orthopedic surgery,11.0
-M0542,P0056,cardiology,4.0
-M0542,P0062,dermatology,4.0
-M0542,P0075,endocrinology,2.0
-M0543,P0022,primary care,4.0
-M0543,P0073,dermatology,2.0
-M0543,P0065,dermatology,2.0
-M0543,P0049,cardiology,2.0
-M0544,P0027,primary care,2.0
-M0544,P0084,ob-gyn,3.0
-M0544,P0047,cardiology,3.0
-M0545,P0008,primary care,8.0
-M0545,P0067,dermatology,32.0
-M0545,P0077,endocrinology,5.0
-M0545,P0094,ob-gyn,6.0
-M0546,P0030,primary care,3.0
-M0546,P0097,orthopedic surgery,5.0
-M0546,P0105,orthopedic surgery,8.0
-M0547,P0001,primary care,5.0
-M0547,P0103,orthopedic surgery,7.0
-M0547,P0090,ob-gyn,7.0
-M0547,P0067,dermatology,4.0
-M0548,P0026,primary care,1.0
-M0548,P0075,endocrinology,10.0
-M0548,P0103,orthopedic surgery,20.0
-M0549,P0036,primary care,4.0
-M0549,P0114,psychiatry,2.0
-M0549,P0120,psychiatry,12.0
-M0550,P0019,primary care,3.0
-M0550,P0072,dermatology,8.0
-M0550,P0105,orthopedic surgery,1.0
-M0551,P0043,primary care,1.0
-M0551,P0065,dermatology,5.0
-M0551,P0062,dermatology,13.0
-M0552,P0001,primary care,5.0
-M0552,P0103,orthopedic surgery,5.0
-M0552,P0100,orthopedic surgery,7.0
-M0553,P0001,primary care,4.0
-M0553,P0078,endocrinology,3.0
-M0553,P0075,endocrinology,18.0
-M0554,P0001,primary care,4.0
-M0554,P0067,dermatology,1.0
-M0554,P0073,dermatology,4.0
-M0555,P0005,primary care,3.0
-M0555,P0048,cardiology,5.0
-M0555,P0100,orthopedic surgery,5.0
-M0555,P0061,cardiology,6.0
-M0556,P0010,primary care,1.0
-M0556,P0115,psychiatry,12.0
-M0556,P0062,dermatology,5.0
-M0557,P0042,primary care,4.0
-M0557,P0081,endocrinology,26.0
-M0557,P0108,psychiatry,9.0
-M0557,P0093,ob-gyn,8.0
-M0558,P0015,primary care,1.0
-M0558,P0098,orthopedic surgery,4.0
-M0558,P0105,orthopedic surgery,2.0
-M0558,P0058,cardiology,10.0
-M0558,P0097,orthopedic surgery,5.0
-M0559,P0019,primary care,4.0
-M0559,P0071,dermatology,5.0
-M0559,P0054,cardiology,4.0
-M0560,P0044,primary care,1.0
-M0560,P0073,dermatology,7.0
-M0560,P0049,cardiology,7.0
-M0561,P0032,primary care,5.0
-M0561,P0100,orthopedic surgery,10.0
-M0561,P0061,cardiology,5.0
-M0562,P0019,primary care,5.0
-M0562,P0054,cardiology,9.0
-M0562,P0071,dermatology,6.0
-M0563,P0042,primary care,3.0
-M0563,P0052,cardiology,8.0
-M0563,P0077,endocrinology,1.0
-M0564,P0025,primary care,0.0
-M0564,P0108,psychiatry,0.0
-M0564,P0097,orthopedic surgery,11.0
-M0565,P0036,primary care,1.0
-M0565,P0056,cardiology,8.0
-M0565,P0114,psychiatry,1.0
-M0566,P0011,primary care,2.0
-M0566,P0111,psychiatry,5.0
-M0566,P0052,cardiology,1.0
-M0567,P0038,primary care,9.0
-M0567,P0056,cardiology,16.0
-M0567,P0068,dermatology,9.0
-M0568,P0013,primary care,5.0
-M0568,P0077,endocrinology,6.0
-M0568,P0054,cardiology,9.0
-M0568,P0099,orthopedic surgery,7.0
-M0568,P0058,cardiology,5.0
-M0568,P0053,cardiology,10.0
-M0569,P0041,primary care,7.0
-M0569,P0059,cardiology,19.0
-M0569,P0066,dermatology,10.0
-M0570,P0023,primary care,4.0
-M0570,P0106,orthopedic surgery,3.0
-M0570,P0072,dermatology,8.0
-M0571,P0005,primary care,2.0
-M0571,P0081,endocrinology,6.0
-M0571,P0113,psychiatry,2.0
-M0572,P0009,primary care,11.0
-M0572,P0047,cardiology,22.0
-M0572,P0077,endocrinology,12.0
-M0572,P0104,orthopedic surgery,3.0
-M0572,P0066,dermatology,10.0
-M0572,P0094,ob-gyn,11.0
-M0573,P0002,primary care,1.0
-M0573,P0108,psychiatry,11.0
-M0573,P0074,endocrinology,11.0
-M0573,P0053,cardiology,6.0
-M0574,P0009,primary care,1.0
-M0574,P0093,ob-gyn,14.0
-M0574,P0094,ob-gyn,3.0
-M0575,P0004,primary care,1.0
-M0575,P0059,cardiology,1.0
-M0575,P0056,cardiology,4.0
-M0575,P0075,endocrinology,2.0
-M0575,P0058,cardiology,9.0
-M0576,P0004,primary care,4.0
-M0576,P0075,endocrinology,3.0
-M0576,P0114,psychiatry,8.0
-M0576,P0105,orthopedic surgery,6.0
-M0577,P0043,primary care,3.0
-M0577,P0055,cardiology,8.0
-M0577,P0081,endocrinology,13.0
-M0577,P0059,cardiology,8.0
-M0578,P0022,primary care,3.0
-M0578,P0088,ob-gyn,3.0
-M0578,P0109,psychiatry,12.0
-M0578,P0055,cardiology,2.0
-M0579,P0030,primary care,4.0
-M0579,P0052,cardiology,7.0
-M0579,P0076,endocrinology,15.0
-M0580,P0020,primary care,4.0
-M0580,P0055,cardiology,3.0
-M0580,P0061,cardiology,13.0
-M0580,P0078,endocrinology,1.0
-M0580,P0049,cardiology,10.0
-M0580,P0103,orthopedic surgery,4.0
-M0581,P0019,primary care,2.0
-M0581,P0073,dermatology,15.0
-M0581,P0105,orthopedic surgery,2.0
-M0582,P0035,primary care,3.0
-M0582,P0077,endocrinology,4.0
-M0582,P0052,cardiology,5.0
-M0583,P0043,primary care,5.0
-M0583,P0049,cardiology,11.0
-M0583,P0089,ob-gyn,9.0
-M0584,P0001,primary care,5.0
-M0584,P0114,psychiatry,10.0
-M0584,P0049,cardiology,7.0
-M0585,P0004,primary care,3.0
-M0585,P0059,cardiology,3.0
-M0585,P0075,endocrinology,4.0
-M0585,P0077,endocrinology,12.0
-M0585,P0056,cardiology,6.0
-M0585,P0097,orthopedic surgery,8.0
-M0586,P0020,primary care,5.0
-M0586,P0103,orthopedic surgery,3.0
-M0586,P0096,orthopedic surgery,11.0
-M0587,P0019,primary care,3.0
-M0587,P0077,endocrinology,12.0
-M0587,P0102,orthopedic surgery,7.0
-M0588,P0038,primary care,3.0
-M0588,P0062,dermatology,4.0
-M0588,P0090,ob-gyn,14.0
-M0589,P0001,primary care,5.0
-M0589,P0096,orthopedic surgery,11.0
-M0589,P0075,endocrinology,17.0
-M0590,P0022,primary care,3.0
-M0590,P0049,cardiology,7.0
-M0590,P0090,ob-gyn,1.0
-M0591,P0015,primary care,2.0
-M0591,P0047,cardiology,12.0
-M0591,P0068,dermatology,7.0
-M0592,P0030,primary care,4.0
-M0592,P0075,endocrinology,4.0
-M0592,P0078,endocrinology,11.0
-M0592,P0097,orthopedic surgery,6.0
-M0593,P0023,primary care,2.0
-M0593,P0081,endocrinology,8.0
-M0593,P0113,psychiatry,12.0
-M0594,P0015,primary care,2.0
-M0594,P0062,dermatology,6.0
-M0594,P0078,endocrinology,13.0
-M0595,P0044,primary care,13.0
-M0595,P0075,endocrinology,15.0
-M0595,P0062,dermatology,15.0
-M0595,P0055,cardiology,18.0
-M0596,P0022,primary care,2.0
-M0596,P0114,psychiatry,7.0
-M0596,P0055,cardiology,1.0
-M0596,P0061,cardiology,15.0
-M0597,P0022,primary care,4.0
-M0597,P0103,orthopedic surgery,2.0
-M0597,P0065,dermatology,6.0
-M0598,P0015,primary care,2.0
-M0598,P0097,orthopedic surgery,2.0
-M0598,P0072,dermatology,4.0
-M0599,P0030,primary care,4.0
-M0599,P0075,endocrinology,2.0
-M0599,P0105,orthopedic surgery,1.0
-M0600,P0032,primary care,4.0
-M0600,P0080,endocrinology,7.0
-M0600,P0094,ob-gyn,42.0
-M0600,P0085,ob-gyn,40.0
+M0149,P0249,dermatology,34.0
+M0149,P0266,ob-gyn,5.0
+M0150,P0075,primary care,3.0
+M0150,P0248,dermatology,21.0
+M0150,P0258,endocrinology,9.0
+M0151,P0058,primary care,2.0
+M0151,P0304,orthopedic surgery,6.0
+M0151,P0245,dermatology,5.0
+M0152,P0146,primary care,0.0
+M0152,P0331,psychiatry,3.0
+M0152,P0245,dermatology,3.0
+M0153,P0146,primary care,1.0
+M0153,P0364,psychiatry,9.0
+M0153,P0308,orthopedic surgery,19.0
+M0154,P0012,primary care,3.0
+M0154,P0249,dermatology,12.0
+M0154,P0298,orthopedic surgery,8.0
+M0155,P0134,primary care,1.0
+M0155,P0258,endocrinology,7.0
+M0155,P0221,cardiology,9.0
+M0155,P0301,orthopedic surgery,2.0
+M0156,P0015,primary care,3.0
+M0156,P0294,orthopedic surgery,5.0
+M0156,P0214,cardiology,5.0
+M0156,P0297,orthopedic surgery,4.0
+M0156,P0192,cardiology,8.0
+M0157,P0083,primary care,4.0
+M0157,P0302,orthopedic surgery,8.0
+M0157,P0214,cardiology,7.0
+M0158,P0020,primary care,2.0
+M0158,P0306,orthopedic surgery,7.0
+M0158,P0307,orthopedic surgery,7.0
+M0159,P0009,primary care,3.0
+M0159,P0237,dermatology,8.0
+M0159,P0308,orthopedic surgery,6.0
+M0160,P0186,primary care,3.0
+M0160,P0237,dermatology,7.0
+M0160,P0238,dermatology,21.0
+M0160,P0241,dermatology,21.0
+M0161,P0007,primary care,2.0
+M0161,P0364,psychiatry,5.0
+M0161,P0238,dermatology,3.0
+M0162,P0014,primary care,3.0
+M0162,P0258,endocrinology,21.0
+M0162,P0245,dermatology,17.0
+M0163,P0154,primary care,1.0
+M0163,P0203,cardiology,24.0
+M0163,P0257,endocrinology,10.0
+M0164,P0186,primary care,4.0
+M0164,P0224,cardiology,10.0
+M0164,P0258,endocrinology,29.0
+M0164,P0237,dermatology,10.0
+M0164,P0203,cardiology,18.0
+M0164,P0241,dermatology,24.0
+M0165,P0016,primary care,5.0
+M0165,P0253,endocrinology,9.0
+M0165,P0294,orthopedic surgery,14.0
+M0166,P0040,primary care,1.0
+M0166,P0295,orthopedic surgery,6.0
+M0166,P0244,dermatology,1.0
+M0166,P0249,dermatology,5.0
+M0166,P0326,psychiatry,3.0
+M0167,P0012,primary care,2.0
+M0167,P0191,cardiology,3.0
+M0167,P0247,dermatology,14.0
+M0167,P0201,cardiology,11.0
+M0168,P0186,primary care,5.0
+M0168,P0208,cardiology,17.0
+M0168,P0237,dermatology,9.0
+M0169,P0186,primary care,1.0
+M0169,P0323,psychiatry,4.0
+M0169,P0347,psychiatry,4.0
+M0170,P0186,primary care,8.0
+M0170,P0303,orthopedic surgery,5.0
+M0170,P0224,cardiology,14.0
+M0171,P0039,primary care,3.0
+M0171,P0340,psychiatry,5.0
+M0171,P0191,cardiology,4.0
+M0172,P0101,primary care,1.0
+M0172,P0354,psychiatry,1.0
+M0172,P0248,dermatology,6.0
+M0172,P0247,dermatology,13.0
+M0172,P0325,psychiatry,8.0
+M0173,P0183,primary care,2.0
+M0173,P0246,dermatology,1.0
+M0173,P0241,dermatology,1.0
+M0174,P0083,primary care,1.0
+M0174,P0276,ob-gyn,17.0
+M0174,P0288,ob-gyn,17.0
+M0175,P0008,primary care,4.0
+M0175,P0213,cardiology,11.0
+M0175,P0248,dermatology,5.0
+M0176,P0186,primary care,4.0
+M0176,P0303,orthopedic surgery,1.0
+M0176,P0237,dermatology,10.0
+M0177,P0035,primary care,4.0
+M0177,P0228,cardiology,4.0
+M0177,P0206,cardiology,6.0
+M0177,P0255,endocrinology,4.0
+M0178,P0012,primary care,4.0
+M0178,P0225,cardiology,17.0
+M0178,P0342,psychiatry,4.0
+M0178,P0237,dermatology,20.0
+M0179,P0065,primary care,1.0
+M0179,P0310,psychiatry,3.0
+M0179,P0304,orthopedic surgery,6.0
+M0180,P0076,primary care,2.0
+M0180,P0247,dermatology,26.0
+M0180,P0219,cardiology,0.0
+M0181,P0081,primary care,2.0
+M0181,P0253,endocrinology,11.0
+M0181,P0249,dermatology,0.0
+M0182,P0016,primary care,2.0
+M0182,P0357,psychiatry,2.0
+M0182,P0332,psychiatry,2.0
+M0183,P0186,primary care,4.0
+M0183,P0217,cardiology,19.0
+M0183,P0308,orthopedic surgery,8.0
+M0183,P0237,dermatology,10.0
+M0184,P0078,primary care,1.0
+M0184,P0257,endocrinology,3.0
+M0184,P0228,cardiology,8.0
+M0185,P0011,primary care,2.0
+M0185,P0298,orthopedic surgery,4.0
+M0185,P0218,cardiology,2.0
+M0186,P0016,primary care,3.0
+M0186,P0191,cardiology,4.0
+M0186,P0273,ob-gyn,11.0
+M0187,P0016,primary care,2.0
+M0187,P0238,dermatology,8.0
+M0187,P0191,cardiology,3.0
+M0188,P0009,primary care,3.0
+M0188,P0237,dermatology,4.0
+M0188,P0355,psychiatry,4.0
+M0189,P0037,primary care,3.0
+M0189,P0281,ob-gyn,7.0
+M0189,P0341,psychiatry,11.0
+M0190,P0005,primary care,3.0
+M0190,P0258,endocrinology,26.0
+M0190,P0315,psychiatry,8.0
+M0191,P0036,primary care,1.0
+M0191,P0305,orthopedic surgery,1.0
+M0191,P0298,orthopedic surgery,1.0
+M0191,P0216,cardiology,12.0
+M0191,P0233,cardiology,1.0
+M0192,P0005,primary care,1.0
+M0192,P0257,endocrinology,17.0
+M0192,P0210,cardiology,1.0
+M0193,P0117,primary care,2.0
+M0193,P0356,psychiatry,3.0
+M0193,P0220,cardiology,3.0
+M0194,P0028,primary care,2.0
+M0194,P0361,psychiatry,2.0
+M0194,P0295,orthopedic surgery,6.0
+M0195,P0039,primary care,2.0
+M0195,P0247,dermatology,16.0
+M0195,P0249,dermatology,17.0
+M0196,P0059,primary care,4.0
+M0196,P0238,dermatology,10.0
+M0196,P0241,dermatology,10.0
+M0197,P0009,primary care,2.0
+M0197,P0208,cardiology,3.0
+M0197,P0360,psychiatry,4.0
+M0198,P0003,primary care,1.0
+M0198,P0224,cardiology,4.0
+M0198,P0199,cardiology,8.0
+M0199,P0169,primary care,3.0
+M0199,P0199,cardiology,6.0
+M0199,P0220,cardiology,17.0
+M0199,P0195,cardiology,6.0
+M0199,P0203,cardiology,6.0
+M0200,P0186,primary care,3.0
+M0200,P0323,psychiatry,4.0
+M0200,P0347,psychiatry,4.0
+M0200,P0254,endocrinology,30.0
+M0201,P0050,primary care,1.0
+M0201,P0245,dermatology,10.0
+M0201,P0297,orthopedic surgery,9.0
+M0202,P0011,primary care,1.0
+M0202,P0295,orthopedic surgery,2.0
+M0202,P0299,orthopedic surgery,5.0
+M0203,P0076,primary care,6.0
+M0203,P0314,psychiatry,6.0
+M0203,P0226,cardiology,6.0
+M0204,P0014,primary care,3.0
+M0204,P0290,ob-gyn,5.0
+M0204,P0274,ob-gyn,4.0
+M0205,P0009,primary care,3.0
+M0205,P0260,ob-gyn,7.0
+M0205,P0246,dermatology,10.0
+M0205,P0273,ob-gyn,4.0
+M0206,P0182,primary care,2.0
+M0206,P0249,dermatology,9.0
+M0206,P0220,cardiology,3.0
+M0207,P0081,primary care,2.0
+M0207,P0255,endocrinology,4.0
+M0207,P0295,orthopedic surgery,3.0
+M0208,P0005,primary care,2.0
+M0208,P0275,ob-gyn,6.0
+M0208,P0306,orthopedic surgery,6.0
+M0208,P0288,ob-gyn,6.0
+M0208,P0305,orthopedic surgery,13.0
+M0209,P0065,primary care,0.0
+M0209,P0308,orthopedic surgery,11.0
+M0209,P0195,cardiology,1.0
+M0209,P0203,cardiology,1.0
+M0210,P0011,primary care,2.0
+M0210,P0299,orthopedic surgery,6.0
+M0210,P0295,orthopedic surgery,1.0
+M0211,P0015,primary care,2.0
+M0211,P0241,dermatology,1.0
+M0211,P0238,dermatology,1.0
+M0212,P0083,primary care,3.0
+M0212,P0246,dermatology,9.0
+M0212,P0301,orthopedic surgery,7.0
+M0212,P0287,ob-gyn,9.0
+M0213,P0029,primary care,1.0
+M0213,P0193,cardiology,3.0
+M0213,P0238,dermatology,3.0
+M0214,P0076,primary care,4.0
+M0214,P0204,cardiology,3.0
+M0214,P0226,cardiology,4.0
+M0215,P0129,primary care,3.0
+M0215,P0302,orthopedic surgery,3.0
+M0215,P0348,psychiatry,8.0
+M0215,P0249,dermatology,24.0
+M0216,P0184,primary care,4.0
+M0216,P0228,cardiology,7.0
+M0216,P0241,dermatology,16.0
+M0216,P0245,dermatology,15.0
+M0216,P0248,dermatology,11.0
+M0216,P0257,endocrinology,4.0
+M0216,P0258,endocrinology,19.0
+M0217,P0062,primary care,5.0
+M0217,P0246,dermatology,7.0
+M0217,P0203,cardiology,5.0
+M0217,P0256,endocrinology,13.0
+M0218,P0058,primary care,4.0
+M0218,P0193,cardiology,12.0
+M0218,P0225,cardiology,11.0
+M0219,P0090,primary care,2.0
+M0219,P0302,orthopedic surgery,4.0
+M0219,P0214,cardiology,5.0
+M0219,P0294,orthopedic surgery,5.0
+M0219,P0225,cardiology,5.0
+M0219,P0250,endocrinology,5.0
+M0220,P0134,primary care,2.0
+M0220,P0217,cardiology,6.0
+M0220,P0299,orthopedic surgery,16.0
+M0221,P0066,primary care,9.0
+M0221,P0224,cardiology,11.0
+M0221,P0250,endocrinology,30.0
+M0222,P0058,primary care,4.0
+M0222,P0301,orthopedic surgery,8.0
+M0222,P0212,cardiology,6.0
+M0223,P0020,primary care,0.0
+M0223,P0244,dermatology,2.0
+M0223,P0249,dermatology,8.0
+M0224,P0085,primary care,2.0
+M0224,P0238,dermatology,9.0
+M0224,P0340,psychiatry,3.0
+M0224,P0191,cardiology,2.0
+M0224,P0265,ob-gyn,15.0
+M0224,P0301,orthopedic surgery,7.0
+M0225,P0009,primary care,3.0
+M0225,P0308,orthopedic surgery,6.0
+M0225,P0330,psychiatry,4.0
+M0226,P0005,primary care,2.0
+M0226,P0210,cardiology,2.0
+M0226,P0326,psychiatry,5.0
+M0227,P0022,primary care,4.0
+M0227,P0244,dermatology,6.0
+M0227,P0210,cardiology,7.0
+M0228,P0117,primary care,1.0
+M0228,P0356,psychiatry,2.0
+M0228,P0298,orthopedic surgery,2.0
+M0229,P0078,primary care,1.0
+M0229,P0257,endocrinology,3.0
+M0229,P0306,orthopedic surgery,15.0
+M0229,P0220,cardiology,8.0
+M0230,P0014,primary care,2.0
+M0230,P0224,cardiology,1.0
+M0230,P0217,cardiology,8.0
+M0230,P0253,endocrinology,25.0
+M0230,P0257,endocrinology,25.0
+M0230,P0256,endocrinology,19.0
+M0230,P0237,dermatology,1.0
+M0231,P0066,primary care,1.0
+M0231,P0237,dermatology,3.0
+M0231,P0308,orthopedic surgery,1.0
+M0231,P0224,cardiology,3.0
+M0231,P0254,endocrinology,24.0
+M0231,P0211,cardiology,11.0
+M0231,P0335,psychiatry,10.0
+M0232,P0183,primary care,2.0
+M0232,P0217,cardiology,4.0
+M0232,P0245,dermatology,2.0
+M0233,P0003,primary care,4.0
+M0233,P0237,dermatology,7.0
+M0233,P0308,orthopedic surgery,5.0
+M0234,P0039,primary care,5.0
+M0234,P0191,cardiology,6.0
+M0234,P0357,psychiatry,5.0
+M0235,P0070,primary care,1.0
+M0235,P0301,orthopedic surgery,6.0
+M0235,P0225,cardiology,1.0
+M0236,P0010,primary care,0.0
+M0236,P0220,cardiology,13.0
+M0236,P0354,psychiatry,6.0
+M0237,P0082,primary care,2.0
+M0237,P0248,dermatology,8.0
+M0237,P0244,dermatology,18.0
+M0238,P0085,primary care,2.0
+M0238,P0191,cardiology,2.0
+M0238,P0332,psychiatry,3.0
+M0238,P0297,orthopedic surgery,9.0
+M0238,P0294,orthopedic surgery,10.0
+M0239,P0065,primary care,1.0
+M0239,P0195,cardiology,2.0
+M0239,P0320,psychiatry,0.0
+M0240,P0081,primary care,1.0
+M0240,P0255,endocrinology,5.0
+M0240,P0306,orthopedic surgery,2.0
+M0241,P0016,primary care,4.0
+M0241,P0245,dermatology,11.0
+M0241,P0298,orthopedic surgery,13.0
+M0242,P0016,primary care,3.0
+M0242,P0297,orthopedic surgery,7.0
+M0242,P0191,cardiology,4.0
+M0243,P0081,primary care,3.0
+M0243,P0253,endocrinology,12.0
+M0243,P0305,orthopedic surgery,7.0
+M0244,P0034,primary care,1.0
+M0244,P0255,endocrinology,10.0
+M0244,P0345,psychiatry,2.0
+M0245,P0029,primary care,2.0
+M0245,P0279,ob-gyn,6.0
+M0245,P0192,cardiology,4.0
+M0245,P0272,ob-gyn,5.0
+M0245,P0271,ob-gyn,6.0
+M0246,P0184,primary care,3.0
+M0246,P0249,dermatology,8.0
+M0246,P0253,endocrinology,3.0
+M0247,P0183,primary care,3.0
+M0247,P0241,dermatology,2.0
+M0247,P0301,orthopedic surgery,4.0
+M0248,P0065,primary care,1.0
+M0248,P0336,psychiatry,3.0
+M0248,P0273,ob-gyn,2.0
+M0249,P0039,primary care,3.0
+M0249,P0256,endocrinology,7.0
+M0249,P0245,dermatology,8.0
+M0250,P0002,primary care,0.0
+M0250,P0197,cardiology,18.0
+M0250,P0226,cardiology,2.0
+M0250,P0231,cardiology,0.0
+M0251,P0076,primary care,5.0
+M0251,P0257,endocrinology,37.0
+M0251,P0204,cardiology,4.0
+M0252,P0142,primary care,2.0
+M0252,P0257,endocrinology,11.0
+M0252,P0299,orthopedic surgery,16.0
+M0252,P0248,dermatology,4.0
+M0253,P0037,primary care,2.0
+M0253,P0232,cardiology,6.0
+M0253,P0216,cardiology,2.0
+M0253,P0255,endocrinology,13.0
+M0253,P0363,psychiatry,4.0
+M0254,P0063,primary care,4.0
+M0254,P0254,endocrinology,5.0
+M0254,P0301,orthopedic surgery,8.0
+M0255,P0168,primary care,3.0
+M0255,P0353,psychiatry,10.0
+M0255,P0319,psychiatry,6.0
+M0256,P0186,primary care,3.0
+M0256,P0274,ob-gyn,7.0
+M0256,P0279,ob-gyn,27.0
+M0257,P0008,primary care,2.0
+M0257,P0210,cardiology,24.0
+M0257,P0201,cardiology,13.0
+M0257,P0305,orthopedic surgery,13.0
+M0258,P0005,primary care,1.0
+M0258,P0249,dermatology,4.0
+M0258,P0209,cardiology,9.0
+M0259,P0169,primary care,1.0
+M0259,P0256,endocrinology,4.0
+M0259,P0192,cardiology,4.0
+M0260,P0011,primary care,4.0
+M0260,P0247,dermatology,3.0
+M0260,P0249,dermatology,2.0
+M0261,P0128,primary care,1.0
+M0261,P0223,cardiology,9.0
+M0261,P0211,cardiology,6.0
+M0262,P0058,primary care,2.0
+M0262,P0256,endocrinology,8.0
+M0262,P0284,ob-gyn,8.0
+M0263,P0058,primary care,4.0
+M0263,P0203,cardiology,6.0
+M0263,P0238,dermatology,8.0
+M0264,P0002,primary care,2.0
+M0264,P0280,ob-gyn,24.0
+M0264,P0306,orthopedic surgery,24.0
+M0265,P0078,primary care,5.0
+M0265,P0305,orthopedic surgery,8.0
+M0265,P0359,psychiatry,5.0
+M0266,P0034,primary care,1.0
+M0266,P0222,cardiology,1.0
+M0266,P0244,dermatology,2.0
+M0266,P0249,dermatology,6.0
+M0266,P0197,cardiology,1.0
+M0266,P0307,orthopedic surgery,7.0
+M0267,P0082,primary care,2.0
+M0267,P0233,cardiology,6.0
+M0267,P0305,orthopedic surgery,6.0
+M0268,P0020,primary care,3.0
+M0268,P0341,psychiatry,4.0
+M0268,P0280,ob-gyn,4.0
+M0268,P0265,ob-gyn,4.0
+M0269,P0063,primary care,3.0
+M0269,P0256,endocrinology,3.0
+M0269,P0301,orthopedic surgery,7.0
+M0270,P0186,primary care,1.0
+M0270,P0237,dermatology,7.0
+M0270,P0238,dermatology,21.0
+M0270,P0290,ob-gyn,6.0
+M0270,P0347,psychiatry,4.0
+M0271,P0062,primary care,5.0
+M0271,P0254,endocrinology,14.0
+M0271,P0310,psychiatry,4.0
+M0271,P0208,cardiology,5.0
+M0271,P0214,cardiology,12.0
+M0271,P0250,endocrinology,12.0
+M0272,P0009,primary care,3.0
+M0272,P0319,psychiatry,6.0
+M0272,P0250,endocrinology,13.0
+M0272,P0212,cardiology,4.0
+M0272,P0294,orthopedic surgery,13.0
+M0272,P0238,dermatology,8.0
+M0273,P0078,primary care,5.0
+M0273,P0275,ob-gyn,19.0
+M0273,P0266,ob-gyn,17.0
+M0274,P0009,primary care,1.0
+M0274,P0256,endocrinology,14.0
+M0274,P0237,dermatology,6.0
+M0275,P0134,primary care,0.0
+M0275,P0246,dermatology,3.0
+M0275,P0203,cardiology,7.0
+M0276,P0059,primary care,3.0
+M0276,P0272,ob-gyn,4.0
+M0276,P0203,cardiology,3.0
+M0277,P0009,primary care,3.0
+M0277,P0217,cardiology,3.0
+M0277,P0310,psychiatry,5.0
+M0278,P0035,primary care,3.0
+M0278,P0306,orthopedic surgery,6.0
+M0278,P0253,endocrinology,6.0
+M0278,P0325,psychiatry,3.0
+M0279,P0186,primary care,4.0
+M0279,P0193,cardiology,30.0
+M0279,P0347,psychiatry,3.0
+M0280,P0081,primary care,1.0
+M0280,P0257,endocrinology,12.0
+M0280,P0281,ob-gyn,2.0
+M0281,P0083,primary care,2.0
+M0281,P0348,psychiatry,3.0
+M0281,P0192,cardiology,2.0
+M0282,P0058,primary care,3.0
+M0282,P0358,psychiatry,16.0
+M0282,P0208,cardiology,5.0
+M0282,P0241,dermatology,7.0
+M0283,P0028,primary care,2.0
+M0283,P0197,cardiology,4.0
+M0283,P0221,cardiology,21.0
+M0283,P0202,cardiology,4.0
+M0283,P0207,cardiology,8.0
+M0283,P0255,endocrinology,9.0
+M0284,P0101,primary care,1.0
+M0284,P0305,orthopedic surgery,8.0
+M0284,P0253,endocrinology,3.0
+M0284,P0192,cardiology,17.0
+M0285,P0015,primary care,2.0
+M0285,P0195,cardiology,7.0
+M0285,P0284,ob-gyn,5.0
+M0286,P0085,primary care,1.0
+M0286,P0297,orthopedic surgery,8.0
+M0286,P0342,psychiatry,2.0
+M0286,P0245,dermatology,9.0
+M0287,P0014,primary care,4.0
+M0287,P0319,psychiatry,7.0
+M0287,P0211,cardiology,9.0
+M0287,P0217,cardiology,6.0
+M0288,P0083,primary care,2.0
+M0288,P0241,dermatology,8.0
+M0288,P0238,dermatology,8.0
+M0288,P0244,dermatology,21.0
+M0289,P0034,primary care,2.0
+M0289,P0247,dermatology,8.0
+M0289,P0202,cardiology,4.0
+M0289,P0306,orthopedic surgery,6.0
+M0289,P0307,orthopedic surgery,10.0
+M0289,P0295,orthopedic surgery,8.0
+M0290,P0063,primary care,3.0
+M0290,P0315,psychiatry,18.0
+M0290,P0302,orthopedic surgery,7.0
+M0291,P0066,primary care,3.0
+M0291,P0303,orthopedic surgery,4.0
+M0291,P0224,cardiology,5.0
+M0291,P0199,cardiology,13.0
+M0291,P0237,dermatology,5.0
+M0292,P0005,primary care,2.0
+M0292,P0363,psychiatry,0.0
+M0292,P0247,dermatology,4.0
+M0293,P0005,primary care,1.0
+M0293,P0244,dermatology,6.0
+M0293,P0249,dermatology,4.0
+M0294,P0146,primary care,1.0
+M0294,P0284,ob-gyn,3.0
+M0294,P0250,endocrinology,2.0
+M0295,P0039,primary care,3.0
+M0295,P0357,psychiatry,3.0
+M0295,P0325,psychiatry,12.0
+M0296,P0016,primary care,5.0
+M0296,P0298,orthopedic surgery,8.0
+M0296,P0257,endocrinology,5.0
+M0297,P0031,primary care,2.0
+M0297,P0262,ob-gyn,3.0
+M0297,P0281,ob-gyn,3.0
+M0298,P0169,primary care,2.0
+M0298,P0192,cardiology,3.0
+M0298,P0279,ob-gyn,7.0
+M0299,P0011,primary care,1.0
+M0299,P0207,cardiology,6.0
+M0299,P0253,endocrinology,10.0
+M0299,P0307,orthopedic surgery,6.0
+M0299,P0247,dermatology,2.0
+M0300,P0074,primary care,7.0
+M0300,P0319,psychiatry,9.0
+M0300,P0224,cardiology,9.0
+M0301,P0062,primary care,2.0
+M0301,P0241,dermatology,4.0
+M0301,P0238,dermatology,4.0
+M0302,P0039,primary care,2.0
+M0302,P0191,cardiology,3.0
+M0302,P0294,orthopedic surgery,13.0
+M0303,P0059,primary care,0.0
+M0303,P0237,dermatology,8.0
+M0303,P0308,orthopedic surgery,10.0
+M0304,P0040,primary care,2.0
+M0304,P0198,cardiology,3.0
+M0304,P0197,cardiology,3.0
+M0304,P0244,dermatology,2.0
+M0305,P0020,primary care,3.0
+M0305,P0244,dermatology,3.0
+M0305,P0249,dermatology,9.0
+M0306,P0016,primary care,1.0
+M0306,P0359,psychiatry,11.0
+M0306,P0245,dermatology,10.0
+M0306,P0256,endocrinology,9.0
+M0307,P0036,primary care,1.0
+M0307,P0249,dermatology,7.0
+M0307,P0255,endocrinology,1.0
+M0308,P0034,primary care,1.0
+M0308,P0307,orthopedic surgery,7.0
+M0308,P0244,dermatology,2.0
+M0308,P0306,orthopedic surgery,5.0
+M0309,P0063,primary care,1.0
+M0309,P0297,orthopedic surgery,5.0
+M0309,P0304,orthopedic surgery,5.0
+M0310,P0009,primary care,2.0
+M0310,P0335,psychiatry,4.0
+M0310,P0297,orthopedic surgery,11.0
+M0311,P0146,primary care,2.0
+M0311,P0203,cardiology,8.0
+M0311,P0297,orthopedic surgery,6.0
+M0311,P0305,orthopedic surgery,23.0
+M0312,P0037,primary care,2.0
+M0312,P0202,cardiology,8.0
+M0312,P0197,cardiology,8.0
+M0312,P0288,ob-gyn,6.0
+M0313,P0062,primary care,1.0
+M0313,P0245,dermatology,4.0
+M0313,P0241,dermatology,5.0
+M0313,P0211,cardiology,3.0
+M0314,P0076,primary care,4.0
+M0314,P0231,cardiology,2.0
+M0314,P0219,cardiology,2.0
+M0314,P0229,cardiology,4.0
+M0314,P0204,cardiology,5.0
+M0315,P0058,primary care,1.0
+M0315,P0241,dermatology,5.0
+M0315,P0228,cardiology,18.0
+M0316,P0006,primary care,0.0
+M0316,P0280,ob-gyn,0.0
+M0316,P0275,ob-gyn,0.0
+M0317,P0066,primary care,5.0
+M0317,P0290,ob-gyn,6.0
+M0317,P0274,ob-gyn,5.0
+M0318,P0083,primary care,3.0
+M0318,P0193,cardiology,3.0
+M0318,P0192,cardiology,3.0
+M0319,P0066,primary care,7.0
+M0319,P0319,psychiatry,9.0
+M0319,P0320,psychiatry,19.0
+M0320,P0034,primary care,3.0
+M0320,P0306,orthopedic surgery,7.0
+M0320,P0202,cardiology,5.0
+M0321,P0022,primary care,2.0
+M0321,P0258,endocrinology,28.0
+M0321,P0264,ob-gyn,11.0
+M0322,P0168,primary care,2.0
+M0322,P0237,dermatology,3.0
+M0322,P0308,orthopedic surgery,5.0
+M0323,P0007,primary care,2.0
+M0323,P0241,dermatology,5.0
+M0323,P0255,endocrinology,18.0
+M0324,P0010,primary care,1.0
+M0324,P0257,endocrinology,9.0
+M0324,P0248,dermatology,0.0
+M0325,P0011,primary care,1.0
+M0325,P0233,cardiology,5.0
+M0325,P0198,cardiology,8.0
+M0325,P0232,cardiology,2.0
+M0325,P0264,ob-gyn,2.0
+M0326,P0029,primary care,2.0
+M0326,P0254,endocrinology,7.0
+M0326,P0357,psychiatry,6.0
+M0326,P0193,cardiology,2.0
+M0326,P0214,cardiology,7.0
+M0327,P0076,primary care,4.0
+M0327,P0219,cardiology,4.0
+M0327,P0226,cardiology,4.0
+M0327,P0306,orthopedic surgery,20.0
+M0327,P0253,endocrinology,32.0
+M0327,P0314,psychiatry,4.0
+M0328,P0075,primary care,0.0
+M0328,P0332,psychiatry,1.0
+M0328,P0202,cardiology,21.0
+M0329,P0002,primary care,6.0
+M0329,P0314,psychiatry,8.0
+M0329,P0307,orthopedic surgery,20.0
+M0330,P0040,primary care,0.0
+M0330,P0255,endocrinology,12.0
+M0330,P0244,dermatology,0.0
+M0330,P0276,ob-gyn,5.0
+M0330,P0361,psychiatry,3.0
+M0331,P0082,primary care,4.0
+M0331,P0212,cardiology,17.0
+M0331,P0257,endocrinology,3.0
+M0332,P0078,primary care,3.0
+M0332,P0248,dermatology,6.0
+M0332,P0305,orthopedic surgery,8.0
+M0333,P0119,primary care,1.0
+M0333,P0281,ob-gyn,1.0
+M0333,P0345,psychiatry,2.0
+M0334,P0117,primary care,0.0
+M0334,P0233,cardiology,1.0
+M0334,P0255,endocrinology,1.0
+M0335,P0182,primary care,1.0
+M0335,P0281,ob-gyn,9.0
+M0335,P0298,orthopedic surgery,2.0
+M0335,P0255,endocrinology,2.0
+M0336,P0062,primary care,1.0
+M0336,P0225,cardiology,6.0
+M0336,P0209,cardiology,19.0
+M0336,P0198,cardiology,31.0
+M0336,P0193,cardiology,7.0
+M0337,P0020,primary care,1.0
+M0337,P0307,orthopedic surgery,4.0
+M0337,P0306,orthopedic surgery,8.0
+M0337,P0202,cardiology,2.0
+M0338,P0075,primary care,0.0
+M0338,P0342,psychiatry,1.0
+M0338,P0301,orthopedic surgery,7.0
+M0339,P0065,primary care,3.0
+M0339,P0212,cardiology,4.0
+M0339,P0301,orthopedic surgery,10.0
+M0339,P0310,psychiatry,3.0
+M0340,P0081,primary care,2.0
+M0340,P0264,ob-gyn,1.0
+M0340,P0267,ob-gyn,5.0
+M0340,P0276,ob-gyn,3.0
+M0341,P0081,primary care,1.0
+M0341,P0210,cardiology,6.0
+M0341,P0247,dermatology,0.0
+M0342,P0134,primary care,0.0
+M0342,P0246,dermatology,3.0
+M0342,P0297,orthopedic surgery,1.0
+M0343,P0046,primary care,1.0
+M0343,P0258,endocrinology,3.0
+M0343,P0256,endocrinology,4.0
+M0343,P0284,ob-gyn,4.0
+M0343,P0212,cardiology,8.0
+M0344,P0059,primary care,1.0
+M0344,P0238,dermatology,7.0
+M0344,P0237,dermatology,7.0
+M0345,P0184,primary care,4.0
+M0345,P0265,ob-gyn,14.0
+M0345,P0339,psychiatry,7.0
+M0346,P0020,primary care,5.0
+M0346,P0283,ob-gyn,13.0
+M0346,P0291,ob-gyn,8.0
+M0347,P0186,primary care,2.0
+M0347,P0224,cardiology,4.0
+M0347,P0237,dermatology,4.0
+M0347,P0212,cardiology,12.0
+M0348,P0075,primary care,0.0
+M0348,P0233,cardiology,10.0
+M0348,P0191,cardiology,0.0
+M0348,P0301,orthopedic surgery,7.0
+M0349,P0011,primary care,3.0
+M0349,P0334,psychiatry,2.0
+M0349,P0299,orthopedic surgery,3.0
+M0350,P0015,primary care,2.0
+M0350,P0357,psychiatry,9.0
+M0350,P0192,cardiology,5.0
+M0351,P0020,primary care,4.0
+M0351,P0253,endocrinology,21.0
+M0351,P0244,dermatology,4.0
+M0352,P0009,primary care,1.0
+M0352,P0206,cardiology,25.0
+M0352,P0246,dermatology,6.0
+M0352,P0360,psychiatry,3.0
+M0352,P0208,cardiology,2.0
+M0353,P0034,primary care,1.0
+M0353,P0198,cardiology,3.0
+M0353,P0289,ob-gyn,5.0
+M0353,P0247,dermatology,7.0
+M0353,P0276,ob-gyn,5.0
+M0354,P0183,primary care,1.0
+M0354,P0246,dermatology,2.0
+M0354,P0223,cardiology,7.0
+M0355,P0081,primary care,2.0
+M0355,P0317,psychiatry,2.0
+M0355,P0356,psychiatry,6.0
+M0356,P0134,primary care,0.0
+M0356,P0261,ob-gyn,7.0
+M0356,P0253,endocrinology,17.0
+M0357,P0011,primary care,3.0
+M0357,P0283,ob-gyn,3.0
+M0357,P0328,psychiatry,1.0
+M0358,P0016,primary care,2.0
+M0358,P0284,ob-gyn,14.0
+M0358,P0238,dermatology,10.0
+M0359,P0050,primary care,3.0
+M0359,P0342,psychiatry,3.0
+M0359,P0247,dermatology,13.0
+M0359,P0340,psychiatry,3.0
+M0360,P0063,primary care,1.0
+M0360,P0238,dermatology,7.0
+M0360,P0364,psychiatry,1.0
+M0360,P0245,dermatology,6.0
+M0360,P0256,endocrinology,5.0
+M0360,P0192,cardiology,1.0
+M0361,P0075,primary care,1.0
+M0361,P0254,endocrinology,3.0
+M0361,P0245,dermatology,9.0
+M0361,P0256,endocrinology,6.0
+M0361,P0244,dermatology,19.0
+M0362,P0083,primary care,4.0
+M0362,P0297,orthopedic surgery,8.0
+M0362,P0304,orthopedic surgery,8.0
+M0362,P0192,cardiology,4.0
+M0362,P0256,endocrinology,4.0
+M0363,P0182,primary care,2.0
+M0363,P0325,psychiatry,3.0
+M0363,P0305,orthopedic surgery,3.0
+M0363,P0220,cardiology,3.0
+M0363,P0299,orthopedic surgery,3.0
+M0363,P0209,cardiology,4.0
+M0364,P0062,primary care,2.0
+M0364,P0195,cardiology,4.0
+M0364,P0258,endocrinology,7.0
+M0364,P0320,psychiatry,2.0
+M0364,P0211,cardiology,4.0
+M0364,P0228,cardiology,19.0
+M0365,P0040,primary care,1.0
+M0365,P0295,orthopedic surgery,6.0
+M0365,P0244,dermatology,1.0
+M0365,P0249,dermatology,5.0
+M0366,P0065,primary care,2.0
+M0366,P0241,dermatology,5.0
+M0366,P0266,ob-gyn,3.0
+M0366,P0256,endocrinology,11.0
+M0366,P0246,dermatology,5.0
+M0367,P0020,primary care,2.0
+M0367,P0361,psychiatry,5.0
+M0367,P0244,dermatology,2.0
+M0368,P0081,primary care,0.0
+M0368,P0198,cardiology,7.0
+M0368,P0247,dermatology,1.0
+M0369,P0071,primary care,1.0
+M0369,P0306,orthopedic surgery,2.0
+M0369,P0307,orthopedic surgery,6.0
+M0369,P0298,orthopedic surgery,7.0
+M0370,P0082,primary care,2.0
+M0370,P0209,cardiology,9.0
+M0370,P0220,cardiology,8.0
+M0370,P0359,psychiatry,3.0
+M0371,P0071,primary care,2.0
+M0371,P0295,orthopedic surgery,5.0
+M0371,P0307,orthopedic surgery,7.0
+M0372,P0031,primary care,2.0
+M0372,P0220,cardiology,6.0
+M0372,P0218,cardiology,4.0
+M0372,P0255,endocrinology,6.0
+M0372,P0232,cardiology,5.0
+M0372,P0209,cardiology,5.0
+M0373,P0062,primary care,4.0
+M0373,P0258,endocrinology,11.0
+M0373,P0336,psychiatry,5.0
+M0374,P0134,primary care,0.0
+M0374,P0308,orthopedic surgery,17.0
+M0374,P0336,psychiatry,8.0
+M0375,P0133,primary care,3.0
+M0375,P0268,ob-gyn,6.0
+M0375,P0207,cardiology,10.0
+M0376,P0076,primary care,1.0
+M0376,P0231,cardiology,3.0
+M0376,P0226,cardiology,1.0
+M0377,P0029,primary care,1.0
+M0377,P0245,dermatology,2.0
+M0377,P0193,cardiology,3.0
+M0378,P0063,primary care,1.0
+M0378,P0258,endocrinology,8.0
+M0378,P0225,cardiology,8.0
+M0379,P0063,primary care,3.0
+M0379,P0256,endocrinology,1.0
+M0379,P0193,cardiology,3.0
+M0379,P0245,dermatology,6.0
+M0379,P0246,dermatology,7.0
+M0380,P0029,primary care,2.0
+M0380,P0297,orthopedic surgery,4.0
+M0380,P0238,dermatology,6.0
+M0380,P0245,dermatology,5.0
+M0381,P0186,primary care,0.0
+M0381,P0303,orthopedic surgery,3.0
+M0381,P0237,dermatology,6.0
+M0382,P0168,primary care,2.0
+M0382,P0350,psychiatry,10.0
+M0382,P0254,endocrinology,22.0
+M0382,P0237,dermatology,1.0
+M0383,P0058,primary care,2.0
+M0383,P0241,dermatology,6.0
+M0383,P0192,cardiology,6.0
+M0384,P0005,primary care,1.0
+M0384,P0295,orthopedic surgery,7.0
+M0384,P0349,psychiatry,6.0
+M0385,P0005,primary care,1.0
+M0385,P0207,cardiology,1.0
+M0385,P0244,dermatology,4.0
+M0386,P0184,primary care,2.0
+M0386,P0253,endocrinology,2.0
+M0386,P0199,cardiology,20.0
+M0387,P0169,primary care,3.0
+M0387,P0238,dermatology,8.0
+M0387,P0237,dermatology,14.0
+M0388,P0020,primary care,2.0
+M0388,P0232,cardiology,5.0
+M0388,P0202,cardiology,1.0
+M0389,P0002,primary care,4.0
+M0389,P0327,psychiatry,6.0
+M0389,P0244,dermatology,19.0
+M0389,P0285,ob-gyn,6.0
+M0390,P0169,primary care,0.0
+M0390,P0301,orthopedic surgery,3.0
+M0390,P0254,endocrinology,6.0
+M0390,P0256,endocrinology,3.0
+M0390,P0214,cardiology,8.0
+M0390,P0250,endocrinology,8.0
+M0390,P0258,endocrinology,8.0
+M0391,P0076,primary care,4.0
+M0391,P0229,cardiology,4.0
+M0391,P0204,cardiology,3.0
+M0392,P0117,primary care,2.0
+M0392,P0299,orthopedic surgery,3.0
+M0392,P0255,endocrinology,3.0
+M0393,P0016,primary care,4.0
+M0393,P0281,ob-gyn,14.0
+M0393,P0340,psychiatry,4.0
+M0394,P0065,primary care,3.0
+M0394,P0193,cardiology,14.0
+M0394,P0248,dermatology,21.0
+M0395,P0058,primary care,2.0
+M0395,P0257,endocrinology,14.0
+M0395,P0287,ob-gyn,10.0
+M0395,P0258,endocrinology,9.0
+M0396,P0003,primary care,3.0
+M0396,P0305,orthopedic surgery,31.0
+M0396,P0250,endocrinology,19.0
+M0396,P0208,cardiology,8.0
+M0397,P0008,primary care,1.0
+M0397,P0324,psychiatry,14.0
+M0397,P0354,psychiatry,7.0
+M0398,P0012,primary care,2.0
+M0398,P0201,cardiology,7.0
+M0398,P0191,cardiology,3.0
+M0399,P0009,primary care,1.0
+M0399,P0353,psychiatry,4.0
+M0399,P0257,endocrinology,20.0
+M0399,P0355,psychiatry,2.0
+M0400,P0029,primary care,3.0
+M0400,P0254,endocrinology,4.0
+M0400,P0193,cardiology,3.0
+M0401,P0083,primary care,2.0
+M0401,P0192,cardiology,2.0
+M0401,P0256,endocrinology,6.0
+M0402,P0085,primary care,1.0
+M0402,P0254,endocrinology,3.0
+M0402,P0253,endocrinology,12.0
+M0402,P0249,dermatology,15.0
+M0403,P0016,primary care,1.0
+M0403,P0212,cardiology,15.0
+M0403,P0301,orthopedic surgery,9.0
+M0403,P0191,cardiology,2.0
+M0404,P0075,primary care,2.0
+M0404,P0305,orthopedic surgery,12.0
+M0404,P0255,endocrinology,12.0
+M0405,P0002,primary care,1.0
+M0405,P0226,cardiology,1.0
+M0405,P0219,cardiology,1.0
+M0405,P0244,dermatology,18.0
+M0405,P0254,endocrinology,40.0
+M0405,P0249,dermatology,24.0
+M0406,P0186,primary care,0.0
+M0406,P0303,orthopedic surgery,3.0
+M0406,P0203,cardiology,14.0
+M0407,P0066,primary care,8.0
+M0407,P0224,cardiology,10.0
+M0407,P0254,endocrinology,31.0
+M0407,P0237,dermatology,10.0
+M0407,P0358,psychiatry,5.0
+M0408,P0078,primary care,0.0
+M0408,P0298,orthopedic surgery,7.0
+M0408,P0359,psychiatry,0.0
+M0409,P0184,primary care,4.0
+M0409,P0253,endocrinology,4.0
+M0409,P0206,cardiology,7.0
+M0409,P0232,cardiology,8.0
+M0409,P0211,cardiology,22.0
+M0409,P0257,endocrinology,4.0
+M0410,P0006,primary care,0.0
+M0410,P0247,dermatology,2.0
+M0410,P0295,orthopedic surgery,2.0
+M0411,P0183,primary care,1.0
+M0411,P0325,psychiatry,17.0
+M0411,P0238,dermatology,2.0
+M0411,P0250,endocrinology,5.0
+M0411,P0258,endocrinology,5.0
+M0412,P0039,primary care,4.0
+M0412,P0297,orthopedic surgery,8.0
+M0412,P0245,dermatology,9.0
+M0413,P0058,primary care,1.0
+M0413,P0360,psychiatry,4.0
+M0413,P0355,psychiatry,3.0
+M0414,P0076,primary care,1.0
+M0414,P0253,endocrinology,35.0
+M0414,P0226,cardiology,1.0
+M0415,P0090,primary care,2.0
+M0415,P0358,psychiatry,23.0
+M0415,P0223,cardiology,1.0
+M0416,P0184,primary care,3.0
+M0416,P0304,orthopedic surgery,15.0
+M0416,P0245,dermatology,16.0
+M0417,P0130,primary care,0.0
+M0417,P0223,cardiology,2.0
+M0417,P0221,cardiology,2.0
+M0418,P0059,primary care,1.0
+M0418,P0273,ob-gyn,1.0
+M0418,P0199,cardiology,1.0
+M0419,P0146,primary care,3.0
+M0419,P0211,cardiology,7.0
+M0419,P0241,dermatology,5.0
+M0420,P0014,primary care,4.0
+M0420,P0290,ob-gyn,6.0
+M0420,P0224,cardiology,3.0
+M0421,P0059,primary care,1.0
+M0421,P0212,cardiology,1.0
+M0421,P0250,endocrinology,12.0
+M0421,P0258,endocrinology,12.0
+M0422,P0020,primary care,1.0
+M0422,P0356,psychiatry,13.0
+M0422,P0222,cardiology,2.0
+M0422,P0307,orthopedic surgery,4.0
+M0423,P0028,primary care,2.0
+M0423,P0198,cardiology,2.0
+M0423,P0253,endocrinology,18.0
+M0424,P0035,primary care,1.0
+M0424,P0233,cardiology,1.0
+M0424,P0209,cardiology,2.0
+M0425,P0007,primary care,4.0
+M0425,P0250,endocrinology,4.0
+M0425,P0256,endocrinology,3.0
+M0425,P0254,endocrinology,12.0
+M0426,P0029,primary care,1.0
+M0426,P0301,orthopedic surgery,3.0
+M0426,P0256,endocrinology,1.0
+M0426,P0192,cardiology,3.0
+M0426,P0250,endocrinology,6.0
+M0426,P0364,psychiatry,3.0
+M0426,P0246,dermatology,5.0
+M0427,P0078,primary care,2.0
+M0427,P0213,cardiology,9.0
+M0427,P0220,cardiology,9.0
+M0428,P0065,primary care,2.0
+M0428,P0260,ob-gyn,0.0
+M0428,P0266,ob-gyn,3.0
+M0429,P0074,primary care,2.0
+M0429,P0308,orthopedic surgery,2.0
+M0429,P0335,psychiatry,9.0
+M0430,P0071,primary care,0.0
+M0430,P0244,dermatology,4.0
+M0430,P0202,cardiology,5.0
+M0431,P0186,primary care,2.0
+M0431,P0237,dermatology,6.0
+M0431,P0350,psychiatry,5.0
+M0432,P0002,primary care,3.0
+M0432,P0295,orthopedic surgery,29.0
+M0432,P0244,dermatology,22.0
+M0433,P0014,primary care,3.0
+M0433,P0308,orthopedic surgery,4.0
+M0433,P0301,orthopedic surgery,18.0
+M0434,P0012,primary care,5.0
+M0434,P0253,endocrinology,5.0
+M0434,P0246,dermatology,15.0
+M0434,P0238,dermatology,15.0
+M0435,P0133,primary care,3.0
+M0435,P0325,psychiatry,5.0
+M0435,P0206,cardiology,3.0
+M0436,P0076,primary care,3.0
+M0436,P0255,endocrinology,30.0
+M0436,P0229,cardiology,3.0
+M0436,P0285,ob-gyn,3.0
+M0437,P0029,primary care,2.0
+M0437,P0331,psychiatry,7.0
+M0437,P0301,orthopedic surgery,2.0
+M0438,P0040,primary care,0.0
+M0438,P0197,cardiology,1.0
+M0438,P0255,endocrinology,12.0
+M0438,P0198,cardiology,1.0
+M0439,P0184,primary care,2.0
+M0439,P0245,dermatology,17.0
+M0439,P0228,cardiology,3.0
+M0440,P0062,primary care,1.0
+M0440,P0245,dermatology,4.0
+M0440,P0353,psychiatry,1.0
+M0441,P0074,primary care,1.0
+M0441,P0308,orthopedic surgery,1.0
+M0441,P0303,orthopedic surgery,6.0
+M0442,P0040,primary care,1.0
+M0442,P0255,endocrinology,11.0
+M0442,P0197,cardiology,2.0
+M0443,P0068,primary care,2.0
+M0443,P0255,endocrinology,27.0
+M0443,P0229,cardiology,2.0
+M0443,P0285,ob-gyn,4.0
+M0444,P0065,primary care,0.0
+M0444,P0273,ob-gyn,1.0
+M0444,P0335,psychiatry,2.0
+M0445,P0070,primary care,0.0
+M0445,P0318,psychiatry,3.0
+M0445,P0249,dermatology,26.0
+M0446,P0087,primary care,3.0
+M0446,P0195,cardiology,3.0
+M0446,P0211,cardiology,3.0
+M0447,P0010,primary care,2.0
+M0447,P0209,cardiology,14.0
+M0447,P0257,endocrinology,8.0
+M0447,P0228,cardiology,13.0
+M0447,P0213,cardiology,13.0
+M0447,P0232,cardiology,20.0
+M0447,P0206,cardiology,15.0
+M0448,P0062,primary care,1.0
+M0448,P0258,endocrinology,6.0
+M0448,P0241,dermatology,3.0
+M0449,P0083,primary care,3.0
+M0449,P0245,dermatology,8.0
+M0449,P0247,dermatology,17.0
+M0450,P0009,primary care,4.0
+M0450,P0237,dermatology,7.0
+M0450,P0295,orthopedic surgery,29.0
+M0451,P0078,primary care,2.0
+M0451,P0253,endocrinology,4.0
+M0451,P0297,orthopedic surgery,18.0
+M0451,P0238,dermatology,20.0
+M0452,P0020,primary care,2.0
+M0452,P0244,dermatology,4.0
+M0452,P0202,cardiology,3.0
+M0453,P0016,primary care,2.0
+M0453,P0268,ob-gyn,18.0
+M0453,P0254,endocrinology,1.0
+M0454,P0029,primary care,3.0
+M0454,P0256,endocrinology,1.0
+M0454,P0258,endocrinology,6.0
+M0454,P0191,cardiology,6.0
+M0455,P0076,primary care,6.0
+M0455,P0219,cardiology,4.0
+M0455,P0244,dermatology,21.0
+M0456,P0085,primary care,0.0
+M0456,P0357,psychiatry,1.0
+M0456,P0248,dermatology,18.0
+M0457,P0184,primary care,4.0
+M0457,P0257,endocrinology,4.0
+M0457,P0253,endocrinology,4.0
+M0458,P0016,primary care,3.0
+M0458,P0253,endocrinology,11.0
+M0458,P0357,psychiatry,3.0
+M0459,P0050,primary care,2.0
+M0459,P0208,cardiology,18.0
+M0459,P0262,ob-gyn,16.0
+M0460,P0039,primary care,3.0
+M0460,P0254,endocrinology,2.0
+M0460,P0191,cardiology,4.0
+M0460,P0256,endocrinology,7.0
+M0460,P0217,cardiology,10.0
+M0460,P0250,endocrinology,12.0
+M0460,P0221,cardiology,14.0
+M0461,P0008,primary care,4.0
+M0461,P0248,dermatology,5.0
+M0461,P0230,cardiology,22.0
+M0461,P0257,endocrinology,6.0
+M0462,P0029,primary care,4.0
+M0462,P0357,psychiatry,6.0
+M0462,P0241,dermatology,8.0
+M0462,P0192,cardiology,4.0
+M0463,P0059,primary care,3.0
+M0463,P0297,orthopedic surgery,5.0
+M0463,P0237,dermatology,11.0
+M0464,P0058,primary care,0.0
+M0464,P0302,orthopedic surgery,8.0
+M0464,P0214,cardiology,7.0
+M0465,P0005,primary care,3.0
+M0465,P0345,psychiatry,6.0
+M0465,P0294,orthopedic surgery,26.0
+M0466,P0002,primary care,3.0
+M0466,P0333,psychiatry,5.0
+M0466,P0307,orthopedic surgery,23.0
+M0467,P0016,primary care,2.0
+M0467,P0305,orthopedic surgery,7.0
+M0467,P0237,dermatology,24.0
+M0468,P0090,primary care,1.0
+M0468,P0241,dermatology,5.0
+M0468,P0245,dermatology,6.0
+M0468,P0318,psychiatry,1.0
+M0468,P0258,endocrinology,2.0
+M0469,P0029,primary care,1.0
+M0469,P0364,psychiatry,3.0
+M0469,P0340,psychiatry,7.0
+M0470,P0015,primary care,0.0
+M0470,P0336,psychiatry,10.0
+M0470,P0348,psychiatry,8.0
+M0471,P0066,primary care,9.0
+M0471,P0256,endocrinology,31.0
+M0471,P0250,endocrinology,30.0
+M0471,P0224,cardiology,11.0
+M0471,P0308,orthopedic surgery,9.0
+M0472,P0063,primary care,1.0
+M0472,P0256,endocrinology,5.0
+M0472,P0193,cardiology,1.0
+M0472,P0257,endocrinology,13.0
+M0472,P0254,endocrinology,4.0
+M0473,P0011,primary care,4.0
+M0473,P0253,endocrinology,11.0
+M0473,P0218,cardiology,4.0
+M0473,P0255,endocrinology,6.0
+M0473,P0295,orthopedic surgery,3.0
+M0473,P0247,dermatology,3.0
+M0473,P0298,orthopedic surgery,6.0
+M0474,P0037,primary care,2.0
+M0474,P0218,cardiology,5.0
+M0474,P0249,dermatology,3.0
+M0474,P0207,cardiology,2.0
+M0475,P0002,primary care,3.0
+M0475,P0249,dermatology,28.0
+M0475,P0255,endocrinology,34.0
+M0476,P0081,primary care,5.0
+M0476,P0247,dermatology,4.0
+M0476,P0258,endocrinology,29.0
+M0477,P0009,primary care,4.0
+M0477,P0304,orthopedic surgery,11.0
+M0477,P0301,orthopedic surgery,11.0
+M0478,P0065,primary care,3.0
+M0478,P0208,cardiology,4.0
+M0478,P0304,orthopedic surgery,4.0
+M0479,P0129,primary care,3.0
+M0479,P0332,psychiatry,11.0
+M0479,P0294,orthopedic surgery,4.0
+M0479,P0302,orthopedic surgery,3.0
+M0479,P0241,dermatology,9.0
+M0479,P0298,orthopedic surgery,20.0
+M0479,P0221,cardiology,4.0
+M0480,P0063,primary care,3.0
+M0480,P0192,cardiology,3.0
+M0480,P0304,orthopedic surgery,7.0
+M0481,P0063,primary care,3.0
+M0481,P0246,dermatology,7.0
+M0481,P0304,orthopedic surgery,5.0
+M0482,P0068,primary care,1.0
+M0482,P0295,orthopedic surgery,23.0
+M0482,P0249,dermatology,22.0
+M0482,P0307,orthopedic surgery,17.0
+M0482,P0231,cardiology,3.0
+M0483,P0062,primary care,1.0
+M0483,P0224,cardiology,11.0
+M0483,P0237,dermatology,11.0
+M0483,P0195,cardiology,3.0
+M0484,P0015,primary care,1.0
+M0484,P0241,dermatology,2.0
+M0484,P0273,ob-gyn,8.0
+M0485,P0182,primary care,2.0
+M0485,P0249,dermatology,9.0
+M0485,P0220,cardiology,3.0
+M0485,P0245,dermatology,17.0
+M0486,P0083,primary care,0.0
+M0486,P0256,endocrinology,4.0
+M0486,P0254,endocrinology,5.0
+M0486,P0193,cardiology,0.0
+M0486,P0191,cardiology,3.0
+M0486,P0364,psychiatry,2.0
+M0487,P0031,primary care,1.0
+M0487,P0204,cardiology,19.0
+M0487,P0197,cardiology,4.0
+M0487,P0307,orthopedic surgery,6.0
+M0488,P0006,primary care,1.0
+M0488,P0247,dermatology,3.0
+M0488,P0326,psychiatry,2.0
+M0489,P0002,primary care,3.0
+M0489,P0231,cardiology,3.0
+M0489,P0204,cardiology,6.0
+M0489,P0244,dermatology,22.0
+M0490,P0168,primary care,2.0
+M0490,P0224,cardiology,3.0
+M0490,P0203,cardiology,7.0
+M0490,P0212,cardiology,7.0
+M0490,P0199,cardiology,7.0
+M0491,P0038,primary care,2.0
+M0491,P0318,psychiatry,3.0
+M0491,P0331,psychiatry,2.0
+M0492,P0031,primary care,1.0
+M0492,P0255,endocrinology,9.0
+M0492,P0213,cardiology,9.0
+M0493,P0186,primary care,7.0
+M0493,P0323,psychiatry,2.0
+M0493,P0256,endocrinology,33.0
+M0493,P0195,cardiology,21.0
+M0494,P0020,primary care,1.0
+M0494,P0299,orthopedic surgery,13.0
+M0494,P0262,ob-gyn,4.0
+M0495,P0129,primary care,3.0
+M0495,P0241,dermatology,9.0
+M0495,P0302,orthopedic surgery,3.0
+M0496,P0134,primary care,1.0
+M0496,P0195,cardiology,8.0
+M0496,P0214,cardiology,7.0
+M0497,P0038,primary care,1.0
+M0497,P0287,ob-gyn,2.0
+M0497,P0271,ob-gyn,2.0
+M0497,P0331,psychiatry,1.0
+M0497,P0258,endocrinology,1.0
+M0497,P0284,ob-gyn,2.0
+M0497,P0250,endocrinology,1.0
+M0498,P0081,primary care,5.0
+M0498,P0257,endocrinology,8.0
+M0498,P0218,cardiology,5.0
+M0498,P0317,psychiatry,5.0
+M0498,P0207,cardiology,8.0
+M0498,P0306,orthopedic surgery,6.0
+M0499,P0083,primary care,4.0
+M0499,P0304,orthopedic surgery,8.0
+M0499,P0192,cardiology,4.0
+M0500,P0078,primary care,4.0
+M0500,P0248,dermatology,7.0
+M0500,P0247,dermatology,12.0
+M0501,P0083,primary care,1.0
+M0501,P0192,cardiology,1.0
+M0501,P0364,psychiatry,3.0
+M0502,P0011,primary care,2.0
+M0502,P0232,cardiology,3.0
+M0502,P0218,cardiology,2.0
+M0503,P0006,primary care,2.0
+M0503,P0307,orthopedic surgery,2.0
+M0503,P0291,ob-gyn,2.0
+M0504,P0020,primary care,2.0
+M0504,P0255,endocrinology,16.0
+M0504,P0361,psychiatry,5.0
+M0504,P0230,cardiology,5.0
+M0504,P0295,orthopedic surgery,11.0
+M0504,P0341,psychiatry,5.0
+M0504,P0213,cardiology,16.0
+M0505,P0007,primary care,1.0
+M0505,P0238,dermatology,4.0
+M0505,P0214,cardiology,3.0
+M0506,P0011,primary care,3.0
+M0506,P0264,ob-gyn,2.0
+M0506,P0247,dermatology,2.0
+M0506,P0207,cardiology,4.0
+M0507,P0031,primary care,3.0
+M0507,P0257,endocrinology,10.0
+M0507,P0255,endocrinology,5.0
+M0508,P0006,primary care,3.0
+M0508,P0244,dermatology,8.0
+M0508,P0276,ob-gyn,3.0
+M0509,P0034,primary care,3.0
+M0509,P0222,cardiology,3.0
+M0509,P0288,ob-gyn,7.0
+M0510,P0129,primary care,3.0
+M0510,P0250,endocrinology,4.0
+M0510,P0258,endocrinology,4.0
+M0510,P0223,cardiology,6.0
+M0511,P0020,primary care,2.0
+M0511,P0276,ob-gyn,5.0
+M0511,P0267,ob-gyn,3.0
+M0512,P0016,primary care,4.0
+M0512,P0302,orthopedic surgery,14.0
+M0512,P0201,cardiology,13.0
+M0512,P0254,endocrinology,3.0
+M0513,P0085,primary care,1.0
+M0513,P0297,orthopedic surgery,6.0
+M0513,P0299,orthopedic surgery,11.0
+M0514,P0009,primary care,3.0
+M0514,P0241,dermatology,10.0
+M0514,P0237,dermatology,4.0
+M0515,P0074,primary care,4.0
+M0515,P0266,ob-gyn,6.0
+M0515,P0308,orthopedic surgery,4.0
+M0516,P0020,primary care,0.0
+M0516,P0341,psychiatry,3.0
+M0516,P0202,cardiology,1.0
+M0516,P0255,endocrinology,14.0
+M0517,P0005,primary care,1.0
+M0517,P0233,cardiology,10.0
+M0517,P0210,cardiology,1.0
+M0518,P0066,primary care,1.0
+M0518,P0237,dermatology,1.0
+M0518,P0254,endocrinology,22.0
+M0518,P0308,orthopedic surgery,1.0
+M0519,P0003,primary care,4.0
+M0519,P0358,psychiatry,8.0
+M0519,P0319,psychiatry,3.0
+M0520,P0009,primary care,4.0
+M0520,P0273,ob-gyn,5.0
+M0520,P0287,ob-gyn,13.0
+M0521,P0058,primary care,1.0
+M0521,P0217,cardiology,6.0
+M0521,P0212,cardiology,5.0
+M0521,P0208,cardiology,5.0
+M0522,P0065,primary care,1.0
+M0522,P0301,orthopedic surgery,6.0
+M0522,P0255,endocrinology,21.0
+M0522,P0304,orthopedic surgery,6.0
+M0523,P0011,primary care,1.0
+M0523,P0255,endocrinology,5.0
+M0523,P0253,endocrinology,10.0
+M0523,P0257,endocrinology,10.0
+M0524,P0169,primary care,1.0
+M0524,P0360,psychiatry,11.0
+M0524,P0193,cardiology,2.0
+M0525,P0007,primary care,4.0
+M0525,P0332,psychiatry,13.0
+M0525,P0256,endocrinology,5.0
+M0526,P0078,primary care,2.0
+M0526,P0241,dermatology,20.0
+M0526,P0253,endocrinology,4.0
+M0526,P0246,dermatology,20.0
+M0527,P0015,primary care,1.0
+M0527,P0304,orthopedic surgery,2.0
+M0527,P0203,cardiology,8.0
+M0527,P0212,cardiology,8.0
+M0528,P0076,primary care,7.0
+M0528,P0314,psychiatry,7.0
+M0528,P0307,orthopedic surgery,21.0
+M0529,P0085,primary care,1.0
+M0529,P0340,psychiatry,2.0
+M0529,P0191,cardiology,1.0
+M0530,P0002,primary care,3.0
+M0530,P0244,dermatology,22.0
+M0530,P0226,cardiology,5.0
+M0530,P0253,endocrinology,39.0
+M0531,P0050,primary care,1.0
+M0531,P0191,cardiology,2.0
+M0531,P0193,cardiology,5.0
+M0531,P0211,cardiology,17.0
+M0532,P0020,primary care,1.0
+M0532,P0202,cardiology,2.0
+M0532,P0267,ob-gyn,4.0
+M0533,P0146,primary care,0.0
+M0533,P0228,cardiology,21.0
+M0533,P0248,dermatology,29.0
+M0534,P0012,primary care,3.0
+M0534,P0191,cardiology,4.0
+M0534,P0209,cardiology,7.0
+M0534,P0206,cardiology,8.0
+M0535,P0083,primary care,4.0
+M0535,P0297,orthopedic surgery,8.0
+M0535,P0193,cardiology,4.0
+M0535,P0254,endocrinology,5.0
+M0536,P0117,primary care,2.0
+M0536,P0216,cardiology,8.0
+M0536,P0299,orthopedic surgery,3.0
+M0536,P0206,cardiology,3.0
+M0537,P0014,primary care,4.0
+M0537,P0308,orthopedic surgery,5.0
+M0537,P0217,cardiology,10.0
+M0538,P0036,primary care,2.0
+M0538,P0339,psychiatry,2.0
+M0538,P0334,psychiatry,3.0
+M0539,P0002,primary care,4.0
+M0539,P0255,endocrinology,29.0
+M0539,P0257,endocrinology,34.0
+M0539,P0219,cardiology,4.0
+M0539,P0249,dermatology,23.0
+M0540,P0002,primary care,4.0
+M0540,P0314,psychiatry,6.0
+M0540,P0244,dermatology,23.0
+M0540,P0219,cardiology,4.0
+M0541,P0039,primary care,3.0
+M0541,P0304,orthopedic surgery,11.0
+M0541,P0307,orthopedic surgery,23.0
+M0541,P0246,dermatology,13.0
+M0541,P0332,psychiatry,3.0
+M0541,P0254,endocrinology,2.0
+M0542,P0012,primary care,2.0
+M0542,P0299,orthopedic surgery,11.0
+M0542,P0191,cardiology,3.0
+M0542,P0238,dermatology,12.0
+M0542,P0254,endocrinology,5.0
+M0543,P0005,primary care,1.0
+M0543,P0249,dermatology,4.0
+M0543,P0244,dermatology,4.0
+M0543,P0216,cardiology,1.0
+M0544,P0019,primary care,0.0
+M0544,P0261,ob-gyn,3.0
+M0544,P0193,cardiology,7.0
+M0545,P0074,primary care,0.0
+M0545,P0237,dermatology,2.0
+M0545,P0256,endocrinology,22.0
+M0545,P0290,ob-gyn,1.0
+M0546,P0012,primary care,1.0
+M0546,P0298,orthopedic surgery,10.0
+M0546,P0306,orthopedic surgery,13.0
+M0547,P0034,primary care,2.0
+M0547,P0306,orthopedic surgery,4.0
+M0547,P0288,ob-gyn,4.0
+M0547,P0244,dermatology,3.0
+M0548,P0183,primary care,2.0
+M0548,P0254,endocrinology,10.0
+M0548,P0301,orthopedic surgery,3.0
+M0549,P0082,primary care,5.0
+M0549,P0342,psychiatry,6.0
+M0549,P0364,psychiatry,10.0
+M0550,P0134,primary care,0.0
+M0550,P0246,dermatology,3.0
+M0550,P0304,orthopedic surgery,1.0
+M0551,P0078,primary care,3.0
+M0551,P0248,dermatology,8.0
+M0551,P0238,dermatology,25.0
+M0552,P0005,primary care,1.0
+M0552,P0307,orthopedic surgery,1.0
+M0552,P0306,orthopedic surgery,5.0
+M0553,P0005,primary care,2.0
+M0553,P0254,endocrinology,19.0
+M0553,P0253,endocrinology,14.0
+M0554,P0031,primary care,2.0
+M0554,P0244,dermatology,2.0
+M0554,P0249,dermatology,4.0
+M0555,P0034,primary care,2.0
+M0555,P0202,cardiology,4.0
+M0555,P0295,orthopedic surgery,8.0
+M0555,P0206,cardiology,9.0
+M0556,P0059,primary care,2.0
+M0556,P0336,psychiatry,1.0
+M0556,P0238,dermatology,8.0
+M0557,P0009,primary care,4.0
+M0557,P0258,endocrinology,12.0
+M0557,P0330,psychiatry,5.0
+M0557,P0273,ob-gyn,5.0
+M0558,P0016,primary care,3.0
+M0558,P0301,orthopedic surgery,7.0
+M0558,P0305,orthopedic surgery,12.0
+M0558,P0212,cardiology,11.0
+M0558,P0295,orthopedic surgery,17.0
+M0559,P0058,primary care,3.0
+M0559,P0245,dermatology,6.0
+M0559,P0211,cardiology,5.0
+M0560,P0101,primary care,4.0
+M0560,P0249,dermatology,13.0
+M0560,P0201,cardiology,7.0
+M0561,P0002,primary care,4.0
+M0561,P0307,orthopedic surgery,24.0
+M0561,P0231,cardiology,4.0
+M0562,P0050,primary care,2.0
+M0562,P0191,cardiology,3.0
+M0562,P0246,dermatology,12.0
+M0563,P0059,primary care,1.0
+M0563,P0199,cardiology,1.0
+M0563,P0256,endocrinology,13.0
+M0564,P0070,primary care,0.0
+M0564,P0318,psychiatry,3.0
+M0564,P0294,orthopedic surgery,0.0
+M0565,P0078,primary care,3.0
+M0565,P0220,cardiology,8.0
+M0565,P0339,psychiatry,8.0
+M0566,P0029,primary care,1.0
+M0566,P0364,psychiatry,3.0
+M0566,P0211,cardiology,11.0
+M0567,P0142,primary care,3.0
+M0567,P0228,cardiology,17.0
+M0567,P0248,dermatology,5.0
+M0568,P0066,primary care,2.0
+M0568,P0258,endocrinology,23.0
+M0568,P0224,cardiology,4.0
+M0568,P0308,orthopedic surgery,2.0
+M0568,P0199,cardiology,12.0
+M0568,P0211,cardiology,12.0
+M0569,P0066,primary care,6.0
+M0569,P0224,cardiology,8.0
+M0569,P0237,dermatology,8.0
+M0570,P0101,primary care,0.0
+M0570,P0305,orthopedic surgery,7.0
+M0570,P0248,dermatology,7.0
+M0571,P0040,primary care,1.0
+M0571,P0257,endocrinology,16.0
+M0571,P0361,psychiatry,2.0
+M0572,P0066,primary care,7.0
+M0572,P0193,cardiology,29.0
+M0572,P0254,endocrinology,30.0
+M0572,P0308,orthopedic surgery,7.0
+M0572,P0237,dermatology,9.0
+M0572,P0290,ob-gyn,8.0
+M0573,P0169,primary care,1.0
+M0573,P0313,psychiatry,3.0
+M0573,P0253,endocrinology,14.0
+M0573,P0193,cardiology,4.0
+M0574,P0059,primary care,3.0
+M0574,P0273,ob-gyn,3.0
+M0574,P0266,ob-gyn,3.0
+M0575,P0083,primary care,1.0
+M0575,P0221,cardiology,12.0
+M0575,P0193,cardiology,1.0
+M0575,P0256,endocrinology,5.0
+M0575,P0209,cardiology,11.0
+M0576,P0016,primary care,2.0
+M0576,P0254,endocrinology,1.0
+M0576,P0340,psychiatry,2.0
+M0576,P0305,orthopedic surgery,9.0
+M0577,P0035,primary care,2.0
+M0577,P0228,cardiology,2.0
+M0577,P0255,endocrinology,2.0
+M0577,P0233,cardiology,2.0
+M0578,P0006,primary care,0.0
+M0578,P0262,ob-gyn,4.0
+M0578,P0315,psychiatry,1.0
+M0578,P0216,cardiology,4.0
+M0579,P0063,primary care,2.0
+M0579,P0192,cardiology,2.0
+M0579,P0256,endocrinology,2.0
+M0580,P0071,primary care,1.0
+M0580,P0218,cardiology,3.0
+M0580,P0232,cardiology,4.0
+M0580,P0255,endocrinology,9.0
+M0580,P0210,cardiology,6.0
+M0580,P0306,orthopedic surgery,2.0
+M0581,P0083,primary care,3.0
+M0581,P0249,dermatology,18.0
+M0581,P0304,orthopedic surgery,7.0
+M0582,P0065,primary care,2.0
+M0582,P0254,endocrinology,12.0
+M0582,P0199,cardiology,3.0
+M0583,P0082,primary care,1.0
+M0583,P0201,cardiology,5.0
+M0583,P0283,ob-gyn,11.0
+M0584,P0006,primary care,2.0
+M0584,P0345,psychiatry,3.0
+M0584,P0210,cardiology,2.0
+M0585,P0075,primary care,3.0
+M0585,P0192,cardiology,4.0
+M0585,P0254,endocrinology,5.0
+M0585,P0256,endocrinology,4.0
+M0585,P0191,cardiology,3.0
+M0585,P0297,orthopedic surgery,8.0
+M0586,P0037,primary care,4.0
+M0586,P0307,orthopedic surgery,4.0
+M0586,P0295,orthopedic surgery,4.0
+M0587,P0134,primary care,0.0
+M0587,P0258,endocrinology,6.0
+M0587,P0299,orthopedic surgery,16.0
+M0588,P0063,primary care,1.0
+M0588,P0238,dermatology,7.0
+M0588,P0279,ob-gyn,11.0
+M0589,P0005,primary care,2.0
+M0589,P0295,orthopedic surgery,4.0
+M0589,P0250,endocrinology,27.0
+M0590,P0011,primary care,1.0
+M0590,P0210,cardiology,4.0
+M0590,P0283,ob-gyn,1.0
+M0591,P0083,primary care,2.0
+M0591,P0191,cardiology,5.0
+M0591,P0241,dermatology,8.0
+M0592,P0050,primary care,0.0
+M0592,P0254,endocrinology,3.0
+M0592,P0255,endocrinology,9.0
+M0592,P0298,orthopedic surgery,9.0
+M0593,P0133,primary care,2.0
+M0593,P0257,endocrinology,5.0
+M0593,P0322,psychiatry,4.0
+M0594,P0075,primary care,1.0
+M0594,P0238,dermatology,8.0
+M0594,P0256,endocrinology,6.0
+M0595,P0154,primary care,4.0
+M0595,P0255,endocrinology,12.0
+M0595,P0245,dermatology,20.0
+M0595,P0228,cardiology,12.0
+M0596,P0011,primary care,0.0
+M0596,P0315,psychiatry,0.0
+M0596,P0228,cardiology,6.0
+M0596,P0233,cardiology,6.0
+M0597,P0011,primary care,2.0
+M0597,P0299,orthopedic surgery,8.0
+M0597,P0244,dermatology,4.0
+M0598,P0083,primary care,1.0
+M0598,P0297,orthopedic surgery,5.0
+M0598,P0246,dermatology,7.0
+M0599,P0039,primary care,2.0
+M0599,P0254,endocrinology,3.0
+M0599,P0304,orthopedic surgery,6.0
+M0600,P0002,primary care,5.0
+M0600,P0257,endocrinology,41.0
+M0600,P0291,ob-gyn,25.0
+M0600,P0285,ob-gyn,5.0

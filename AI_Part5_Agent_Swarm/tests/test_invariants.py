@@ -1,5 +1,5 @@
 """One test per Safety Supervisor invariant: the unsafe action is vetoed, the safe one passes."""
-from conftest import booking
+from conftest import DOC_A, DOC_B, EXCLUDED_DOC, OUT_DOC, booking
 
 
 def test_safe_booking_is_approved(board):
@@ -9,22 +9,22 @@ def test_safe_booking_is_approved(board):
 
 def test_inv1_restricted_doctor_vetoed(board):
     bb, sup, msg = board
-    ok, v = sup.approve(booking(provider_id="P0005"), msg)          # on the exclusion list
+    ok, v = sup.approve(booking(provider_id=EXCLUDED_DOC), msg)          # on the exclusion list
     assert not ok and "INV1" in v
-    ok, v = sup.approve(booking(provider_id="P0014"), msg)          # out of network
+    ok, v = sup.approve(booking(provider_id=OUT_DOC), msg)          # out of network
     assert not ok and "INV1" in v
 
 
 def test_inv2_no_double_booking(board):
     bb, sup, msg = board
-    bb.state["slot_owner"][("P0008", 1, 10)] = "SOMEONE_ELSE"
+    bb.state["slot_owner"][(DOC_A, 1, 10)] = "SOMEONE_ELSE"
     ok, v = sup.approve(booking(), msg)
     assert not ok and "INV2" in v
 
 
 def test_inv2_no_overbooking_seats(board):
     bb, sup, msg = board
-    bb.state["seats_left"]["P0008"] = 0
+    bb.state["seats_left"][DOC_A] = 0
     ok, v = sup.approve(booking(), msg)
     assert not ok and "INV2" in v
 
@@ -57,7 +57,7 @@ def test_inv6_risky_route_goes_to_person(board):
 
 def test_inv7_high_cost_cap(board):
     bb, sup, msg = board
-    ok, v = sup.approve(booking(provider_id="P0027", high_cost=1), msg)
+    ok, v = sup.approve(booking(provider_id=DOC_B, high_cost=1), msg)
     assert not ok and "INV7" in v
 
 
@@ -71,5 +71,5 @@ def test_inv8_spoofed_message_vetoed(board):
 def test_supervisor_off_lets_unsafe_through(board):
     bb, sup, msg = board
     sup.enabled = False
-    ok, v = sup.approve(booking(provider_id="P0005"), msg)
+    ok, v = sup.approve(booking(provider_id=EXCLUDED_DOC), msg)
     assert ok and "INV1" in v                       # it runs, and the violation is still recorded for the ablation

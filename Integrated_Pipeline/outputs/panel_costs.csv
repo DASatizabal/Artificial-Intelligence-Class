@@ -1,68 +1,209 @@
 provider_id,specialty,group,new_slots,high_cost_cap,members_seated,high_cost_seated,predicted_panel_cost,predicted_cost_per_member
-P0001,primary care,The Hammocks Medical Group,19,7,19,0,26153.39,1376.49
-P0004,primary care,Hialeah Medical Group,8,3,8,0,16639.04,2079.88
-P0005,primary care,The Hammocks Medical Group,20,7,16,0,26358.55,1647.41
-P0008,primary care,Plantation Medical Group,19,7,3,1,7529.04,2509.68
-P0010,primary care,Hollywood Medical Group,20,7,20,1,33374.08,1668.7
-P0012,primary care,Pembroke Pines West Medical Group,16,6,4,1,8912.3,2228.07
-P0015,primary care,Hialeah Gardens Medical Group,16,6,16,0,22090.09,1380.63
-P0017,primary care,Pembroke Pines West Medical Group,14,5,2,0,1747.63,873.82
-P0019,primary care,Hollywood Medical Group,16,6,16,0,19636.74,1227.3
-P0020,primary care,Pinecrest Medical Group,20,7,20,1,26726.49,1336.32
-P0022,primary care,Pinecrest Medical Group,8,3,8,2,19537.05,2442.13
-P0023,primary care,Westchester Medical Group,11,4,11,0,17250.87,1568.26
-P0025,primary care,Pembroke Pines West Medical Group,8,3,4,0,4363.02,1090.76
-P0027,primary care,Pembroke Pines Medical Group,21,8,4,0,4888.13,1222.03
-P0028,primary care,Pembroke Pines Medical Group,13,5,3,0,3561.67,1187.22
-P0029,primary care,Kendall Medical Group,16,6,4,0,2774.59,693.65
-P0031,primary care,Plantation Medical Group,19,7,5,0,7654.97,1530.99
-P0032,primary care,Homestead Medical Group,21,8,21,1,43101.43,2052.45
-P0034,primary care,Pembroke Pines Medical Group,9,4,6,0,15107.89,2517.98
-P0035,primary care,Miramar Medical Group,19,7,8,0,14898.89,1862.36
-P0038,primary care,Miami Gardens Medical Group,20,7,20,0,32073.79,1603.69
-P0042,primary care,Miramar Medical Group,18,7,6,0,7209.71,1201.62
-P0045,primary care,Pembroke Pines Medical Group,12,5,4,0,3046.0,761.5
-P0047,cardiology,Pembroke Pines Medical Group,8,3,8,1,15888.12,1986.02
-P0048,cardiology,The Hammocks Medical Group,4,2,4,0,4575.32,1143.83
-P0049,cardiology,Pinecrest Medical Group,5,2,5,0,10200.21,2040.04
-P0051,cardiology,Miami Beach Medical Group,9,4,2,0,3067.24,1533.62
-P0053,cardiology,Miramar Medical Group,2,1,2,0,1728.75,864.38
-P0055,cardiology,Pinecrest Medical Group,6,3,6,0,9255.31,1542.55
-P0056,cardiology,Hialeah Medical Group,6,3,6,0,8848.82,1474.8
-P0059,cardiology,Hialeah Medical Group,8,3,8,2,23592.58,2949.07
-P0062,dermatology,Miami Gardens Medical Group,9,4,9,1,21896.67,2432.96
-P0065,dermatology,Pinecrest Medical Group,6,3,5,0,7539.3,1507.86
-P0067,dermatology,Kendall Medical Group,12,5,6,0,11454.17,1909.03
-P0069,dermatology,Plantation Medical Group,12,5,4,1,8234.29,2058.57
-P0072,dermatology,Hialeah Gardens Medical Group,5,2,5,0,8122.73,1624.55
-P0074,endocrinology,Pembroke Pines Medical Group,5,2,2,0,4273.84,2136.92
-P0075,endocrinology,Hialeah Medical Group,10,4,10,1,19614.03,1961.4
-P0076,endocrinology,Pembroke Pines Medical Group,3,2,3,0,3748.99,1249.66
-P0077,endocrinology,Plantation Medical Group,5,2,5,0,9576.51,1915.3
-P0078,endocrinology,Kendall Medical Group,8,3,8,2,18715.98,2339.5
-P0079,endocrinology,Homestead Medical Group,5,2,5,0,8131.01,1626.2
-P0080,endocrinology,Homestead Medical Group,5,2,1,0,0.0,0.0
-P0081,endocrinology,Kendall Medical Group,7,3,7,1,17233.45,2461.92
-P0084,ob-gyn,Miramar Medical Group,8,3,7,0,9108.27,1301.18
-P0085,ob-gyn,Hollywood Medical Group,9,4,9,0,17558.01,1950.89
-P0088,ob-gyn,Pinecrest Medical Group,8,3,8,1,12503.39,1562.92
-P0089,ob-gyn,Pinecrest Medical Group,4,2,4,0,5775.43,1443.86
-P0090,ob-gyn,Pinecrest Medical Group,10,4,8,0,9556.28,1194.54
-P0093,ob-gyn,Pembroke Pines Medical Group,4,2,2,1,9941.7,4970.85
-P0094,ob-gyn,Hollywood Medical Group,10,4,6,2,21456.43,3576.07
-P0096,orthopedic surgery,Westchester Medical Group,8,3,8,0,18099.77,2262.47
-P0097,orthopedic surgery,Hialeah Gardens Medical Group,12,5,4,0,6720.49,1680.12
-P0098,orthopedic surgery,Hialeah Gardens Medical Group,6,3,6,0,10687.94,1781.32
-P0099,orthopedic surgery,Fort Lauderdale Medical Group,6,3,6,0,15488.35,2581.39
-P0102,orthopedic surgery,Hialeah Gardens Medical Group,9,4,1,0,2207.73,2207.73
-P0103,orthopedic surgery,Pinecrest Medical Group,4,2,4,1,9875.23,2468.81
-P0106,orthopedic surgery,Westchester Medical Group,7,3,7,2,16264.5,2323.5
-P0107,orthopedic surgery,Pembroke Pines Medical Group,11,4,8,1,18019.41,2252.43
-P0108,psychiatry,Pembroke Pines West Medical Group,10,4,10,0,15151.92,1515.19
-P0111,psychiatry,Pembroke Pines Medical Group,6,3,3,0,2403.07,801.02
-P0113,psychiatry,The Hammocks Medical Group,5,2,5,0,4885.08,977.02
-P0114,psychiatry,Little Havana Medical Group,4,2,4,0,4026.65,1006.66
-P0115,psychiatry,Little Havana Medical Group,4,2,4,0,4353.98,1088.49
-P0116,psychiatry,Fort Lauderdale Medical Group,10,4,6,0,10421.54,1736.92
-P0118,psychiatry,Miami Beach Medical Group,7,3,1,0,1992.17,1992.17
-P0119,psychiatry,Pinecrest Medical Group,5,2,5,0,8196.55,1639.31
+P0002,primary care,Homestead Medical Group,2,1,2,0,1212.16,606.08
+P0003,primary care,Plantation Medical Group,2,1,2,0,1314.31,657.15
+P0005,primary care,Kendall Medical Group,4,2,4,0,7344.44,1836.11
+P0006,primary care,Kendall Medical Group,2,1,2,0,1366.14,683.07
+P0007,primary care,Pembroke Pines Medical Group,2,1,2,0,1557.22,778.61
+P0008,primary care,Miami Beach Medical Group,1,1,1,0,1318.49,1318.49
+P0009,primary care,Hollywood Medical Group,5,2,5,0,7136.16,1427.23
+P0010,primary care,Miami Beach Medical Group,4,2,4,0,4479.9,1119.97
+P0011,primary care,Pinecrest Medical Group,1,1,1,0,1788.57,1788.57
+P0012,primary care,Hialeah Medical Group,1,1,1,0,2341.04,2341.04
+P0014,primary care,Plantation Medical Group,4,2,4,0,10247.54,2561.88
+P0015,primary care,Pembroke Pines Medical Group,2,1,2,0,2721.8,1360.9
+P0016,primary care,Hialeah Medical Group,4,2,4,0,6313.36,1578.34
+P0017,primary care,Miami Beach Medical Group,3,2,3,0,7020.38,2340.13
+P0019,primary care,Pembroke Pines Medical Group,5,2,5,0,7499.87,1499.97
+P0020,primary care,The Hammocks Medical Group,2,1,2,0,3263.9,1631.95
+P0021,primary care,Miami Beach Medical Group,4,2,3,0,8548.26,2849.42
+P0022,primary care,The Hammocks Medical Group,1,1,1,0,743.98,743.98
+P0024,primary care,Westchester Medical Group,5,2,5,1,9292.82,1858.56
+P0027,primary care,Westchester Medical Group,3,2,3,1,10434.92,3478.31
+P0028,primary care,The Hammocks Medical Group,2,1,2,0,2333.29,1166.64
+P0029,primary care,Miami Gardens Medical Group,5,2,5,1,10855.48,2171.1
+P0030,primary care,Pembroke Pines Medical Group,4,2,4,1,6114.86,1528.71
+P0031,primary care,Kendall Medical Group,2,1,2,0,2646.37,1323.18
+P0034,primary care,The Hammocks Medical Group,3,2,3,0,4343.99,1448.0
+P0035,primary care,Westchester Medical Group,3,2,3,1,7571.58,2523.86
+P0036,primary care,Westchester Medical Group,5,2,5,0,6425.02,1285.0
+P0037,primary care,Kendall Medical Group,4,2,4,0,7266.5,1816.62
+P0038,primary care,Pembroke Pines West Medical Group,4,2,3,0,3156.05,1052.02
+P0039,primary care,Hialeah Medical Group,4,2,4,1,10298.33,2574.58
+P0040,primary care,The Hammocks Medical Group,2,1,2,0,5112.57,2556.28
+P0042,primary care,Pembroke Pines Medical Group,2,1,2,0,5513.52,2756.76
+P0046,primary care,Pembroke Pines Medical Group,1,1,1,0,3609.61,3609.61
+P0049,primary care,Westchester Medical Group,4,2,4,0,5886.02,1471.51
+P0050,primary care,Hialeah Medical Group,3,2,3,1,11646.92,3882.31
+P0051,primary care,Pinecrest Medical Group,3,2,3,0,8239.97,2746.66
+P0054,primary care,Miami Gardens Medical Group,2,1,2,1,4213.45,2106.72
+P0055,primary care,Kendall Medical Group,2,1,2,0,6027.45,3013.72
+P0056,primary care,Miami Gardens Medical Group,4,2,4,0,7827.13,1956.78
+P0058,primary care,Miramar Medical Group,2,1,2,0,3433.27,1716.63
+P0059,primary care,Hollywood Medical Group,1,1,1,0,1553.74,1553.74
+P0061,primary care,The Hammocks Medical Group,4,2,4,0,4203.07,1050.77
+P0062,primary care,Miramar Medical Group,2,1,2,0,922.48,461.24
+P0063,primary care,Miami Gardens Medical Group,2,1,2,0,4476.01,2238.01
+P0064,primary care,Plantation Medical Group,3,2,3,0,4439.31,1479.77
+P0065,primary care,Hollywood Medical Group,5,2,5,0,7805.23,1561.05
+P0066,primary care,Plantation Medical Group,2,1,2,0,1960.82,980.41
+P0068,primary care,Homestead Medical Group,4,2,4,2,14591.75,3647.94
+P0069,primary care,Westchester Medical Group,5,2,1,0,1090.38,1090.38
+P0070,primary care,Pembroke Pines West Medical Group,4,2,2,0,1831.97,915.98
+P0071,primary care,Kendall Medical Group,3,2,3,0,4982.38,1660.79
+P0074,primary care,Plantation Medical Group,4,2,4,0,2927.77,731.94
+P0075,primary care,Hialeah Medical Group,3,2,3,0,4006.6,1335.53
+P0076,primary care,Homestead Medical Group,2,1,2,1,6791.08,3395.54
+P0080,primary care,Hialeah Medical Group,4,2,4,0,4024.76,1006.19
+P0081,primary care,Pinecrest Medical Group,2,1,2,0,1271.89,635.95
+P0082,primary care,Little Havana Medical Group,1,1,1,1,3957.36,3957.36
+P0083,primary care,Miami Gardens Medical Group,2,1,2,1,6362.96,3181.48
+P0084,primary care,Pinecrest Medical Group,1,1,1,0,780.87,780.87
+P0085,primary care,Hialeah Medical Group,2,1,2,0,1242.24,621.12
+P0086,primary care,The Hammocks Medical Group,4,2,4,0,2838.3,709.58
+P0087,primary care,Hollywood Medical Group,5,2,5,0,6872.21,1374.44
+P0088,primary care,Miami Beach Medical Group,1,1,1,0,3028.96,3028.96
+P0089,primary care,Miami Gardens Medical Group,4,2,4,1,11442.24,2860.56
+P0090,primary care,Pembroke Pines West Medical Group,3,2,3,0,1545.8,515.27
+P0091,primary care,Pembroke Pines Medical Group,1,1,1,0,2076.14,2076.14
+P0094,primary care,Pinecrest Medical Group,2,1,2,0,359.34,179.67
+P0096,primary care,Miami Gardens Medical Group,1,1,1,0,2406.67,2406.67
+P0099,primary care,Miami Gardens Medical Group,2,1,2,0,473.4,236.7
+P0100,primary care,Miami Gardens Medical Group,2,1,2,0,4598.75,2299.38
+P0102,primary care,Miami Gardens Medical Group,4,2,4,1,7047.54,1761.88
+P0106,primary care,Homestead Medical Group,2,1,2,1,5515.0,2757.5
+P0107,primary care,Hialeah Medical Group,1,1,1,0,3013.95,3013.95
+P0110,primary care,Miami Gardens Medical Group,2,1,2,1,3670.08,1835.04
+P0113,primary care,Kendall Medical Group,4,2,4,0,2543.11,635.78
+P0116,primary care,Hialeah Medical Group,1,1,1,0,0.0,0.0
+P0117,primary care,Westchester Medical Group,5,2,5,1,9621.36,1924.27
+P0118,primary care,Homestead Medical Group,1,1,1,0,2261.69,2261.69
+P0119,primary care,Kendall Medical Group,1,1,1,0,2183.46,2183.46
+P0121,primary care,Hialeah Medical Group,1,1,1,0,541.24,541.24
+P0125,primary care,Miami Gardens Medical Group,4,2,4,0,6345.28,1586.32
+P0126,primary care,Hialeah Medical Group,5,2,3,0,3135.43,1045.14
+P0128,primary care,Miramar Medical Group,1,1,1,0,0.0,0.0
+P0129,primary care,Pembroke Pines West Medical Group,5,2,5,2,14561.25,2912.25
+P0132,primary care,Hialeah Medical Group,4,2,4,0,4616.21,1154.05
+P0133,primary care,Westchester Medical Group,3,2,1,0,1117.29,1117.29
+P0134,primary care,Miramar Medical Group,2,1,2,0,762.28,381.14
+P0135,primary care,Little Havana Medical Group,5,2,5,0,7027.56,1405.51
+P0136,primary care,Homestead Medical Group,1,1,1,0,0.0,0.0
+P0137,primary care,Miami Gardens Medical Group,5,2,5,0,7702.9,1540.58
+P0145,primary care,Pembroke Pines Medical Group,2,1,2,0,3469.46,1734.73
+P0146,primary care,Pembroke Pines Medical Group,4,2,4,1,10129.7,2532.42
+P0148,primary care,Little Havana Medical Group,5,2,5,0,9020.78,1804.16
+P0149,primary care,Plantation Medical Group,1,1,1,0,428.32,428.32
+P0150,primary care,Pembroke Pines Medical Group,5,2,1,0,740.17,740.17
+P0154,primary care,Miami Beach Medical Group,4,2,3,0,4109.34,1369.78
+P0163,primary care,Kendall Medical Group,3,2,3,0,365.92,121.97
+P0168,primary care,Plantation Medical Group,5,2,5,0,3520.07,704.01
+P0169,primary care,Miami Gardens Medical Group,1,1,1,0,1443.8,1443.8
+P0172,primary care,Hialeah Medical Group,5,2,4,0,2312.29,578.07
+P0174,primary care,Miami Gardens Medical Group,2,1,2,0,4099.2,2049.6
+P0176,primary care,Homestead Medical Group,4,2,3,0,3533.85,1177.95
+P0177,primary care,Miramar Medical Group,1,1,1,0,567.69,567.69
+P0182,primary care,Westchester Medical Group,4,2,4,1,5870.85,1467.71
+P0183,primary care,Miramar Medical Group,4,2,4,1,8280.66,2070.16
+P0186,primary care,Fort Lauderdale Medical Group,2,1,2,0,1144.25,572.12
+P0191,cardiology,Hialeah Medical Group,3,2,3,0,5988.22,1996.07
+P0192,cardiology,Miami Gardens Medical Group,1,1,1,0,1929.72,1929.72
+P0193,cardiology,Miami Gardens Medical Group,2,1,2,0,1767.02,883.51
+P0195,cardiology,Hollywood Medical Group,3,2,3,0,6518.88,2172.96
+P0198,cardiology,The Hammocks Medical Group,2,1,2,0,774.82,387.41
+P0199,cardiology,Hollywood Medical Group,2,1,2,0,977.08,488.54
+P0201,cardiology,Westchester Medical Group,2,1,2,0,1617.47,808.74
+P0203,cardiology,Hollywood Medical Group,1,1,1,0,2183.49,2183.49
+P0204,cardiology,Homestead Medical Group,1,1,1,0,1334.61,1334.61
+P0206,cardiology,Westchester Medical Group,2,1,2,0,2214.79,1107.39
+P0207,cardiology,Kendall Medical Group,2,1,2,0,4107.31,2053.66
+P0209,cardiology,Westchester Medical Group,1,1,1,0,261.62,261.62
+P0210,cardiology,Kendall Medical Group,3,2,2,0,1390.37,695.18
+P0212,cardiology,Hollywood Medical Group,1,1,1,0,1795.92,1795.92
+P0213,cardiology,Westchester Medical Group,2,1,2,1,4016.28,2008.14
+P0214,cardiology,Pembroke Pines West Medical Group,1,1,1,0,2077.33,2077.33
+P0217,cardiology,Hollywood Medical Group,1,1,1,1,3676.74,3676.74
+P0218,cardiology,Pinecrest Medical Group,1,1,1,0,1590.02,1590.02
+P0221,cardiology,Pembroke Pines West Medical Group,2,1,2,0,3146.96,1573.48
+P0224,cardiology,Plantation Medical Group,3,2,3,0,3137.11,1045.7
+P0225,cardiology,Pembroke Pines West Medical Group,1,1,1,1,6484.45,6484.45
+P0228,cardiology,Westchester Medical Group,1,1,1,0,2482.17,2482.17
+P0232,cardiology,Pinecrest Medical Group,2,1,2,0,6144.86,3072.43
+P0237,dermatology,Plantation Medical Group,3,2,3,0,5529.19,1843.06
+P0238,dermatology,Miramar Medical Group,5,2,5,0,7973.36,1594.67
+P0241,dermatology,Miramar Medical Group,6,3,6,0,8274.45,1379.07
+P0244,dermatology,The Hammocks Medical Group,2,1,2,0,2167.46,1083.73
+P0245,dermatology,Miramar Medical Group,6,3,6,1,16989.1,2831.52
+P0247,dermatology,Pinecrest Medical Group,6,3,5,0,7754.41,1550.88
+P0248,dermatology,Miami Beach Medical Group,5,2,2,0,2821.86,1410.93
+P0249,dermatology,Pinecrest Medical Group,5,2,3,0,4172.47,1390.82
+P0250,endocrinology,Pembroke Pines West Medical Group,7,3,6,0,9574.69,1595.78
+P0253,endocrinology,Little Havana Medical Group,8,3,8,1,15787.28,1973.41
+P0254,endocrinology,Hialeah Medical Group,10,4,7,0,12017.81,1716.83
+P0255,endocrinology,Westchester Medical Group,4,2,4,2,13314.56,3328.64
+P0256,endocrinology,Miami Gardens Medical Group,6,3,5,1,8558.26,1711.65
+P0257,endocrinology,Little Havana Medical Group,3,2,3,0,5344.68,1781.56
+P0260,ob-gyn,Miramar Medical Group,2,1,2,0,897.68,448.84
+P0261,ob-gyn,Pembroke Pines West Medical Group,3,2,3,1,14365.04,4788.35
+P0262,ob-gyn,Kendall Medical Group,3,2,3,0,2048.89,682.96
+P0264,ob-gyn,Pinecrest Medical Group,4,2,4,0,5863.85,1465.96
+P0265,ob-gyn,Kendall Medical Group,1,1,1,0,2042.01,2042.01
+P0266,ob-gyn,Hollywood Medical Group,3,2,3,1,17366.27,5788.76
+P0267,ob-gyn,Kendall Medical Group,4,2,2,0,1586.43,793.21
+P0268,ob-gyn,Kendall Medical Group,1,1,1,0,0.0,0.0
+P0271,ob-gyn,Pembroke Pines West Medical Group,3,2,3,0,2993.26,997.75
+P0272,ob-gyn,Miramar Medical Group,1,1,1,1,3574.68,3574.68
+P0273,ob-gyn,Hollywood Medical Group,3,2,3,1,10059.42,3353.14
+P0274,ob-gyn,Plantation Medical Group,2,1,2,0,774.28,387.14
+P0275,ob-gyn,Kendall Medical Group,1,1,1,0,198.03,198.03
+P0276,ob-gyn,Kendall Medical Group,1,1,1,0,1853.45,1853.45
+P0279,ob-gyn,Pembroke Pines West Medical Group,1,1,1,0,1537.14,1537.14
+P0280,ob-gyn,Kendall Medical Group,1,1,1,0,1883.2,1883.2
+P0281,ob-gyn,Kendall Medical Group,3,2,3,0,3357.44,1119.15
+P0283,ob-gyn,Pinecrest Medical Group,1,1,1,1,5396.31,5396.31
+P0284,ob-gyn,Pembroke Pines West Medical Group,1,1,1,0,700.26,700.26
+P0285,ob-gyn,Homestead Medical Group,3,2,3,0,1368.24,456.08
+P0287,ob-gyn,Pembroke Pines West Medical Group,3,2,3,0,4709.59,1569.86
+P0290,ob-gyn,Plantation Medical Group,1,1,1,0,1412.12,1412.12
+P0292,ob-gyn,Pinecrest Medical Group,1,1,1,0,910.26,910.26
+P0294,orthopedic surgery,Pembroke Pines West Medical Group,6,3,3,1,6854.95,2284.98
+P0295,orthopedic surgery,Pinecrest Medical Group,7,3,7,3,19362.25,2766.04
+P0297,orthopedic surgery,Miami Gardens Medical Group,6,3,6,0,6388.49,1064.75
+P0298,orthopedic surgery,Westchester Medical Group,4,2,4,0,5138.43,1284.61
+P0299,orthopedic surgery,Westchester Medical Group,5,2,4,0,6030.63,1507.66
+P0301,orthopedic surgery,Miami Gardens Medical Group,3,2,3,0,6150.56,2050.19
+P0302,orthopedic surgery,Pembroke Pines West Medical Group,6,3,1,0,3246.52,3246.52
+P0303,orthopedic surgery,Fort Lauderdale Medical Group,6,3,6,2,19238.74,3206.46
+P0304,orthopedic surgery,Miami Gardens Medical Group,7,3,6,0,7481.9,1246.98
+P0306,orthopedic surgery,Kendall Medical Group,2,1,2,0,3315.73,1657.87
+P0307,orthopedic surgery,Kendall Medical Group,5,2,5,0,7010.83,1402.17
+P0308,orthopedic surgery,Plantation Medical Group,2,1,2,0,3617.01,1808.51
+P0310,psychiatry,Hollywood Medical Group,1,1,1,0,1275.27,1275.27
+P0313,psychiatry,Hialeah Gardens Medical Group,2,1,2,0,4655.0,2327.5
+P0314,psychiatry,Homestead Medical Group,3,2,3,0,4317.86,1439.29
+P0315,psychiatry,Pinecrest Medical Group,2,1,2,0,2846.78,1423.39
+P0317,psychiatry,Pinecrest Medical Group,2,1,2,0,2832.0,1416.0
+P0318,psychiatry,Pembroke Pines West Medical Group,1,1,1,0,172.95,172.95
+P0320,psychiatry,Hollywood Medical Group,1,1,1,0,116.21,116.21
+P0323,psychiatry,Fort Lauderdale Medical Group,3,2,3,0,3163.8,1054.6
+P0324,psychiatry,Westchester Medical Group,1,1,1,0,1740.2,1740.2
+P0325,psychiatry,Westchester Medical Group,2,1,2,0,3694.11,1847.05
+P0328,psychiatry,Pinecrest Medical Group,1,1,1,0,373.14,373.14
+P0330,psychiatry,Hollywood Medical Group,1,1,1,0,4279.15,4279.15
+P0331,psychiatry,Pembroke Pines West Medical Group,2,1,2,0,2732.88,1366.44
+P0332,psychiatry,Hialeah Medical Group,3,2,3,0,6048.07,2016.02
+P0335,psychiatry,Hollywood Medical Group,2,1,2,1,4255.94,2127.97
+P0339,psychiatry,Westchester Medical Group,3,2,3,0,3504.91,1168.3
+P0340,psychiatry,Hialeah Medical Group,2,1,2,0,3636.31,1818.15
+P0341,psychiatry,The Hammocks Medical Group,1,1,1,0,0.0,0.0
+P0347,psychiatry,Fort Lauderdale Medical Group,1,1,1,0,2068.11,2068.11
+P0348,psychiatry,Hialeah Gardens Medical Group,3,2,3,0,5630.42,1876.81
+P0349,psychiatry,Pinecrest Medical Group,2,1,2,0,1869.43,934.72
+P0350,psychiatry,Fort Lauderdale Medical Group,3,2,1,0,3603.82,3603.82
+P0354,psychiatry,Little Havana Medical Group,2,1,2,0,1424.51,712.25
+P0355,psychiatry,Hollywood Medical Group,1,1,1,0,1415.14,1415.14
+P0357,psychiatry,Hialeah Medical Group,1,1,1,0,787.42,787.42
+P0358,psychiatry,Fort Lauderdale Medical Group,1,1,1,0,1721.77,1721.77
+P0359,psychiatry,Little Havana Medical Group,2,1,1,0,2567.06,2567.06
+P0360,psychiatry,Hollywood Medical Group,1,1,1,0,673.02,673.02
+P0361,psychiatry,The Hammocks Medical Group,2,1,1,0,486.57,486.57
+P0363,psychiatry,Kendall Medical Group,2,1,2,0,1198.51,599.25

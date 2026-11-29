@@ -1,16 +1,17 @@
-"""Generate the synthetic data for AI Part 3 (Provider Network Access and Cost Planner).
+"""Generate the NLP data for AI Part 3 (Provider Network Access and Cost Planner).
 
-Everything is made up and seeded (seed 42), so every run gives the same files.
-No real patients, providers, or claims are used.
-
-Outputs (under data/):
-  kb/county_grid.csv     40 x 30 grid of a South Florida style county (0 = open, 1 = water or barrier)
-  kb/zip_cells.csv       ZIP code -> grid cell (row, col)
-  kb/providers.csv       provider directory (specialty, cell, network status, hours, languages, panel)
+The knowledge base in data/kb/ is no longer made up here. It comes from Provider_Network/ (copied in by
+Provider_Network/src/distribute.py):
+  kb/county_grid.csv     real 1-mile grid of Broward and Miami-Dade (1 = water, from Census TIGER)
+  kb/zip_cells.csv       ZIP code -> grid cell (Census ZCTA centers)
+  kb/providers.csv       our plan's directory, built from the Humana and Sunshine Medicaid directories
+                         (real specialty, office, languages; made-up names, hours and panels)
   kb/access_standards.csv  max distance per specialty (CMS large metro, 42 CFR 422.116)
+This script makes the member requests, seeded (seed 42), using the doctors' made-up names:
   nlp/requests.csv       labeled member requests: utterance, intent, gold slots
   nlp/nlp_label_map.csv  intent descriptions
   (data/nlp/rule_catalog.csv and challenge_requests.csv are hand-written, not generated)
+No real patients or claims are used.
 """
 from pathlib import Path
 import numpy as np
@@ -20,22 +21,9 @@ SEED = 42
 ROOT = Path(__file__).resolve().parents[1]
 KB, NLP = ROOT / "data" / "kb", ROOT / "data" / "nlp"
 
-ROWS, COLS = 40, 30  # one cell = one mile; north is row 0
 
-ZIPS = {  # ZIP: (row, col, area)  placed to look like Broward (north) and Miami-Dade (south)
-    "33309": (3, 22, "Fort Lauderdale"), "33317": (5, 15, "Plantation"),
-    "33024": (11, 19, "Hollywood"), "33025": (11, 13, "Miramar"),
-    "33027": (10, 8, "Pembroke Pines"), "33029": (8, 6, "Pembroke Pines West"),
-    "33015": (15, 17, "Miami Gardens"), "33014": (16, 13, "Hialeah Gardens"),
-    "33012": (18, 15, "Hialeah"), "33135": (22, 20, "Little Havana"),
-    "33139": (23, 26, "Miami Beach"), "33155": (25, 15, "Westchester"),
-    "33156": (28, 19, "Pinecrest"), "33176": (30, 14, "Kendall"),
-    "33186": (32, 9, "The Hammocks"), "33030": (37, 7, "Homestead"),
-}
+ZIPS = list(pd.read_csv(KB / "zip_cells.csv", dtype={"zip": str})["zip"]) if (KB / "zip_cells.csv").exists() else []
 
-# CMS large metro maximum distance in miles, 42 CFR 422.116(d)(2), Table 1
-STANDARDS = {"primary care": 5, "cardiology": 10, "dermatology": 10, "endocrinology": 15,
-             "ob-gyn": 15, "orthopedic surgery": 10, "psychiatry": 10}
 
 # how people actually say each specialty -> canonical specialty
 SPECIALTY_WORDS = {
@@ -48,72 +36,6 @@ SPECIALTY_WORDS = {
     "psychiatry": ["psychiatrist", "mental health doctor", "psychiatry"],
 }
 LANGS = ["Spanish", "Haitian Creole", "Portuguese", "English"]
-LAST = ["Garcia", "Rodriguez", "Martinez", "Hernandez", "Lopez", "Gonzalez", "Perez", "Sanchez", "Ramirez", "Torres",
-        "Pierre", "Jean-Baptiste", "Joseph", "Charles", "Silva", "Santos", "Oliveira", "Smith", "Johnson", "Williams",
-        "Brown", "Jones", "Miller", "Davis", "Wilson", "Moore", "Taylor", "Anderson", "Thomas", "Jackson", "White",
-        "Harris", "Clark", "Lewis", "Walker", "Hall", "Allen", "Young", "King", "Wright", "Scott", "Green", "Baker",
-        "Adams", "Nelson", "Hill", "Campbell", "Mitchell", "Roberts", "Carter", "Phillips", "Evans", "Turner", "Diaz",
-        "Cruz", "Reyes", "Morales", "Ortiz", "Gutierrez", "Chavez", "Ramos", "Vargas", "Castillo", "Mendoza", "Rivera",
-        "Alvarez", "Romero", "Herrera", "Medina", "Aguilar", "Vega", "Castro", "Ruiz", "Fernandez", "Jimenez", "Moreno",
-        "Delgado", "Soto", "Rojas", "Navarro", "Guerrero", "Rios", "Valdez", "Salazar", "Fuentes", "Cabrera", "Acosta",
-        "Figueroa", "Molina", "Suarez", "Pacheco", "Espinoza", "Cortes", "Sandoval", "Miranda", "Luna", "Ibarra",
-        "Beaumont", "Dupont", "Laurent", "Moise", "Etienne", "Toussaint", "Desir", "Augustin", "Baptiste", "Louis",
-        "Costa", "Pereira", "Almeida", "Ferreira", "Carvalho", "Gomes", "Ribeiro", "Martins", "Rocha", "Lima",
-        "Bennett", "Coleman", "Foster", "Hughes", "Price"]
-
-
-def make_grid(rng):
-    g = np.zeros((ROWS, COLS), dtype=int)
-    g[:, 0:3] = 1                                   # Everglades edge (west)
-    g[:, 28:30] = 1                                 # Atlantic Ocean (east)
-    g[18:34, 23:25] = 1                             # Biscayne Bay
-    g[24:34, 25:28] = 1                             # bay widens to the south
-    g[21, 23:25] = 0; g[25, 23:25] = 0              # two causeways to the beach
-    g[13, 3:28] = 1                                 # county-line canal
-    for c in (6, 12, 18, 22, 26):                   # bridges over the canal
-        g[13, c] = 0
-    lakes = rng.random((ROWS, COLS)) < 0.05         # scattered lakes and closed roads
-    g[lakes] = 1
-    for r, c, _ in ZIPS.values():                   # ZIP centers must be on land
-        g[r, c] = 0
-    return g
-
-
-def make_providers(rng, grid):
-    open_cells = np.argwhere(grid == 0)
-    zip_rc = np.array([(r, c) for r, c, _ in ZIPS.values()])
-    rows, pid = [], 1
-    # how many providers of each specialty (primary care is the biggest group)
-    counts = {"primary care": 45, "cardiology": 16, "dermatology": 12, "endocrinology": 8,
-              "ob-gyn": 14, "orthopedic surgery": 12, "psychiatry": 13}
-    names = rng.permutation(LAST)
-    for spec, n in counts.items():
-        for _ in range(n):
-            # most offices sit near a ZIP center, some are out on their own
-            if rng.random() < 0.8:
-                r0, c0 = zip_rc[rng.integers(len(zip_rc))]
-                near = open_cells[(np.abs(open_cells[:, 0] - r0) <= 3) & (np.abs(open_cells[:, 1] - c0) <= 3)]
-                r, c = near[rng.integers(len(near))]
-            else:
-                r, c = open_cells[rng.integers(len(open_cells))]
-            langs = ["English"] + [l for l in ("Spanish", "Haitian Creole", "Portuguese")
-                                   if rng.random() < {"Spanish": 0.55, "Haitian Creole": 0.12, "Portuguese": 0.08}[l]]
-            start = int(rng.choice([7, 8, 9]))
-            end = int(rng.choice([16, 17, 18, 19, 20], p=[0.2, 0.35, 0.25, 0.12, 0.08]))
-            cap = int(rng.choice([800, 1200, 1500, 2000])) if spec == "primary care" else int(rng.choice([300, 500, 700]))
-            rows.append({
-                "provider_id": f"P{pid:04d}",
-                "name": f"Dr. {names[(pid - 1) % len(names)]}",
-                "specialty": spec, "row": int(r), "col": int(c),
-                "in_network": int(rng.random() < 0.82),
-                "accepting_new": int(rng.random() < 0.75),
-                "languages": ";".join(langs),
-                "open_hour": start, "close_hour": end,
-                "panel_capacity": cap,
-                "panel_size": int(cap * rng.uniform(0.45, 1.0)),
-            })
-            pid += 1
-    return pd.DataFrame(rows)
 
 
 def make_requests(rng, providers, n=600):
@@ -216,12 +138,8 @@ def make_requests(rng, providers, n=600):
 def main():
     rng = np.random.default_rng(SEED)
     KB.mkdir(parents=True, exist_ok=True); NLP.mkdir(parents=True, exist_ok=True)
-    grid = make_grid(rng)
-    pd.DataFrame(grid).to_csv(KB / "county_grid.csv", index=False, header=False)
-    pd.DataFrame([{"zip": z, "row": r, "col": c, "area": a} for z, (r, c, a) in ZIPS.items()]).to_csv(KB / "zip_cells.csv", index=False)
-    pd.DataFrame([{"specialty": s, "max_miles": m} for s, m in STANDARDS.items()]).to_csv(KB / "access_standards.csv", index=False)
-    prov = make_providers(rng, grid)
-    prov.to_csv(KB / "providers.csv", index=False)
+    grid = pd.read_csv(KB / "county_grid.csv", header=None).values
+    prov = pd.read_csv(KB / "providers.csv")
     req = make_requests(rng, prov)
     req.to_csv(NLP / "requests.csv", index=False)
     pd.DataFrame([
@@ -230,7 +148,7 @@ def main():
         ("change_pcp", "change the member's primary care provider (PCP)"),
         ("report_access_issue", "report that care is too far away or unavailable (network adequacy complaint)"),
     ], columns=["intent", "description"]).to_csv(NLP / "nlp_label_map.csv", index=False)
-    print(f"grid {grid.shape} ({grid.mean():.1%} blocked) | {len(prov)} providers | {len(req)} requests")
+    print(f"grid {grid.shape} ({grid.mean():.1%} water) | {len(prov)} providers | {len(req)} requests")
     print(req.intent.value_counts().to_string())
 
 

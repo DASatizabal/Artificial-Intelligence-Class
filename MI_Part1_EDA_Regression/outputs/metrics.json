@@ -19,88 +19,81 @@
   "scores": [
     {
       "model": "Mean of training rows",
-      "MAE": 2446.353,
-      "RMSE": 7758.0,
-      "R2": -0.0
+      "MAE": 2293.865,
+      "RMSE": 5713.746,
+      "R2": -0.002
     },
     {
       "model": "Last quarter repeats",
-      "MAE": 2609.799,
-      "RMSE": 8837.355,
-      "R2": -0.298
+      "MAE": 2625.297,
+      "RMSE": 7054.619,
+      "R2": -0.527
     },
     {
       "model": "Linear regression",
-      "MAE": 2167.622,
-      "RMSE": 7425.549,
-      "R2": 0.084
+      "MAE": 2061.44,
+      "RMSE": 5397.175,
+      "R2": 0.106
     },
     {
       "model": "Log model, typical member (median)",
-      "MAE": 1834.406,
-      "RMSE": 8099.361,
-      "R2": -0.09
+      "MAE": 1692.238,
+      "RMSE": 5488.799,
+      "R2": 0.076
     }
   ],
   "linear_coefficients_per_1sd": {
-    "cost_prior_12m": 851.9,
-    "chronic_conditions": 631.3,
-    "plan_type_Medicare Advantage": 431.7,
-    "age": 346.0,
-    "plan_type_Medicaid": -269.3,
-    "admits_12m": -246.9,
-    "plan_type_Unknown": -230.7,
-    "er_visits_6m": 223.7,
-    "saw_pcp_last_3m": -221.4,
-    "cost_month": 74.0,
-    "plan_type_Marketplace": 68.3,
-    "cost_prior_3m": -58.3,
-    "sex_M": 51.0,
-    "sex_F": -51.0,
-    "county_Miami-Dade": -17.9,
-    "county_Broward": 17.9,
-    "miles_to_pcp": -4.2
+    "chronic_conditions": 792.1,
+    "cost_prior_12m": 577.1,
+    "er_visits_6m": 321.7,
+    "plan_type_Medicare Advantage": 283.6,
+    "cost_prior_3m": 223.0,
+    "age": 208.7,
+    "plan_type_Medicaid": -186.0,
+    "plan_type_Unknown": -153.4,
+    "saw_pcp_last_3m": -80.2,
+    "cost_month": -62.8,
+    "plan_type_Marketplace": 55.8,
+    "sex_F": 40.3,
+    "sex_M": -40.3,
+    "admits_12m": -38.4,
+    "county_Miami-Dade": -31.2,
+    "county_Broward": 31.2,
+    "miles_to_pcp": -5.3
   },
   "correlations": {
-    "saw_pcp_last_3m": -0.003,
-    "miles_to_pcp": 0.033,
-    "cost_month": 0.11,
-    "cost_prior_3m": 0.145,
-    "admits_12m": 0.18,
-    "age": 0.217,
-    "er_visits_6m": 0.243,
-    "cost_prior_12m": 0.249,
-    "chronic_conditions": 0.258
+    "miles_to_pcp": 0.023,
+    "saw_pcp_last_3m": 0.031,
+    "cost_month": 0.093,
+    "cost_prior_3m": 0.165,
+    "admits_12m": 0.193,
+    "er_visits_6m": 0.216,
+    "age": 0.223,
+    "cost_prior_12m": 0.251,
+    "chronic_conditions": 0.276
   },
   "access_bands": [
     {
       "miles_to_pcp": "0-2",
-      "rows": 15731,
+      "rows": 20526,
       "saw_pcp": 0.693,
-      "er_6m": 0.543,
-      "next_q_cost": 1839.499
+      "er_6m": 0.57,
+      "next_q_cost": 1797.451
     },
     {
       "miles_to_pcp": "3-5",
-      "rows": 13276,
-      "saw_pcp": 0.55,
-      "er_6m": 0.766,
-      "next_q_cost": 1984.59
+      "rows": 10614,
+      "saw_pcp": 0.545,
+      "er_6m": 0.687,
+      "next_q_cost": 1896.091
     },
     {
       "miles_to_pcp": "6-8",
-      "rows": 1690,
-      "saw_pcp": 0.405,
-      "er_6m": 1.038,
-      "next_q_cost": 2663.031
-    },
-    {
-      "miles_to_pcp": "9+",
-      "rows": 803,
-      "saw_pcp": 0.138,
-      "er_6m": 1.164,
-      "next_q_cost": 2704.196
+      "rows": 360,
+      "saw_pcp": 0.447,
+      "er_6m": 1.244,
+      "next_q_cost": 3360.912
     }
   ],
-  "negative_predictions_linear": 126
+  "negative_predictions_linear": 189
 }

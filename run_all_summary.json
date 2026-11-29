@@ -1,65 +1,107 @@
 {
- "total_seconds": 320.4,
+ "total_seconds": 504.8,
  "all_ok": true,
  "steps": [
   {
+   "step": "Our plan's network from Humana + Sunshine",
+   "folder": "Provider_Network",
+   "seconds": 0.5,
+   "ok": true
+  },
+  {
+   "step": "Share network + real map",
+   "folder": "Provider_Network",
+   "seconds": 0.0,
+   "ok": true
+  },
+  {
    "step": "AI1 generate members",
    "folder": "AI_Part1_Search_CSP",
-   "seconds": 0.6,
+   "seconds": 0.4,
+   "ok": true
+  },
+  {
+   "step": "Share members + open slots",
+   "folder": "Provider_Network",
+   "seconds": 0.0,
    "ok": true
   },
   {
    "step": "MI1 generate claims",
    "folder": "MI_Part1_EDA_Regression",
-   "seconds": 1.1,
+   "seconds": 0.8,
    "ok": true
   },
   {
    "step": "MI2 generate claims",
    "folder": "MI_Part2_Classification",
-   "seconds": 1.0,
+   "seconds": 0.8,
    "ok": true
   },
   {
    "step": "MI3 generate claims",
    "folder": "MI_Part3_Neural",
-   "seconds": 0.9,
+   "seconds": 0.8,
+   "ok": true
+  },
+  {
+   "step": "Share claims",
+   "folder": "Provider_Network",
+   "seconds": 0.0,
    "ok": true
   },
   {
    "step": "MI1 EDA + regression",
    "folder": "MI_Part1_EDA_Regression",
-   "seconds": 3.6,
+   "seconds": 2.6,
    "ok": true
   },
   {
    "step": "MI2 classification",
    "folder": "MI_Part2_Classification",
-   "seconds": 4.4,
+   "seconds": 3.7,
+   "ok": true
+  },
+  {
+   "step": "Share high-cost flags",
+   "folder": "Provider_Network",
+   "seconds": 0.0,
    "ok": true
   },
   {
    "step": "AI1 search + CSP planner",
    "folder": "AI_Part1_Search_CSP",
-   "seconds": 30.1,
+   "seconds": 75.8,
    "ok": true
   },
   {
    "step": "AI2 generate documents",
    "folder": "AI_Part2_Perception",
-   "seconds": 4.4,
+   "seconds": 4.3,
+   "ok": true
+  },
+  {
+   "step": "Share documents",
+   "folder": "Provider_Network",
+   "seconds": 0.4,
    "ok": true
   },
   {
    "step": "AI2 perception",
    "folder": "AI_Part2_Perception",
-   "seconds": 11.6,
+   "seconds": 11.2,
    "ok": true
   },
   {
    "step": "AI3 generate NLP data",
    "folder": "AI_Part3_NLP_KR",
    "seconds": 0.4,
+   "ok": true
+  },
+  {
+   "step": "Share requests",
+   "folder": "Provider_Network",
+   "seconds": 0.0,
    "ok": true
   },
   {
@@ -71,55 +113,67 @@
   {
    "step": "MI3 generate documents",
    "folder": "MI_Part3_Neural",
-   "seconds": 4.3,
+   "seconds": 4.5,
    "ok": true
   },
   {
    "step": "MI3 neural models",
    "folder": "MI_Part3_Neural",
-   "seconds": 36.3,
+   "seconds": 37.0,
    "ok": true
   },
   {
    "step": "Integrated pipeline (Parts 1-3)",
    "folder": "Integrated_Pipeline",
-   "seconds": 51.8,
+   "seconds": 109.3,
    "ok": true
   },
   {
    "step": "AI4 Bayes net, Q-learning, minimax",
    "folder": "AI_Part4_Probabilistic_RL_Adversarial",
-   "seconds": 25.2,
+   "seconds": 47.2,
    "ok": true
   },
   {
    "step": "MI4 sequence models",
    "folder": "MI_Part4_Sequential",
-   "seconds": 48.6,
+   "seconds": 50.8,
+   "ok": true
+  },
+  {
+   "step": "MI5 generate visit graph",
+   "folder": "MI_Part5_Final_System",
+   "seconds": 3.1,
    "ok": true
   },
   {
    "step": "MI5 integrated system DAG",
    "folder": "MI_Part5_Final_System",
-   "seconds": 67.2,
+   "seconds": 64.5,
    "ok": true
   },
   {
    "step": "MI5 tests",
    "folder": "MI_Part5_Final_System",
-   "seconds": 4.3,
+   "seconds": 4.1,
+   "ok": true
+  },
+  {
+   "step": "AI5 build scenario (requests, sensors)",
+   "folder": "AI_Part5_Agent_Swarm",
+   "seconds": 0.4,
    "ok": true
   },
   {
    "step": "AI5 agent swarm, all scenarios",
    "folder": "AI_Part5_Agent_Swarm",
-   "seconds": 10.7,
+   "seconds": 38.9,
    "ok": true
   },
   {
    "step": "AI5 tests",
    "folder": "AI_Part5_Agent_Swarm",
-   "seconds": 11.1,
+   "seconds": 40.3,
    "ok": true
   },
   {

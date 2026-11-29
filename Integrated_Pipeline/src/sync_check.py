@@ -12,7 +12,7 @@ from parts import REPO, AI1, AI2, AI3, MI1, MI2, MI3
 
 AI4, AI5 = REPO / "AI_Part4_Probabilistic_RL_Adversarial", REPO / "AI_Part5_Agent_Swarm"
 MI4, MI5 = REPO / "MI_Part4_Sequential", REPO / "MI_Part5_Final_System"
-KB = ["county_grid.csv", "zip_cells.csv", "providers.csv", "access_standards.csv", "provider_slots.csv"]
+KB = ["county_grid.csv", "zip_cells.csv", "providers.csv", "access_standards.csv", "provider_slots.csv", "canal_cells.csv"]
 
 # each group: every (Part folder, relative path) pair must hold an identical file
 GROUPS = {f"kb/{f}": [(p, f"data/kb/{f}") for p in ([AI1, AI3, MI1, MI2, MI3, AI4, AI5] if f != "provider_slots.csv" else [AI1, MI1, MI2, MI3, AI4, AI5])]

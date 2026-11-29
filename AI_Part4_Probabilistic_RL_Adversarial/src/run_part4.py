@@ -31,8 +31,17 @@ NUM = ["age", "chronic_conditions", "miles_to_pcp", "saw_pcp_last_3m", "er_visit
        "cost_month", "cost_prior_3m", "cost_prior_12m"]
 CAT = ["sex", "county", "plan_type"]
 C_FP, C_FN = 50.0, 500.0        # assumed: a wasted outreach call vs a missed high-cost member (see README)
-GOAL = (32, 12)                 # Dr. Rios's office (P0001), the busiest primary care doctor in AI Part 1
-FLOOD = [(r, c) for r in (29, 30) for c in range(6, 19)]   # storm: two flooded rows north of the office
+GOAL = (34, 17)                 # the Westchester (33155) office of Dr. Wright and Dr. Louis (P0036, P0024): the busiest
+                                # primary care office in AI Part 1 (5 members each)
+FLOOD_CANALS = ("Tamiami Canal (C-4)", "Coral Gables Canal")   # the real canals just north of that office
+
+
+def flood_cells(grid):
+    """Storm: the land cells along the two canals, plus the row just north of them, go under water."""
+    cc = pd.read_csv(ROOT / "data" / "kb" / "canal_cells.csv")
+    cc = cc[cc["canal"].isin(FLOOD_CANALS)]
+    cells = {(int(r), int(c)) for r, c in zip(cc["row"], cc["col"])} | {(int(r) - 1, int(c)) for r, c in zip(cc["row"], cc["col"])}
+    return sorted(x for x in cells if x != GOAL and grid[x] == 0)
 
 
 def calib_gap(p, y, bins=10):
@@ -159,14 +168,15 @@ def rl_part(kb):
             sens.append({"eps_decay": eps_decay, "alpha0": alpha0, "convergence_episode": qr.convergence_episode(Rs),
                          "avg_return_last100": round(float(Rs[-100:].mean()), 2), **qr.evaluate(env, Qs, kb.astar)})
 
-    # storm: two rows flood; compare relearning from the old policy vs starting over, same budget
+    # storm: the canal cells flood; compare relearning from the old policy vs starting over, same budget
     flooded = kb.grid.copy()
+    FLOOD = flood_cells(kb.grid)
     for r, c in FLOOD:
         flooded[r, c] = 1
     env2 = qr.GridWorld(flooded, GOAL)
     kb2 = KnowledgeBase(ROOT / "data" / "kb"); kb2.grid = flooded; kb2._cache = {}
     before = qr.evaluate(env2, Q, kb2.astar)
-    storm = {"flooded_cells": len(FLOOD), "old_policy_on_flooded_map": before}
+    storm = {"flooded_cells": len(FLOOD), "flooded_canals": list(FLOOD_CANALS), "old_policy_on_flooded_map": before}
     for tag, Qinit in (("warm start (keep old Q)", Q), ("from scratch", None)):
         Q2, _ = qr.train(env2, episodes=800, eps0=0.3, seed=SEED, Q=Qinit)
         storm[tag] = qr.evaluate(env2, Q2, kb2.astar)

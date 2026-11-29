@@ -1,196 +1,196 @@
 {
   "seed": 42,
   "bayes_net": {
-    "cutoff_dollars": 3904.47,
+    "cutoff_dollars": 3625.42,
     "train_rows": 13500,
     "test_rows": 3000,
     "queries": {
       "P(ER | distance)": {
-        "0-2": 0.3685,
-        "3-5": 0.4522,
-        "6+": 0.5247
+        "0-2": 0.3747,
+        "3-5": 0.4343,
+        "6+": 0.6318
       },
       "P(saw PCP | distance)": {
-        "0-2": 0.6956,
-        "3-5": 0.5646,
-        "6+": 0.2883
+        "0-2": 0.6997,
+        "3-5": 0.5513,
+        "6+": 0.4817
       },
       "P(high-cost | distance)": {
-        "0-2": 0.0908,
-        "3-5": 0.0939,
-        "6+": 0.0973
+        "0-2": 0.0965,
+        "3-5": 0.0976,
+        "6+": 0.0998
       },
       "P(high-cost | ER, chronic 3+)": {
-        "no ER": 0.1367,
-        "ER": 0.2235
+        "no ER": 0.1967,
+        "ER": 0.2506
       },
       "explaining away": {
-        "P(6+ mi)": 0.0647,
-        "P(6+ mi | ER)": 0.082,
-        "P(6+ mi | ER, chronic 3+)": 0.0823,
-        "P(6+ mi | ER, chronic 0)": 0.0923
+        "P(6+ mi)": 0.0107,
+        "P(6+ mi | ER)": 0.0171,
+        "P(6+ mi | ER, chronic 3+)": 0.0091,
+        "P(6+ mi | ER, chronic 0)": 0.0239
       },
       "d-separation (age vs distance)": {
-        "P(6+ mi | age 65+)": 0.0647,
-        "P(6+ mi)": 0.0647,
-        "P(6+ mi | age 65+, high-cost)": 0.0681,
-        "P(6+ mi | high-cost)": 0.0681
+        "P(6+ mi | age 65+)": 0.0107,
+        "P(6+ mi)": 0.0107,
+        "P(6+ mi | age 65+, high-cost)": 0.0111,
+        "P(6+ mi | high-cost)": 0.0111
       }
     },
     "likelihood_weighting": {
-      "exact": 0.1264,
+      "exact": 0.1079,
       "runs": [
         {
           "samples": 100,
-          "estimate": 0.07,
-          "abs_error": 0.0564
+          "estimate": 0.0703,
+          "abs_error": 0.0376
         },
         {
           "samples": 1000,
-          "estimate": 0.1177,
-          "abs_error": 0.0087
+          "estimate": 0.1021,
+          "abs_error": 0.0058
         },
         {
           "samples": 10000,
-          "estimate": 0.1291,
-          "abs_error": 0.0027
+          "estimate": 0.1094,
+          "abs_error": 0.0015
         },
         {
           "samples": 50000,
-          "estimate": 0.1269,
-          "abs_error": 0.0005
+          "estimate": 0.1089,
+          "abs_error": 0.001
         }
       ]
     },
     "prediction": [
       {
         "model": "Bayesian network (6 nodes)",
-        "roc_auc": 0.7308,
-        "pr_auc": 0.2357,
-        "brier": 0.0842,
-        "calibration_gap": 0.015,
-        "mean_predicted": 0.1009,
-        "real_rate": 0.1017
+        "roc_auc": 0.7529,
+        "pr_auc": 0.2346,
+        "brier": 0.0825,
+        "calibration_gap": 0.0176,
+        "mean_predicted": 0.1016,
+        "real_rate": 0.0993
       },
       {
         "model": "Logistic regression, balanced (MI Part 2)",
-        "roc_auc": 0.7523,
-        "pr_auc": 0.3372,
-        "brier": 0.195,
-        "calibration_gap": 0.3133,
-        "mean_predicted": 0.4149,
-        "real_rate": 0.1017
+        "roc_auc": 0.7631,
+        "pr_auc": 0.3202,
+        "brier": 0.1968,
+        "calibration_gap": 0.3217,
+        "mean_predicted": 0.421,
+        "real_rate": 0.0993
       }
     ],
     "p_star": 0.0909,
     "threshold_policies": [
       {
         "policy": "BN at p* (cost-optimal)",
-        "flagged": 1008,
-        "recall": 0.6656,
-        "false_alarms": 805,
-        "missed": 102,
-        "cost_per_1000_members": 30417.0
+        "flagged": 962,
+        "recall": 0.6711,
+        "false_alarms": 762,
+        "missed": 98,
+        "cost_per_1000_members": 29033.0
       },
       {
         "policy": "BN top 10%",
-        "flagged": 366,
-        "recall": 0.3279,
-        "false_alarms": 266,
-        "missed": 205,
-        "cost_per_1000_members": 38600.0
+        "flagged": 348,
+        "recall": 0.3221,
+        "false_alarms": 252,
+        "missed": 202,
+        "cost_per_1000_members": 37867.0
       },
       {
         "policy": "Flag nobody",
         "flagged": 0,
         "recall": 0.0,
         "false_alarms": 0,
-        "missed": 305,
-        "cost_per_1000_members": 50833.0
+        "missed": 298,
+        "cost_per_1000_members": 49667.0
       },
       {
         "policy": "Flag everybody",
         "flagged": 3000,
         "recall": 1.0,
-        "false_alarms": 2695,
+        "false_alarms": 2702,
         "missed": 0,
-        "cost_per_1000_members": 44917.0
+        "cost_per_1000_members": 45033.0
       },
       {
         "policy": "LR balanced at 0.5",
-        "flagged": 989,
-        "recall": 0.6689,
-        "false_alarms": 785,
-        "missed": 101,
-        "cost_per_1000_members": 29917.0
+        "flagged": 978,
+        "recall": 0.6846,
+        "false_alarms": 774,
+        "missed": 94,
+        "cost_per_1000_members": 28567.0
       }
     ],
     "drift": [
       {
         "chronic": "0",
         "period": "before (2025)",
-        "P(ER | no checkup)": 0.2526,
-        "P(ER | checkup)": 0.2295,
-        "ratio": 1.101
+        "P(ER | no checkup)": 0.2688,
+        "P(ER | checkup)": 0.2174,
+        "ratio": 1.236
       },
       {
         "chronic": "0",
         "period": "after Pinecrest leaves (Jun-Sep 2026)",
-        "P(ER | no checkup)": 0.2796,
-        "P(ER | checkup)": 0.2487,
-        "ratio": 1.124
+        "P(ER | no checkup)": 0.2827,
+        "P(ER | checkup)": 0.2449,
+        "ratio": 1.154
       },
       {
         "chronic": "1-2",
         "period": "before (2025)",
-        "P(ER | no checkup)": 0.512,
-        "P(ER | checkup)": 0.4374,
-        "ratio": 1.17
+        "P(ER | no checkup)": 0.4364,
+        "P(ER | checkup)": 0.4143,
+        "ratio": 1.053
       },
       {
         "chronic": "1-2",
         "period": "after Pinecrest leaves (Jun-Sep 2026)",
-        "P(ER | no checkup)": 0.4986,
-        "P(ER | checkup)": 0.4416,
-        "ratio": 1.129
+        "P(ER | no checkup)": 0.4573,
+        "P(ER | checkup)": 0.4215,
+        "ratio": 1.085
       },
       {
         "chronic": "3+",
         "period": "before (2025)",
-        "P(ER | no checkup)": 0.6802,
-        "P(ER | checkup)": 0.6446,
-        "ratio": 1.055
+        "P(ER | no checkup)": 0.6228,
+        "P(ER | checkup)": 0.7055,
+        "ratio": 0.883
       },
       {
         "chronic": "3+",
         "period": "after Pinecrest leaves (Jun-Sep 2026)",
-        "P(ER | no checkup)": 0.708,
-        "P(ER | checkup)": 0.7037,
-        "ratio": 1.006
+        "P(ER | no checkup)": 0.7686,
+        "P(ER | checkup)": 0.6514,
+        "ratio": 1.18
       }
     ],
     "distance_shift": {
-      "share 6+ mi, 2025 training": 0.0647,
-      "share 6+ mi, Jun-Sep 2026": 0.1407
+      "share 6+ mi, 2025 training": 0.0107,
+      "share 6+ mi, Jun-Sep 2026": 0.0147
     },
     "risk_table": [
       {
         "chronic": "0",
-        "0-2 mi": 0.2031,
-        "3-5 mi": 0.2701,
-        "6+ mi": 0.3431
+        "0-2 mi": 0.2192,
+        "3-5 mi": 0.2729,
+        "6+ mi": 0.5353
       },
       {
         "chronic": "1-2",
-        "0-2 mi": 0.4143,
-        "3-5 mi": 0.5103,
-        "6+ mi": 0.5621
+        "0-2 mi": 0.3946,
+        "3-5 mi": 0.4654,
+        "6+ mi": 0.7098
       },
       {
         "chronic": "3+",
-        "0-2 mi": 0.6038,
-        "3-5 mi": 0.6831,
-        "6+ mi": 0.8289
+        "0-2 mi": 0.6797,
+        "3-5 mi": 0.7127,
+        "6+ mi": 0.5829
       }
     ]
   },
@@ -201,160 +201,164 @@
       "alpha0": 0.8,
       "tau": 500,
       "eps_decay": 0.998,
-      "train_seconds": 1.31,
-      "convergence_episode": 750,
-      "final_avg_return_last100": -1.75,
-      "start_cells": 881,
-      "reach_rate": 0.9069,
-      "optimal_rate": 0.8365,
-      "mean_extra_miles_when_reached": 0.18
+      "train_seconds": 1.29,
+      "convergence_episode": 5926,
+      "final_avg_return_last100": -9.79,
+      "start_cells": 1391,
+      "reach_rate": 0.7584,
+      "optimal_rate": 0.6391,
+      "mean_extra_miles_when_reached": 0.408
     },
     "sensitivity": [
       {
         "eps_decay": 0.99,
         "alpha0": 0.3,
-        "convergence_episode": 2264,
-        "avg_return_last100": -13.0,
-        "start_cells": 881,
-        "reach_rate": 0.6583,
-        "optimal_rate": 0.5891,
-        "mean_extra_miles_when_reached": 0.231
+        "convergence_episode": 3963,
+        "avg_return_last100": -69.87,
+        "start_cells": 1391,
+        "reach_rate": 0.4443,
+        "optimal_rate": 0.353,
+        "mean_extra_miles_when_reached": 0.469
       },
       {
         "eps_decay": 0.99,
         "alpha0": 0.8,
-        "convergence_episode": 782,
-        "avg_return_last100": -3.54,
-        "start_cells": 881,
-        "reach_rate": 0.9092,
-        "optimal_rate": 0.7571,
-        "mean_extra_miles_when_reached": 0.355
+        "convergence_episode": 3114,
+        "avg_return_last100": -24.59,
+        "start_cells": 1391,
+        "reach_rate": 0.7592,
+        "optimal_rate": 0.4357,
+        "mean_extra_miles_when_reached": 1.091
       },
       {
         "eps_decay": 0.998,
         "alpha0": 0.3,
-        "convergence_episode": 2281,
-        "avg_return_last100": -15.28,
-        "start_cells": 881,
-        "reach_rate": 0.6459,
-        "optimal_rate": 0.6107,
-        "mean_extra_miles_when_reached": 0.137
+        "convergence_episode": 3940,
+        "avg_return_last100": -51.93,
+        "start_cells": 1391,
+        "reach_rate": 0.4213,
+        "optimal_rate": 0.4062,
+        "mean_extra_miles_when_reached": 0.075
       },
       {
         "eps_decay": 0.998,
         "alpha0": 0.8,
-        "convergence_episode": 740,
-        "avg_return_last100": -3.1,
-        "start_cells": 881,
-        "reach_rate": 0.8978,
-        "optimal_rate": 0.8173,
-        "mean_extra_miles_when_reached": 0.215
+        "convergence_episode": 3896,
+        "avg_return_last100": -21.95,
+        "start_cells": 1391,
+        "reach_rate": 0.716,
+        "optimal_rate": 0.6075,
+        "mean_extra_miles_when_reached": 0.39
       },
       {
         "eps_decay": 0.9995,
         "alpha0": 0.3,
-        "convergence_episode": 2575,
-        "avg_return_last100": -16.11,
-        "start_cells": 881,
-        "reach_rate": 0.7435,
-        "optimal_rate": 0.681,
-        "mean_extra_miles_when_reached": 0.217
+        "convergence_episode": 3781,
+        "avg_return_last100": -43.48,
+        "start_cells": 1391,
+        "reach_rate": 0.4579,
+        "optimal_rate": 0.3889,
+        "mean_extra_miles_when_reached": 0.44
       },
       {
         "eps_decay": 0.9995,
         "alpha0": 0.8,
-        "convergence_episode": 1624,
-        "avg_return_last100": -7.53,
-        "start_cells": 881,
-        "reach_rate": 0.9274,
-        "optimal_rate": 0.9069,
-        "mean_extra_miles_when_reached": 0.054
+        "convergence_episode": 3097,
+        "avg_return_last100": -23.23,
+        "start_cells": 1391,
+        "reach_rate": 0.7491,
+        "optimal_rate": 0.7196,
+        "mean_extra_miles_when_reached": 0.086
       }
     ],
     "storm": {
-      "flooded_cells": 26,
+      "flooded_cells": 30,
+      "flooded_canals": [
+        "Tamiami Canal (C-4)",
+        "Coral Gables Canal"
+      ],
       "old_policy_on_flooded_map": {
-        "start_cells": 855,
-        "reach_rate": 0.2433,
-        "optimal_rate": 0.2257,
-        "mean_extra_miles_when_reached": 0.144
+        "start_cells": 1361,
+        "reach_rate": 0.2337,
+        "optimal_rate": 0.2101,
+        "mean_extra_miles_when_reached": 0.226
       },
       "warm start (keep old Q)": {
-        "start_cells": 855,
-        "reach_rate": 0.7006,
-        "optimal_rate": 0.6398,
-        "mean_extra_miles_when_reached": 0.184
+        "start_cells": 1361,
+        "reach_rate": 0.6407,
+        "optimal_rate": 0.5922,
+        "mean_extra_miles_when_reached": 0.158
       },
       "from scratch": {
-        "start_cells": 855,
-        "reach_rate": 0.6211,
-        "optimal_rate": 0.1322,
-        "mean_extra_miles_when_reached": 2.177
+        "start_cells": 1361,
+        "reach_rate": 0.3975,
+        "optimal_rate": 0.2145,
+        "mean_extra_miles_when_reached": 1.076
       },
       "astar_replan_note": "A* replans instantly on the flooded map because it knows the map; Q-learning must re-learn by driving."
     }
   },
   "stress_game": {
-    "setup_seconds": 3.44,
-    "placed_no_exit_no_recruit": 465,
+    "setup_seconds": 14.71,
+    "placed_no_exit_no_recruit": 537,
     "placed_if_group_leaves": {
-      "Pinecrest Medical Group": 402,
-      "Hollywood Medical Group": 423,
-      "Pembroke Pines Medical Group": 445,
-      "Hialeah Medical Group": 437,
-      "Hialeah Gardens Medical Group": 436,
-      "Miramar Medical Group": 459
+      "Miami Gardens Medical Group": 508,
+      "Hialeah Medical Group": 507,
+      "Kendall Medical Group": 497,
+      "Westchester Medical Group": 489,
+      "Miramar Medical Group": 505,
+      "Pembroke Pines Medical Group": 527
     },
     "recruit_shortlist": [
-      "P0024",
-      "P0021",
+      "P0004",
       "P0018",
-      "P0033",
-      "P0040",
-      "P0112",
-      "P0117",
-      "P0063"
+      "P0044",
+      "P0067",
+      "P0079",
+      "P0093",
+      "P0001",
+      "P0043"
     ],
     "exit_groups": [
-      "Pinecrest Medical Group",
-      "Hollywood Medical Group",
-      "Pembroke Pines Medical Group",
+      "Miami Gardens Medical Group",
       "Hialeah Medical Group",
-      "Hialeah Gardens Medical Group",
-      "Miramar Medical Group"
+      "Kendall Medical Group",
+      "Westchester Medical Group",
+      "Miramar Medical Group",
+      "Pembroke Pines Medical Group"
     ],
     "minimax_plain": {
-      "first_recruit": "P0024",
-      "worst_exit": "Pinecrest Medical Group",
-      "guaranteed_placed": 442,
+      "first_recruit": "P0043",
+      "worst_exit": "Westchester Medical Group",
+      "guaranteed_placed": 521,
       "nodes": 392
     },
     "minimax_alpha_beta": {
-      "first_recruit": "P0024",
-      "worst_exit": "Pinecrest Medical Group",
-      "guaranteed_placed": 442,
-      "nodes": 82
+      "first_recruit": "P0043",
+      "worst_exit": "Westchester Medical Group",
+      "guaranteed_placed": 521,
+      "nodes": 264
     },
-    "emergency_recruit_after_worst_exit": "P0021",
+    "emergency_recruit_after_worst_exit": "P0001",
     "expectimax_pinecrest_40pct": {
-      "first_recruit": "P0024",
-      "expected_placed": 462.4,
-      "worst_case_placed": 442
+      "first_recruit": "P0079",
+      "expected_placed": 384.6,
+      "worst_case_placed": 520
     },
     "expectimax_uniform": {
-      "first_recruit": "P0024",
-      "expected_placed": 470.33,
-      "worst_case_placed": 442
+      "first_recruit": "P0079",
+      "expected_placed": 534.17,
+      "worst_case_placed": 520
     },
     "exit_probabilities_assumed": {
-      "Pinecrest Medical Group": 0.4,
-      "Hollywood Medical Group": 0.12,
-      "Pembroke Pines Medical Group": 0.12,
+      "Miami Gardens Medical Group": 0.12,
       "Hialeah Medical Group": 0.12,
-      "Hialeah Gardens Medical Group": 0.12,
-      "Miramar Medical Group": 0.12
+      "Kendall Medical Group": 0.12,
+      "Westchester Medical Group": 0.12,
+      "Miramar Medical Group": 0.12,
+      "Pembroke Pines Medical Group": 0.12
     },
-    "leaf_evaluations_cached": 150
+    "leaf_evaluations_cached": 283
   },
-  "runtime_seconds": 23.4
+  "runtime_seconds": 45.5
 }

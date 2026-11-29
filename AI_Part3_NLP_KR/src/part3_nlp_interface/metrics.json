@@ -5,36 +5,36 @@
     "test": 182,
     "challenge": 36,
     "intent_counts": {
-      "find_provider": 271,
-      "change_pcp": 122,
-      "check_network": 121,
-      "report_access_issue": 92
+      "find_provider": 245,
+      "check_network": 136,
+      "report_access_issue": 114,
+      "change_pcp": 111
     },
-    "providers": 120
+    "providers": 364
   },
   "model_selection_cv_on_train": {
     "bow": {
-      "mean_macro_f1": 0.9894,
-      "std": 0.0154
+      "mean_macro_f1": 0.9931,
+      "std": 0.0092
     },
     "tfidf": {
-      "mean_macro_f1": 0.9893,
-      "std": 0.0102
+      "mean_macro_f1": 0.9953,
+      "std": 0.0057
     }
   },
-  "champion": "bow",
+  "champion": "tfidf",
   "intent_eval": {
     "bow_test": {
       "accuracy": 0.9945,
-      "macro_f1": 0.9941
+      "macro_f1": 0.9947
     },
     "bow_challenge": {
-      "accuracy": 0.8333,
-      "macro_f1": 0.8336
+      "accuracy": 0.8611,
+      "macro_f1": 0.8633
     },
     "tfidf_test": {
-      "accuracy": 0.9945,
-      "macro_f1": 0.9939
+      "accuracy": 1.0,
+      "macro_f1": 1.0
     },
     "tfidf_challenge": {
       "accuracy": 0.8333,
@@ -43,31 +43,31 @@
   },
   "top_terms": {
     "change_pcp": [
+      "to dr",
+      "pcp",
       "my",
       "to",
-      "dr",
-      "pcp",
-      "change"
+      "my primary"
     ],
     "check_network": [
+      "is dr",
       "dr",
       "plan",
-      "is",
       "covered",
-      "network"
+      "my plan"
     ],
     "find_provider": [
-      "need",
-      "zip",
-      "miles",
       "within",
-      "me"
+      "miles",
+      "need",
+      "find",
+      "thanks"
     ],
     "report_access_issue": [
       "no",
-      "near",
       "full",
-      "every",
+      "is full",
+      "too far",
       "too"
     ]
   },
@@ -121,42 +121,40 @@
     "recall": 1.0
   },
   "actions": {
-    "challenge:accept": 14,
-    "challenge:ask_clarify": 3,
+    "challenge:accept": 13,
+    "challenge:ask_clarify": 12,
     "challenge:block": 4,
-    "challenge:escalate": 2,
-    "challenge:inform": 7,
-    "challenge:reject": 6,
-    "test:accept": 95,
-    "test:ask_clarify": 13,
+    "challenge:inform": 6,
+    "challenge:reject": 1,
+    "test:accept": 85,
+    "test:ask_clarify": 12,
     "test:block": 3,
-    "test:escalate": 4,
-    "test:inform": 35,
-    "test:reject": 32
+    "test:escalate": 2,
+    "test:inform": 54,
+    "test:reject": 26
   },
   "rules_fired": {
-    "R13": 65,
-    "R11": 38,
-    "R15": 31,
-    "R5": 20,
-    "R16": 17,
-    "R2b": 13,
-    "R6": 11,
-    "R7": 10,
-    "R1b": 7,
-    "R12": 7,
+    "R13": 68,
+    "R15": 39,
+    "R11": 36,
+    "R16": 19,
+    "R4": 17,
+    "R0": 15,
+    "R12": 14,
+    "R7": 13,
+    "R2b": 10,
     "R8": 7,
-    "R3": 6,
-    "R14": 5,
-    "R0": 2,
-    "R4": 1,
-    "R1": 1,
+    "R6": 5,
+    "R14": 4,
+    "R1b": 4,
+    "R3": 3,
+    "R1": 2,
     "R2e": 1
   },
   "astar": {
-    "calls": 226,
-    "node_expansions": 7047,
+    "calls": 144,
+    "node_expansions": 4886,
     "providers_considered_without_pruning_note": "Manhattan lower bound stops the search once the top 3 are certain"
   },
-  "runtime_seconds": 1.02
+  "runtime_seconds": 1.0
 }

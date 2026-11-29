@@ -1,5 +1,5 @@
 # Tabular Q-learning on the county map (routing reward)
-goal_cell: [32, 12]                # Dr. Rios's office
+goal_cell: [34, 17]                # the busiest primary care office in AI Part 1 (Westchester, 33155)
 episodes: 6000
 gamma: 0.95
 alpha0: 0.8

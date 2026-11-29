@@ -4,6 +4,9 @@
     python run_all.py --no-tests   # skip the pytest suites
 
 Order (each step runs inside its own Part folder):
+  0. Provider_Network             -> our plan's network from the real Humana + Sunshine Medicaid directories
+                                     and the real Census map (offline: uses the committed market_providers.csv),
+                                     copied into every Part's data/kb
   1. AI Part 1 members            -> the 600 members every Part shares
   2. MI Parts 1-3 claims          -> member-month claims (same seed in every copy)
   3. MI Part 1, MI Part 2         -> regression; high-cost flags handed to the AI planner
@@ -13,6 +16,7 @@ Order (each step runs inside its own Part folder):
   7. AI Part 4, MI Part 4
   8. MI Part 5 DAG (+ tests), AI Part 5 swarm (+ tests)
   9. Final sync check: every shared copy still identical
+After each step that makes shared data, Provider_Network/src/distribute.py copies it to the Parts that use it.
 Writes run_all_summary.json (step, seconds, pass/fail) and run_all.log (full output).
 """
 import argparse
@@ -26,24 +30,33 @@ ROOT = Path(__file__).resolve().parent
 PY = sys.executable
 
 STEPS = [
+    ("Our plan's network from Humana + Sunshine", "Provider_Network", ["src/build_network.py", "network"]),
+    ("Share network + real map", "Provider_Network", ["src/distribute.py", "kb"]),
     ("AI1 generate members", "AI_Part1_Search_CSP", ["src/gen_members.py"]),
+    ("Share members + open slots", "Provider_Network", ["src/distribute.py", "members"]),
     ("MI1 generate claims", "MI_Part1_EDA_Regression", ["src/gen_claims.py"]),
     ("MI2 generate claims", "MI_Part2_Classification", ["src/gen_claims.py"]),
     ("MI3 generate claims", "MI_Part3_Neural", ["src/gen_claims.py"]),
+    ("Share claims", "Provider_Network", ["src/distribute.py", "claims"]),
     ("MI1 EDA + regression", "MI_Part1_EDA_Regression", ["src/run_mi_part1.py"]),
     ("MI2 classification", "MI_Part2_Classification", ["src/run_mi_part2.py"]),
+    ("Share high-cost flags", "Provider_Network", ["src/distribute.py", "flags"]),
     ("AI1 search + CSP planner", "AI_Part1_Search_CSP", ["src/run_part1.py"]),
     ("AI2 generate documents", "AI_Part2_Perception", ["src/gen_docs.py"]),
+    ("Share documents", "Provider_Network", ["src/distribute.py", "docs"]),
     ("AI2 perception", "AI_Part2_Perception", ["src/run_part2.py"]),
     ("AI3 generate NLP data", "AI_Part3_NLP_KR", ["src/gen_data.py"]),
+    ("Share requests", "Provider_Network", ["src/distribute.py", "nlp"]),
     ("AI3 NLP + rules", "AI_Part3_NLP_KR", ["src/run_part3.py"]),
     ("MI3 generate documents", "MI_Part3_Neural", ["src/gen_docs.py"]),
     ("MI3 neural models", "MI_Part3_Neural", ["src/run_part3.py"]),
     ("Integrated pipeline (Parts 1-3)", "Integrated_Pipeline", ["src/run_pipeline.py"]),
     ("AI4 Bayes net, Q-learning, minimax", "AI_Part4_Probabilistic_RL_Adversarial", ["src/run_part4.py"]),
     ("MI4 sequence models", "MI_Part4_Sequential", ["src/run_part4.py"]),
+    ("MI5 generate visit graph", "MI_Part5_Final_System", ["src/graph/gen_edges.py"]),
     ("MI5 integrated system DAG", "MI_Part5_Final_System", ["src/integration/orchestrate.py"]),
     ("MI5 tests", "MI_Part5_Final_System", ["-m", "pytest", "-q"]),
+    ("AI5 build scenario (requests, sensors)", "AI_Part5_Agent_Swarm", ["src/make_scenario.py"]),
     ("AI5 agent swarm, all scenarios", "AI_Part5_Agent_Swarm", ["run_part5.py", "--scenario", "all"]),
     ("AI5 tests", "AI_Part5_Agent_Swarm", ["-m", "pytest", "-q"]),
     ("Final sync check", "Integrated_Pipeline", ["src/sync_check.py"]),
