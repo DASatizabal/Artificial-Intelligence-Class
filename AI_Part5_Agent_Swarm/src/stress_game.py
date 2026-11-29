@@ -28,8 +28,10 @@ class StressGame:
         # doctors already open to new patients
         active = prov[(prov.in_network == 1) & (prov.new_slots > 0)]
         # recruits: out-of-network doctors with room on their panel; a contract opens up to 20 seats,
-        # a third of them for high-cost members (same ratio as the in-network caps)
-        cand = prov[prov.in_network == 0].copy()
+        # a third of them for high-cost members (same ratio as the in-network caps). Doctors on the OIG
+        # exclusion list (LEIE) can never be recruited: Medicaid can't pay them.
+        excluded = prov["leie_excluded"] == 1 if "leie_excluded" in prov else False
+        cand = prov[(prov.in_network == 0) & ~excluded].copy()
         cand["new_slots"] = np.minimum(recruit_seats, cand.panel_capacity - cand.panel_size).astype(int)
         cand["high_cost_cap"] = np.maximum(1, cand["new_slots"] // 3)
         cand = cand[cand.new_slots > 0]

@@ -121,7 +121,7 @@
         "drift_MAPE_total": 76.28,
         "drift_total_bias_pct": -76.34,
         "params": 23043.0,
-        "train_seconds": 5.83,
+        "train_seconds": 6.22,
         "epochs": 42.0,
         "test_high_cost_roc_auc": 0.7662
       },
@@ -136,7 +136,7 @@
         "drift_MAPE_total": 79.36,
         "drift_total_bias_pct": -79.39,
         "params": 20291.0,
-        "train_seconds": 11.83,
+        "train_seconds": 12.73,
         "epochs": 29.0,
         "test_high_cost_roc_auc": 0.7659
       },
@@ -166,7 +166,7 @@
         "drift_MAPE_total": 9.79,
         "drift_total_bias_pct": -9.84,
         "params": 23043.0,
-        "train_seconds": 3.48,
+        "train_seconds": 3.78,
         "epochs": 26.0,
         "test_high_cost_roc_auc": 0.7557
       },
@@ -181,7 +181,7 @@
         "drift_MAPE_total": 5.57,
         "drift_total_bias_pct": -5.62,
         "params": 20291.0,
-        "train_seconds": 5.33,
+        "train_seconds": 5.32,
         "epochs": 13.0,
         "test_high_cost_roc_auc": 0.7684
       }
@@ -206,38 +206,38 @@
       {
         "model": "LSTM (hidden 64)",
         "batch": 1,
-        "ms_mean": 0.154,
-        "ms_std": 0.04
+        "ms_mean": 0.163,
+        "ms_std": 0.039
       },
       {
         "model": "LSTM (hidden 64)",
         "batch": 32,
-        "ms_mean": 0.344,
-        "ms_std": 0.154
+        "ms_mean": 0.288,
+        "ms_std": 0.055
       },
       {
         "model": "Transformer (2 layers, 4 heads, d 32)",
         "batch": 1,
-        "ms_mean": 0.286,
-        "ms_std": 0.051
+        "ms_mean": 0.292,
+        "ms_std": 0.058
       },
       {
         "model": "Transformer (2 layers, 4 heads, d 32)",
         "batch": 32,
-        "ms_mean": 0.739,
-        "ms_std": 0.082
+        "ms_mean": 0.814,
+        "ms_std": 0.134
       },
       {
         "model": "Linear (ridge) on the flattened window",
         "batch": 1,
-        "ms_mean": 0.07,
+        "ms_mean": 0.079,
         "ms_std": 0.019
       },
       {
         "model": "Linear (ridge) on the flattened window",
         "batch": 32,
-        "ms_mean": 0.065,
-        "ms_std": 0.013
+        "ms_mean": 0.072,
+        "ms_std": 0.017
       }
     ],
     "attention_last_layer": [
@@ -301,7 +301,7 @@
     "vocab_size": 272,
     "challenge_unknown_word_share": 0.2727,
     "params": 86660,
-    "train_seconds": 14.6,
+    "train_seconds": 15.9,
     "epochs": 69,
     "results": [
       {
@@ -416,28 +416,28 @@
       {
         "model": "Transformer",
         "batch": 1,
-        "ms_mean": 0.972,
-        "ms_std": 0.222
+        "ms_mean": 1.185,
+        "ms_std": 0.289
       },
       {
         "model": "Bag-of-words + LR",
         "batch": 1,
-        "ms_mean": 0.16,
-        "ms_std": 0.027
+        "ms_mean": 0.154,
+        "ms_std": 0.017
       },
       {
         "model": "Transformer",
         "batch": 32,
-        "ms_mean": 3.526,
-        "ms_std": 0.273
+        "ms_mean": 5.081,
+        "ms_std": 1.009
       },
       {
         "model": "Bag-of-words + LR",
         "batch": 32,
-        "ms_mean": 0.309,
-        "ms_std": 0.053
+        "ms_mean": 0.481,
+        "ms_std": 0.085
       }
     ]
   },
-  "runtime_seconds": 47.5
+  "runtime_seconds": 51.0
 }

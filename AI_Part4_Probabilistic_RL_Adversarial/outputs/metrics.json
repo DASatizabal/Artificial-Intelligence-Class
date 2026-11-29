@@ -299,7 +299,7 @@
     }
   },
   "stress_game": {
-    "setup_seconds": 14.71,
+    "setup_seconds": 11.96,
     "placed_no_exit_no_recruit": 537,
     "placed_if_group_leaves": {
       "Miami Gardens Medical Group": 508,
@@ -307,17 +307,18 @@
       "Kendall Medical Group": 497,
       "Westchester Medical Group": 489,
       "Miramar Medical Group": 505,
-      "Pembroke Pines Medical Group": 527
+      "Pembroke Pines Medical Group": 527,
+      "Pinecrest Medical Group": 514
     },
     "recruit_shortlist": [
       "P0004",
       "P0018",
-      "P0044",
       "P0067",
       "P0079",
-      "P0093",
-      "P0001",
-      "P0043"
+      "P0041",
+      "P0033",
+      "P0152",
+      "P0140"
     ],
     "exit_groups": [
       "Miami Gardens Medical Group",
@@ -325,40 +326,42 @@
       "Kendall Medical Group",
       "Westchester Medical Group",
       "Miramar Medical Group",
-      "Pembroke Pines Medical Group"
+      "Pembroke Pines Medical Group",
+      "Pinecrest Medical Group"
     ],
     "minimax_plain": {
-      "first_recruit": "P0043",
+      "first_recruit": "P0004",
       "worst_exit": "Westchester Medical Group",
-      "guaranteed_placed": 521,
-      "nodes": 392
+      "guaranteed_placed": 503,
+      "nodes": 456
     },
     "minimax_alpha_beta": {
-      "first_recruit": "P0043",
+      "first_recruit": "P0004",
       "worst_exit": "Westchester Medical Group",
-      "guaranteed_placed": 521,
-      "nodes": 264
+      "guaranteed_placed": 503,
+      "nodes": 270
     },
-    "emergency_recruit_after_worst_exit": "P0001",
+    "emergency_recruit_after_worst_exit": "P0140",
     "expectimax_pinecrest_40pct": {
       "first_recruit": "P0079",
-      "expected_placed": 384.6,
-      "worst_case_placed": 520
+      "expected_placed": 526.4,
+      "worst_case_placed": 503
     },
     "expectimax_uniform": {
       "first_recruit": "P0079",
-      "expected_placed": 534.17,
-      "worst_case_placed": 520
+      "expected_placed": 525.71,
+      "worst_case_placed": 503
     },
     "exit_probabilities_assumed": {
-      "Miami Gardens Medical Group": 0.12,
-      "Hialeah Medical Group": 0.12,
-      "Kendall Medical Group": 0.12,
-      "Westchester Medical Group": 0.12,
-      "Miramar Medical Group": 0.12,
-      "Pembroke Pines Medical Group": 0.12
+      "Miami Gardens Medical Group": 0.09999999999999999,
+      "Hialeah Medical Group": 0.09999999999999999,
+      "Kendall Medical Group": 0.09999999999999999,
+      "Westchester Medical Group": 0.09999999999999999,
+      "Miramar Medical Group": 0.09999999999999999,
+      "Pembroke Pines Medical Group": 0.09999999999999999,
+      "Pinecrest Medical Group": 0.4
     },
-    "leaf_evaluations_cached": 283
+    "leaf_evaluations_cached": 278
   },
-  "runtime_seconds": 45.5
+  "runtime_seconds": 44.9
 }

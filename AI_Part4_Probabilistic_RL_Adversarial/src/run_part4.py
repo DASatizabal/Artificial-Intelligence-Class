@@ -34,6 +34,7 @@ C_FP, C_FN = 50.0, 500.0        # assumed: a wasted outreach call vs a missed hi
 GOAL = (34, 17)                 # the Westchester (33155) office of Dr. Wright and Dr. Louis (P0036, P0024): the busiest
                                 # primary care office in AI Part 1 (5 members each)
 FLOOD_CANALS = ("Tamiami Canal (C-4)", "Coral Gables Canal")   # the real canals just north of that office
+RISKY_GROUP = "Pinecrest Medical Group"   # leaves in June 2026 in the claims history; given a 40% chance in expectimax
 
 
 def flood_cells(grid):
@@ -209,11 +210,14 @@ def game_part(kb):
     slots = pd.read_csv(ROOT / "data" / "kb" / "provider_slots.csv")
     t0 = time.perf_counter()
     G = StressGame(kb, members, slots)
+    if RISKY_GROUP not in G.groups:          # the group the claims history shows leaving is always one of MIN's options
+        G.groups.append(RISKY_GROUP)
     setup = round(time.perf_counter() - t0, 2)
     plain = G.minimax(alpha_beta=False); ab = G.minimax(alpha_beta=True)
     exits = {g: G.value((), g) for g in G.groups}
-    probs_risky = {g: (0.4 if g == "Pinecrest Medical Group" else 0.6 / (len(G.groups) - 1)) for g in G.groups}
+    probs_risky = {g: (0.4 if g == RISKY_GROUP else 0.6 / (len(G.groups) - 1)) for g in G.groups}
     probs_uniform = {g: 1 / len(G.groups) for g in G.groups}
+    assert abs(sum(probs_risky.values()) - 1) < 1e-9 and abs(sum(probs_uniform.values()) - 1) < 1e-9
     ex_risky, rows_risky = G.expectimax(probs_risky)
     ex_uni, rows_uni = G.expectimax(probs_uniform)
     r1 = ab["first_recruit"]; g = ab["worst_exit"]; r2 = G.best_response(r1, g)

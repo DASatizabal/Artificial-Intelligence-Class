@@ -138,15 +138,17 @@
     "R15": 39,
     "R11": 36,
     "R16": 19,
-    "R4": 17,
     "R0": 15,
-    "R12": 14,
+    "R4": 13,
     "R7": 13,
     "R2b": 10,
+    "R17b": 9,
     "R8": 7,
     "R6": 5,
+    "R12": 5,
     "R14": 4,
     "R1b": 4,
+    "R17": 4,
     "R3": 3,
     "R1": 2,
     "R2e": 1
@@ -156,5 +158,5 @@
     "node_expansions": 4886,
     "providers_considered_without_pruning_note": "Manhattan lower bound stops the search once the top 3 are certain"
   },
-  "runtime_seconds": 1.0
+  "runtime_seconds": 1.02
 }

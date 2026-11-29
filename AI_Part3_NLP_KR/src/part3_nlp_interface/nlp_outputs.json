@@ -2143,11 +2143,12 @@
     },
     "valid": false,
     "action": "reject",
-    "msg": "That provider is out of network, so they cannot be your PCP.",
+    "msg": "That provider is on the federal OIG exclusion list, so Medicaid can't pay for their care. Please choose another PCP.",
     "facts": [
       "has_provider",
       "intent_change_pcp",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -2163,14 +2164,14 @@
         "then": "needs_provider"
       },
       {
-        "rule": "R4",
+        "rule": "R17",
         "if": [
           "intent_change_pcp",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:reject",
-        "message": "That provider is out of network, so they cannot be your PCP."
+        "message": "That provider is on the federal OIG exclusion list, so Medicaid can't pay for their care. Please choose another PCP."
       },
       {
         "rule": "Rt1",
@@ -2209,11 +2210,12 @@
     },
     "valid": false,
     "action": "inform",
-    "msg": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP.",
+    "msg": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP.",
     "facts": [
       "has_provider",
       "intent_check_network",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -2236,14 +2238,14 @@
         "then": "time_ok"
       },
       {
-        "rule": "R12",
+        "rule": "R17b",
         "if": [
           "intent_check_network",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:inform",
-        "message": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP."
+        "message": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP."
       },
       {
         "rule": "Rt3",
@@ -2341,11 +2343,12 @@
     },
     "valid": false,
     "action": "inform",
-    "msg": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP.",
+    "msg": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP.",
     "facts": [
       "has_provider",
       "intent_check_network",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -2368,14 +2371,14 @@
         "then": "time_ok"
       },
       {
-        "rule": "R12",
+        "rule": "R17b",
         "if": [
           "intent_check_network",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:inform",
-        "message": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP."
+        "message": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP."
       },
       {
         "rule": "Rt3",
@@ -3001,11 +3004,12 @@
     },
     "valid": false,
     "action": "reject",
-    "msg": "That provider is out of network, so they cannot be your PCP.",
+    "msg": "That provider is on the federal OIG exclusion list, so Medicaid can't pay for their care. Please choose another PCP.",
     "facts": [
       "has_provider",
       "intent_change_pcp",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -3021,14 +3025,14 @@
         "then": "needs_provider"
       },
       {
-        "rule": "R4",
+        "rule": "R17",
         "if": [
           "intent_change_pcp",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:reject",
-        "message": "That provider is out of network, so they cannot be your PCP."
+        "message": "That provider is on the federal OIG exclusion list, so Medicaid can't pay for their care. Please choose another PCP."
       },
       {
         "rule": "Rt1",
@@ -4195,11 +4199,12 @@
     },
     "valid": false,
     "action": "inform",
-    "msg": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP.",
+    "msg": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP.",
     "facts": [
       "has_provider",
       "intent_check_network",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -4222,14 +4227,14 @@
         "then": "time_ok"
       },
       {
-        "rule": "R12",
+        "rule": "R17b",
         "if": [
           "intent_check_network",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:inform",
-        "message": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP."
+        "message": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP."
       },
       {
         "rule": "Rt3",
@@ -5484,11 +5489,12 @@
     },
     "valid": false,
     "action": "inform",
-    "msg": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP.",
+    "msg": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP.",
     "facts": [
       "has_provider",
       "intent_check_network",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -5511,14 +5517,14 @@
         "then": "time_ok"
       },
       {
-        "rule": "R12",
+        "rule": "R17b",
         "if": [
           "intent_check_network",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:inform",
-        "message": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP."
+        "message": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP."
       },
       {
         "rule": "Rt3",
@@ -7608,11 +7614,12 @@
     },
     "valid": false,
     "action": "inform",
-    "msg": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP.",
+    "msg": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP.",
     "facts": [
       "has_provider",
       "intent_check_network",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -7635,14 +7642,14 @@
         "then": "time_ok"
       },
       {
-        "rule": "R12",
+        "rule": "R17b",
         "if": [
           "intent_check_network",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:inform",
-        "message": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP."
+        "message": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP."
       },
       {
         "rule": "Rt3",
@@ -9621,11 +9628,12 @@
     },
     "valid": false,
     "action": "reject",
-    "msg": "That provider is out of network, so they cannot be your PCP.",
+    "msg": "That provider is on the federal OIG exclusion list, so Medicaid can't pay for their care. Please choose another PCP.",
     "facts": [
       "has_provider",
       "intent_change_pcp",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -9641,14 +9649,14 @@
         "then": "needs_provider"
       },
       {
-        "rule": "R4",
+        "rule": "R17",
         "if": [
           "intent_change_pcp",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:reject",
-        "message": "That provider is out of network, so they cannot be your PCP."
+        "message": "That provider is on the federal OIG exclusion list, so Medicaid can't pay for their care. Please choose another PCP."
       },
       {
         "rule": "Rt1",
@@ -10164,11 +10172,12 @@
     },
     "valid": false,
     "action": "inform",
-    "msg": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP.",
+    "msg": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP.",
     "facts": [
       "has_provider",
       "intent_check_network",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_known",
       "time_ok",
@@ -10190,14 +10199,14 @@
         "then": "time_ok"
       },
       {
-        "rule": "R12",
+        "rule": "R17b",
         "if": [
           "intent_check_network",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:inform",
-        "message": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP."
+        "message": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP."
       },
       {
         "rule": "Rt3",
@@ -11180,11 +11189,12 @@
     },
     "valid": false,
     "action": "reject",
-    "msg": "That provider is out of network, so they cannot be your PCP.",
+    "msg": "That provider is on the federal OIG exclusion list, so Medicaid can't pay for their care. Please choose another PCP.",
     "facts": [
       "has_provider",
       "intent_change_pcp",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -11200,14 +11210,14 @@
         "then": "needs_provider"
       },
       {
-        "rule": "R4",
+        "rule": "R17",
         "if": [
           "intent_change_pcp",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:reject",
-        "message": "That provider is out of network, so they cannot be your PCP."
+        "message": "That provider is on the federal OIG exclusion list, so Medicaid can't pay for their care. Please choose another PCP."
       },
       {
         "rule": "Rt1",
@@ -12951,11 +12961,12 @@
     },
     "valid": false,
     "action": "inform",
-    "msg": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP.",
+    "msg": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP.",
     "facts": [
       "has_provider",
       "intent_check_network",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -12978,14 +12989,14 @@
         "then": "time_ok"
       },
       {
-        "rule": "R12",
+        "rule": "R17b",
         "if": [
           "intent_check_network",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:inform",
-        "message": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP."
+        "message": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP."
       },
       {
         "rule": "Rt3",
@@ -14286,11 +14297,12 @@
     },
     "valid": false,
     "action": "inform",
-    "msg": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP.",
+    "msg": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP.",
     "facts": [
       "has_provider",
       "intent_check_network",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -14313,14 +14325,14 @@
         "then": "time_ok"
       },
       {
-        "rule": "R12",
+        "rule": "R17b",
         "if": [
           "intent_check_network",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:inform",
-        "message": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP."
+        "message": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP."
       },
       {
         "rule": "Rt3",
@@ -15677,11 +15689,12 @@
     },
     "valid": false,
     "action": "inform",
-    "msg": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP.",
+    "msg": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP.",
     "facts": [
       "has_provider",
       "intent_check_network",
       "needs_provider",
+      "provider_excluded",
       "provider_has_capacity",
       "provider_is_pcp",
       "provider_known",
@@ -15704,14 +15717,14 @@
         "then": "time_ok"
       },
       {
-        "rule": "R12",
+        "rule": "R17b",
         "if": [
           "intent_check_network",
           "provider_known",
-          "not provider_in_network"
+          "provider_excluded"
         ],
         "then": "action:inform",
-        "message": "That provider is out of network. Ask me for an in-network provider by specialty and ZIP."
+        "message": "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP."
       },
       {
         "rule": "Rt3",

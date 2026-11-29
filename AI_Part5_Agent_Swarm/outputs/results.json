@@ -23,7 +23,7 @@
    "human_queue": 1,
    "csp_nodes": 23,
    "csp_backtracks": 0,
-   "run_time_s": 0.44
+   "run_time_s": 0.45
   },
   {
    "scenario": "rain",
@@ -48,7 +48,7 @@
    "human_queue": 1,
    "csp_nodes": 23,
    "csp_backtracks": 0,
-   "run_time_s": 0.49
+   "run_time_s": 0.57
   },
   {
    "scenario": "adversary",
@@ -73,7 +73,7 @@
    "human_queue": 1,
    "csp_nodes": 27,
    "csp_backtracks": 0,
-   "run_time_s": 15.87
+   "run_time_s": 13.06
   },
   {
    "scenario": "attack",
@@ -98,7 +98,7 @@
    "human_queue": 1,
    "csp_nodes": 24,
    "csp_backtracks": 0,
-   "run_time_s": 0.61
+   "run_time_s": 0.55
   }
  ],
  "ablation": [

@@ -35,6 +35,7 @@ RULES = [
     ("Rn2", ["intent_change_pcp"], "needs_provider", ""),
     ("R9", ["has_provider", "not provider_known"], "action:reject", "That provider is not in our directory."),
     ("R3", ["intent_change_pcp", "provider_known", "not provider_is_pcp"], "action:reject", "That provider is a specialist and cannot be assigned as a PCP."),
+    ("R17", ["intent_change_pcp", "provider_known", "provider_excluded"], "action:reject", "That provider is on the federal OIG exclusion list, so Medicaid can't pay for their care. Please choose another PCP."),
     ("R4", ["intent_change_pcp", "provider_known", "not provider_in_network"], "action:reject", "That provider is out of network, so they cannot be your PCP."),
     ("R5", ["intent_change_pcp", "provider_in_network", "not provider_accepting"], "action:reject", "That provider is not accepting new patients."),
     ("R10", ["intent_change_pcp", "provider_accepting", "not provider_has_capacity"], "action:reject", "That provider's panel is full."),
@@ -43,6 +44,7 @@ RULES = [
     ("R1", ["intent_change_pcp", "provider_known", "has_time", "not time_in_hours"], "action:reject", "The office is closed at the time you asked for."),
     ("R16", ["intent_change_pcp", "provider_is_pcp", "provider_in_network", "provider_accepting", "provider_has_capacity", "time_ok"], "action:accept", "PCP change can be submitted."),
     ("R11", ["intent_check_network", "provider_known", "provider_in_network"], "action:accept", "Yes, that provider is in network."),
+    ("R17b", ["intent_check_network", "provider_known", "provider_excluded"], "action:inform", "That provider is on the federal OIG exclusion list and can't be in any Medicaid network. Ask me for an in-network provider by specialty and ZIP."),
     ("R12", ["intent_check_network", "provider_known", "not provider_in_network"], "action:inform", "That provider is out of network. Ask me for an in-network provider by specialty and ZIP."),
     ("Rs1", ["intent_find_provider", "has_specialty", "has_zip"], "can_search", ""),
     ("Rs2", ["intent_report_access_issue", "has_specialty", "has_zip"], "can_search", ""),
@@ -84,6 +86,7 @@ def ground_facts(intent, slots, kb, text, confidence=1.0):
             f.add("provider_known")
             if p["specialty"] == "primary care": f.add("provider_is_pcp")
             if p["in_network"]: f.add("provider_in_network")
+            if p.get("leie_excluded", 0) == 1: f.add("provider_excluded")       # real OIG LEIE record
             if p["accepting_new"]: f.add("provider_accepting")
             if p["panel_size"] < p["panel_capacity"]: f.add("provider_has_capacity")
             h = slots.get("time_hour")

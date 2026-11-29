@@ -15,3 +15,4 @@ R11/R12,network,check_network answer,accept/inform,
 R13/R14,search,find_provider match / no match within limit,accept/reject,
 R15,complaint,access complaint but standard is met,inform,"complaint logged, options listed"
 R16,pcp,all PCP checks pass,accept,
+R17/R17b,exclusion,named provider is on the OIG exclusion list (LEIE),reject/inform,Medicaid can't pay an excluded provider

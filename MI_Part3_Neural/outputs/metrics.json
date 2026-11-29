@@ -39,7 +39,7 @@
       "test_roc_auc": 0.7621,
       "test_pr_auc": 0.3196,
       "params": 10690,
-      "train_seconds": 1.47,
+      "train_seconds": 1.28,
       "notes": "stopped at epoch 9 (kept epoch 1)"
     },
     {
@@ -53,7 +53,7 @@
       "test_roc_auc": 0.7615,
       "test_pr_auc": 0.3176,
       "params": 10690,
-      "train_seconds": 1.12,
+      "train_seconds": 1.14,
       "notes": "stopped at epoch 9 (kept epoch 1)"
     },
     {
@@ -67,7 +67,7 @@
       "test_roc_auc": 0.7594,
       "test_pr_auc": 0.3145,
       "params": 3298,
-      "train_seconds": 1.29,
+      "train_seconds": 1.38,
       "notes": "stopped at epoch 11 (kept epoch 3)"
     },
     {
@@ -81,7 +81,7 @@
       "test_roc_auc": 0.7592,
       "test_pr_auc": 0.3104,
       "params": 10690,
-      "train_seconds": 1.84,
+      "train_seconds": 1.67,
       "notes": "stopped at epoch 11 (kept epoch 3)"
     },
     {
@@ -95,7 +95,7 @@
       "test_roc_auc": 0.7618,
       "test_pr_auc": 0.3184,
       "params": 10690,
-      "train_seconds": 1.47,
+      "train_seconds": 1.28,
       "notes": "Average of 20 dropout passes; variance = uncertainty"
     },
     {
@@ -109,7 +109,7 @@
       "test_roc_auc": 0.6937,
       "test_pr_auc": 0.2164,
       "params": 14,
-      "train_seconds": 2.03,
+      "train_seconds": 2.04,
       "notes": "Interpretable tables; yes/no line P >= 0.135"
     }
   ],
@@ -125,7 +125,7 @@
       "messy_macro_f1": 0.9019,
       "messy_ece": 0.0669,
       "params": 132451,
-      "train_seconds": 8.55
+      "train_seconds": 8.13
     },
     {
       "model": "CNN + augmentation",
@@ -138,7 +138,7 @@
       "messy_macro_f1": 0.97,
       "messy_ece": 0.0233,
       "params": 132451,
-      "train_seconds": 13.71
+      "train_seconds": 13.89
     }
   ],
   "hmm": {
