@@ -17,6 +17,8 @@ Members and claims are synthetic and seeded (seed 42); no real members or claims
 
 ![System diagram](docs/System_Diagram.png)
 
+**Final deliverables:** report `docs/MI_Part5_Final_Report.docx` (and .pdf), slides `docs/MI_Part5_Final_Slides.pptx` (and .pdf).
+
 ## Quickstart
 ```
 cd MI_Part5_Final_System
